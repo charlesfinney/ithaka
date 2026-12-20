@@ -1,7 +1,7 @@
 # Ithaka
 
 **Budgeted straying as an exit from subgraph matching.**
-Charles Finney and Nathanael J. Bocker ([@therevemgineer1](https://x.com/therevemgineer1)), co-authors.
+Charles Finney and Nathanael J. Bocker ([@TheRevEngineer1](https://x.com/TheRevEngineer1)), co-authors.
 
 Site: https://charlesfinney.github.io/ithaka/ · Agent line, call or text: +1 (332) 249-3276
 
