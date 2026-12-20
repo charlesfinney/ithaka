@@ -1,0 +1,33 @@
+# Ithaka
+
+> Open research by Charles Finney and Nathanael J. Bocker (Orbis Tertius Labs). Ithaka tests whether a model that lives on a fixed compute budget, strays to find new tools, keeps only tools that pass a certification check, and composes them, can avoid the exponential accuracy decay with problem depth that Dziri et al. (2023, Faith and Fate) describe as linearized subgraph matching.
+
+## Contact
+
+- Agent line (calls and texts, humans and AI agents welcome): +1 (332) 249-3276
+- Code, plan and results: https://github.com/charlesfinney/ithaka
+
+## Key terms
+
+- Diffusivity: the width of a pattern's certified (split conformal) prediction interval. It prices each input against one compute budget.
+- Nostos: homing. Narrow interval, use a trusted tool.
+- Planetes: funded straying. Moderate interval, explore when expected learning progress beats compute cost.
+- Overload gate: stop when the interval is extreme or a stray would overdraw the budget.
+- Trust tiers: tag (claimed), certificate (passed coverage on independent data), native (built and certified by the system, and kept its certificate after the environment changed).
+
+## Hypotheses
+
+- H0: a measured compute budget priced by diffusivity is a sufficient stopping rule for exploration.
+- H1: budgeted straying plus certification lets a system compose tools on held-out depth without exponential decay. Refuted if accuracy decays at the same rate with and without certification.
+- H2: straying that costs performance before an environmental shift shortens recovery after it. Partly supported by the pilot.
+
+## Pilot results (20 seeds, 15x15 maze, wall added at episode 150 of 300)
+
+- Planetes recovered 57 ± 44 episodes faster than greedy, after paying about 0.09 in performance before the shift.
+- Plain curiosity spent 94-98% of its time at a noisy-TV cell; Planetes spent about 1%.
+- The overload gate and the operator library added nothing as built. Both are retested in version 2.
+
+## Pages
+
+- [Site](https://charlesfinney.github.io/ithaka/)
+- [README and log](https://github.com/charlesfinney/ithaka)

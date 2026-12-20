@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ithaka: budgeted straying as an exit from subgraph matching</title>
+<meta name="description" content="Give a model a budget it has to live on. Let it stray, come home only with checked tools, and stack them on problems deeper than any it has seen. Does it still collapse with depth?">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ithaka: budgeted straying as an exit from subgraph matching">
+<meta property="og:description" content="One week, $100 of inference, every result public, failures too. Charles Finney and Nathanael J. Bocker.">
+<meta property="og:url" content="https://charlesfinney.github.io/ithaka/">
+<meta name="twitter:card" content="summary">
+<link rel="alternate" type="text/markdown" href="llms.txt" title="Plain-text summary for AI agents">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23102a38'/%3E%3Cpath d='M5 21c6 0 8-6 13-6s6-4 9-4' stroke='%23e9775c' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --sea: #102a38;
+    --sea-2: #183d4f;
+    --paper: #f6f1e7;
+    --paper-2: #ece4d4;
+    --ink: #1d2327;
+    --muted: #5b6468;
+    --salmon: #e9775c;
+    --salmon-deep: #c4553c;
+    --teal: #2f7a78;
+    --red: #b23a2e;
+    --rule: #d8cfbd;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --mono: ui-monospace, "Cascadia Mono", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 18px/1.6 var(--sans); -webkit-font-smoothing: antialiased; }
+  a { color: var(--salmon-deep); text-underline-offset: 3px; }
+  a:hover { color: var(--red); }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+  .narrow { max-width: 720px; }
+  .wrap.narrow { max-width: 1040px; }
+  .wrap.narrow > * { max-width: 720px; }
+
+  /* Header */
+  .top { background: var(--sea); color: #cfdde3; font: 13px/1 var(--mono); letter-spacing: .06em; }
+  .top .wrap { display: flex; justify-content: space-between; align-items: center; height: 44px; gap: 16px; }
+  .top a { color: #cfdde3; text-decoration: none; }
+  .top a:hover { color: #fff; }
+  .top nav { display: flex; gap: 20px; }
+
+  /* Hero */
+  .hero { background: radial-gradient(1200px 500px at 80% -10%, var(--sea-2), var(--sea) 60%); color: #eef3f4; padding: 72px 0 64px; overflow: hidden; }
+  .hero .grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; align-items: center; }
+  .eyebrow { font: 13px/1.4 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--salmon); margin: 0 0 18px; }
+  .hero h1 { font: 400 clamp(64px, 11vw, 132px)/.9 var(--serif); margin: 0 0 18px; letter-spacing: -.02em; }
+  .hero .sub { font: 400 clamp(21px, 2.4vw, 27px)/1.3 var(--serif); color: #dbe6ea; margin: 0 0 28px; max-width: 30ch; }
+  .epigraph { border-left: 2px solid var(--salmon); padding: 2px 0 2px 16px; margin: 0 0 28px; color: #b9cad1; }
+  .epigraph q { font: italic 20px/1.4 var(--serif); color: #eef3f4; quotes: "\201C" "\201D"; }
+  .epigraph small { display: block; font: 13px/1.5 var(--mono); margin-top: 4px; letter-spacing: .03em; }
+  .byline { font-size: 15px; color: #b9cad1; margin: 0 0 30px; }
+  .byline strong { color: #eef3f4; font-weight: 600; }
+  .btns { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn { display: inline-block; padding: 12px 20px; border-radius: 999px; font: 600 15px/1 var(--sans); text-decoration: none; border: 1.5px solid transparent; }
+  .btn-primary { background: var(--salmon); color: #1a0f0b; }
+  .btn-primary:hover { background: #f38a70; color: #1a0f0b; }
+  .btn-ghost { border-color: #5f8090; color: #eef3f4; }
+  .btn-ghost:hover { border-color: #eef3f4; color: #fff; }
+  .route { width: 100%; height: auto; }
+  .route text { font: 12px var(--mono); fill: #9fb6bf; letter-spacing: .05em; }
+
+  /* Sections */
+  section { padding: 72px 0; border-bottom: 1px solid var(--rule); }
+  section:last-of-type { border-bottom: 0; }
+  .kicker { font: 13px/1.4 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--teal); margin: 0 0 10px; }
+  h2 { font: 400 clamp(32px, 4vw, 44px)/1.12 var(--serif); margin: 0 0 22px; letter-spacing: -.01em; }
+  h3 { font: 600 19px/1.3 var(--sans); margin: 0 0 8px; }
+  p { margin: 0 0 16px; }
+  .lede { font: 400 clamp(22px, 2.6vw, 28px)/1.4 var(--serif); }
+  .big-q { font: italic 400 clamp(26px, 3.2vw, 36px)/1.3 var(--serif); color: var(--sea); margin: 28px 0 0; padding-left: 20px; border-left: 3px solid var(--salmon); }
+
+  .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin-top: 28px; }
+  .card { background: #fffdf8; border: 1px solid var(--rule); border-radius: 14px; padding: 24px; }
+  .card .tag { font: 12px/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin-bottom: 12px; display: block; }
+  .card p:last-child { margin-bottom: 0; }
+
+  /* Diffusivity band */
+  .band { margin: 34px 0 10px; }
+  .band-bar { display: grid; grid-template-columns: 38fr 40fr 22fr; border-radius: 12px; overflow: hidden; }
+  .band-bar div { padding: 18px 18px 16px; color: #fff; }
+  .band-bar .n { background: var(--teal); }
+  .band-bar .p { background: var(--salmon); color: #2a140d; }
+  .band-bar .g { background: var(--red); }
+  .band-bar b { display: block; font: 600 20px/1.2 var(--serif); margin-bottom: 4px; }
+  .band-bar span { font-size: 15px; line-height: 1.4; display: block; }
+  .band-axis { display: flex; justify-content: space-between; font: 13px var(--mono); color: var(--muted); margin-top: 8px; }
+
+  .tiers { display: flex; align-items: stretch; gap: 0; margin-top: 30px; flex-wrap: wrap; }
+  .tier { flex: 1 1 200px; padding: 18px 20px; background: #fffdf8; border: 1px solid var(--rule); }
+  .tier:first-child { border-radius: 12px 0 0 12px; }
+  .tier:last-child { border-radius: 0 12px 12px 0; }
+  .tier + .tier { border-left: 0; }
+  .tier .lvl { font: 12px/1 var(--mono); color: var(--muted); letter-spacing: .1em; }
+  .tier b { display: block; font: 600 20px/1.3 var(--serif); margin: 6px 0 4px; }
+  .tier span { font-size: 15px; color: var(--muted); line-height: 1.45; display: block; }
+
+  .pillars { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; margin-top: 26px; }
+  .pillar { border-top: 3px solid var(--sea); padding-top: 12px; }
+  .pillar .role { font: 12px/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--teal); }
+  .pillar b { display: block; font: 600 17px/1.3 var(--sans); margin: 6px 0 6px; }
+  .pillar span { font-size: 15px; color: var(--muted); line-height: 1.45; display: block; }
+
+  /* Hypotheses */
+  .hyps { display: grid; gap: 16px; margin-top: 26px; }
+  .hyp { display: grid; grid-template-columns: 64px 1fr; gap: 20px; background: #fffdf8; border: 1px solid var(--rule); border-radius: 14px; padding: 22px; }
+  .hyp .id { font: 400 36px/1 var(--serif); color: var(--salmon-deep); }
+  .hyp .kill { font-size: 15px; color: var(--muted); margin: 8px 0 0; }
+  .hyp .kill b { color: var(--red); font-weight: 600; }
+  .status { display: inline-block; font: 12px/1 var(--mono); letter-spacing: .06em; padding: 5px 8px; border-radius: 6px; margin-left: 8px; vertical-align: 2px; }
+  .s-open { background: #e3ecee; color: var(--sea); }
+  .s-part { background: #f8e2d9; color: var(--salmon-deep); }
+
+  /* Pilot */
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 28px 0 30px; }
+  .stat { background: var(--sea); color: #eef3f4; border-radius: 14px; padding: 22px; }
+  .stat .num { font: 400 44px/1 var(--serif); color: var(--salmon); }
+  .stat .num small { font-size: 22px; }
+  .stat p { font-size: 15px; color: #c3d3d9; margin: 10px 0 0; line-height: 1.45; }
+  table { width: 100%; border-collapse: collapse; font-size: 16px; background: #fffdf8; border: 1px solid var(--rule); border-radius: 12px; overflow: hidden; }
+  th, td { text-align: left; padding: 12px 16px; border-bottom: 1px solid var(--rule); }
+  th { font: 600 13px/1.3 var(--mono); letter-spacing: .05em; text-transform: uppercase; color: var(--muted); background: var(--paper-2); }
+  td.num { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+  tr.us td { background: #fbeee8; font-weight: 600; }
+  tr:last-child td { border-bottom: 0; }
+  .table-note { font-size: 14px; color: var(--muted); margin-top: 10px; }
+  .failed { border-left: 4px solid var(--red); }
+  .failed .tag { color: var(--red); }
+  .scope { font-size: 15px; color: var(--muted); margin-top: 22px; }
+
+  /* Week */
+  .week { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 26px; }
+  .model { background: #fffdf8; border: 1px solid var(--rule); border-radius: 14px; padding: 20px; }
+  .model b { font: 600 18px/1.3 var(--sans); display: block; }
+  .model span { font: 13px var(--mono); color: var(--muted); }
+  .score { margin-top: 22px; background: var(--sea); color: #eef3f4; border-radius: 14px; padding: 22px 24px; font: 400 22px/1.4 var(--serif); }
+  .score b { color: var(--salmon); font-weight: 400; }
+
+  /* Roadmap */
+  .road { list-style: none; padding: 0; margin: 26px 0 0; position: relative; }
+  .road::before { content: ""; position: absolute; left: 9px; top: 6px; bottom: 6px; width: 2px; background: var(--rule); }
+  .road li { position: relative; padding: 0 0 26px 40px; }
+  .road li::before { content: ""; position: absolute; left: 0; top: 5px; width: 20px; height: 20px; border-radius: 50%; background: var(--paper); border: 2px solid var(--sea); }
+  .road li.done::before { background: var(--teal); border-color: var(--teal); }
+  .road li.now::before { background: var(--salmon); border-color: var(--salmon); }
+  .road .when { font: 13px var(--mono); color: var(--muted); letter-spacing: .06em; text-transform: uppercase; }
+  .road b { display: block; font: 600 18px/1.35 var(--sans); margin: 2px 0 4px; }
+  .road p { font-size: 16px; color: var(--muted); margin: 0; }
+
+  .log { font-family: var(--mono); font-size: 15px; }
+  .log td:first-child { white-space: nowrap; color: var(--muted); }
+
+  footer { background: var(--sea); color: #b9cad1; padding: 40px 0; font-size: 15px; }
+  footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 18px; }
+  footer a { color: #eef3f4; }
+
+  @media (max-width: 860px) {
+    .hero .grid, .cards, .stats, .week { grid-template-columns: 1fr; }
+    .pillars { grid-template-columns: 1fr 1fr; }
+    .route { max-width: 520px; }
+    .top nav a.opt { display: none; }
+    .tier, .tier:first-child, .tier:last-child { border-radius: 0; border-left: 1px solid var(--rule); }
+    .tier + .tier { border-top: 0; }
+    .tiers { flex-direction: column; }
+    .band-bar { grid-template-columns: 1fr; }
+    .band-axis { display: none; }
+    .hyp { grid-template-columns: 1fr; gap: 6px; }
+    th, td { padding: 10px; }
+  }
+  @media (max-width: 520px) {
+    body { font-size: 17px; }
+    .pillars { grid-template-columns: 1fr; }
+    section { padding: 56px 0; }
+  }
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="wrap">
+    <span>ITHAKA · REV 4.0</span>
+    <nav>
+      <a class="opt" href="#how">How it works</a>
+      <a class="opt" href="#pilot">Pilot</a>
+      <a href="#week">The $100 week</a>
+      <a href="https://github.com/charlesfinney/ithaka">GitHub</a>
+    </nav>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap grid">
+    <div>
+      <p class="eyebrow">Orbis Tertius Labs · open research</p>
+      <h1>Ithaka</h1>
+      <p class="sub">Budgeted straying as an exit from subgraph matching.</p>
+      <div class="epigraph">
+        <q>Pray that the road runs long.</q>
+        <small>C. P. Cavafy, “Ithaka” (1911)</small>
+      </div>
+      <p class="byline"><strong>Charles Finney</strong> and <strong>Nathanael J. Bocker</strong> (<a href="https://x.com/therevemgineer1" style="color:#eef3f4">@therevemgineer1</a>)</p>
+      <div class="btns">
+        <a class="btn btn-primary" href="#question">Read the plan</a>
+        <a class="btn btn-ghost" href="https://github.com/charlesfinney/ithaka">Follow on GitHub</a>
+      </div>
+    </div>
+    <svg class="route" viewBox="0 0 520 340" role="img" aria-label="A route home with two strays. One stray returns with a checked tool; the other fails its check and is dropped.">
+      <!-- failed stray -->
+      <path d="M150 238 C 170 150, 250 120, 300 92" fill="none" stroke="#5f8090" stroke-width="2" stroke-dasharray="5 7"/>
+      <g transform="translate(300 92)">
+        <circle r="13" fill="#102a38" stroke="#b23a2e" stroke-width="2"/>
+        <path d="M-5 -5 L5 5 M5 -5 L-5 5" stroke="#e46a5a" stroke-width="2.4" stroke-linecap="round"/>
+      </g>
+      <text x="318" y="80">failed check · dropped</text>
+      <!-- successful stray loop -->
+      <path d="M250 222 C 270 300, 370 318, 390 258 C 402 222, 380 206, 360 200" fill="none" stroke="#e9775c" stroke-width="2" stroke-dasharray="5 7"/>
+      <g transform="translate(390 258)">
+        <circle r="13" fill="#102a38" stroke="#2f7a78" stroke-width="2"/>
+        <path d="M-5 0 L-1 5 L6 -5" stroke="#7fd0c8" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <text x="300" y="312">passed check · brought home</text>
+      <!-- home route -->
+      <path d="M20 270 C 110 270, 150 236, 220 222 S 360 196, 470 150" fill="none" stroke="#eef3f4" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="470" cy="150" r="11" fill="#e9775c"/>
+      <circle cx="470" cy="150" r="20" fill="none" stroke="#e9775c" stroke-width="1.5" opacity=".6"/>
+      <text x="436" y="120">home</text>
+      <circle cx="20" cy="270" r="5" fill="#eef3f4"/>
+      <text x="8" y="296">start</text>
+    </svg>
+  </div>
+</header>
+
+<main>
+
+<section id="question">
+  <div class="wrap narrow">
+    <p class="kicker">The question</p>
+    <h2>Most salmon go home. A few stray.</h2>
+    <p class="lede">In a normal year the strays look wasteful. When the home river fails, the strays already hold a foothold somewhere else.</p>
+    <p>Ithaka builds that trade into a learning system. Give a model a fixed budget it has to live on. Let it stray into distant fields hunting analogies. Let it come home only with tools that pass a check. Then stack those tools on problems deeper than any it has seen.</p>
+    <p class="big-q">Does it still collapse with depth?</p>
+  </div>
+</section>
+
+<section id="why">
+  <div class="wrap">
+    <div class="narrow">
+      <p class="kicker">Why it should collapse</p>
+      <h2>Transformers stitch. Stitching breaks with depth.</h2>
+      <p>Transformers mostly solve multi-step problems by recalling and stitching together pieces of solutions they have already seen. Dziri et al. (2023, <a href="https://arxiv.org/abs/2305.18654"><em>Faith and Fate</em></a>) call this linearized subgraph matching. Accuracy falls off exponentially as problems get deeper.</p>
+      <p>Their proof rests on two assumptions. Ithaka attacks both.</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <span class="tag">Assumption 1</span>
+        <h3>Every step can fail.</h3>
+        <p><strong>The attack: checked tools.</strong> A tool joins the library only after it passes a certificate, a coverage test on data it has not seen. Certified tools push per-step error toward zero.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Assumption 2</span>
+        <h3>Errors never get caught.</h3>
+        <p><strong>The attack: coming home early.</strong> When uncertainty spikes, the system stops straying and returns before an error compounds. That raises the chance of recovery.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="narrow">
+      <p class="kicker">How it works</p>
+      <h2>One price for every input.</h2>
+      <p>Every pattern carries a certified prediction interval. Its width is what we call <strong>diffusivity</strong>. Diffusivity prices each input against one compute budget, and the price decides what happens next.</p>
+    </div>
+    <div class="band" role="group" aria-label="Diffusivity decides the action">
+      <div class="band-bar">
+        <div class="n"><b>Nostos · homing</b><span>Narrow interval. Use a tool you already trust. Cheap.</span></div>
+        <div class="p"><b>Planetes · straying</b><span>Moderate interval. Fund a stray when expected learning beats the compute cost.</span></div>
+        <div class="g"><b>The gate</b><span>Extreme interval, or a stray that would overdraw the budget. Stop.</span></div>
+      </div>
+      <div class="band-axis"><span>narrow</span><span>certified interval width →</span><span>extreme</span></div>
+    </div>
+
+    <div class="narrow" style="margin-top:48px">
+      <h3>Trust has three tiers</h3>
+      <p>A pattern counts as learned only when it moves up a tier.</p>
+    </div>
+    <div class="tiers">
+      <div class="tier"><span class="lvl">TIER 1</span><b>Tag</b><span>A pattern exists and claims an interval.</span></div>
+      <div class="tier"><span class="lvl">TIER 2</span><b>Certificate</b><span>The interval held on independent data, within every group, depth and width included.</span></div>
+      <div class="tier"><span class="lvl">TIER 3</span><b>Native</b><span>The system built and certified the tool itself, and it kept its certificate after the world changed.</span></div>
+    </div>
+
+    <div class="narrow" style="margin-top:48px">
+      <h3>Five pillars, one job each</h3>
+    </div>
+    <div class="pillars">
+      <div class="pillar"><span class="role">Reward</span><b>Schmidhuber</b><span>Earn reward for learning progress, not surprise. Pure noise earns nothing.</span></div>
+      <div class="pillar"><span class="role">Strategy</span><b>Stanley &amp; Lehman</b><span>Objectives deceive. Stepping stones are found by straying.</span></div>
+      <div class="pillar"><span class="role">Cost</span><b>Barrett</b><span>One budget, regulated by prediction. Anticipate the cost, pause before overdraft.</span></div>
+      <div class="pillar"><span class="role">Trust</span><b>Leibniz–Bocker</b><span>Every pattern records how it was built and which checks it passed.</span></div>
+      <div class="pillar"><span class="role">Patience</span><b>Doya</b><span>How long to wait for a stray to pay off. A design parameter, inspired by biology.</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="hypotheses">
+  <div class="wrap narrow">
+    <p class="kicker">Hypotheses</p>
+    <h2>Three bets, each with a way to lose.</h2>
+    <div class="hyps">
+      <div class="hyp">
+        <div class="id">H0</div>
+        <div>
+          <h3>The budget is a stopping rule. <span class="status s-open">OPEN</span></h3>
+          <p>A measured compute budget, priced by diffusivity, ends strays that stop paying and avoids noise traps, with no hand-tuned thresholds.</p>
+        </div>
+      </div>
+      <div class="hyp">
+        <div class="id">H1</div>
+        <div>
+          <h3>Exit from subgraph matching. <span class="status s-open">OPEN</span></h3>
+          <p>Budgeted straying plus certification lets a system compose tools on held-out depth without the exponential decay.</p>
+          <p class="kill"><b>What kills it:</b> accuracy on held-out depth decays at the same rate with and without certification.</p>
+        </div>
+      </div>
+      <div class="hyp">
+        <div class="id">H2</div>
+        <div>
+          <h3>Bet-hedging. <span class="status s-part">PARTLY SUPPORTED</span></h3>
+          <p>Straying that looks wasteful before the world changes holds a foothold after it.</p>
+          <p class="kill"><b>What kills it:</b> strays cost performance before the shift and buy no faster recovery after it.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="pilot">
+  <div class="wrap">
+    <div class="narrow">
+      <p class="kicker">What we already know</p>
+      <h2>The 20-seed maze pilot backed one bet and killed two parts of our own design.</h2>
+      <p>A 15-by-15 grid. Halfway through, at episode 150 of 300, a wall blocks the habitual route home. A second condition adds a noisy-TV alcove: pure randomness, the classic trap for curious agents.</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="num">57 <small>± 44</small></div><p>episodes faster to recover than greedy after the wall went up. Planetes paid about 0.09 in performance before the shift.</p></div>
+      <div class="stat"><div class="num">98<small>%</small></div><p>of plain curiosity's time went to the noisy TV. It earned zero task reward at every bonus weight tested.</p></div>
+      <div class="stat"><div class="num">~1<small>%</small></div><p>of Planetes' time went to the TV. Rewarding learning progress, not surprise, did the work.</p></div>
+    </div>
+    <table>
+      <thead><tr><th>Agent</th><th>Episodes to recover after the wall</th><th>Time at the noisy TV</th></tr></thead>
+      <tbody>
+        <tr><td>Greedy</td><td class="num">129 ± 24</td><td class="num">2.0%</td></tr>
+        <tr><td>ε-greedy</td><td class="num">103 ± 27</td><td class="num">1.8%</td></tr>
+        <tr><td>Curiosity (prediction error)</td><td class="num">120 ± 22</td><td class="num">98%</td></tr>
+        <tr class="us"><td>Planetes (budgeted straying)</td><td class="num">71.5 ± 33</td><td class="num">1.1%</td></tr>
+      </tbody>
+    </table>
+    <p class="table-note">Recovery from the clean maze, capped at 150 episodes. TV share from the noisy-TV maze. Mean ± spread over 20 seeds. Against ε-greedy, the recovery gap is not significant.</p>
+
+    <div class="cards">
+      <div class="card failed">
+        <span class="tag">Falsified as built</span>
+        <h3>The overload gate did no useful work.</h3>
+        <p>With the gate switched off, Planetes still avoided the TV. The gate needs a world where overdraft is actually possible. Version 2 builds one.</p>
+      </div>
+      <div class="card failed">
+        <span class="tag">Falsified as built</span>
+        <h3>Operators added nothing.</h3>
+        <p>At depth 8, certified-only composition scored 0.15, all fragments 0.19, the agent's own map 0.25. The probe mostly measured map coverage. Version 2 uses worlds where a memorised map is worthless.</p>
+      </div>
+    </div>
+    <p class="scope">Scope: one deterministic tabular world, one implementation, 20 seeds. Small, and reported in full.</p>
+  </div>
+</section>
+
+<section id="week">
+  <div class="wrap">
+    <div class="narrow">
+      <p class="kicker">The $100 week</p>
+      <h2>Three models. Equal dollars. Checked tools only.</h2>
+      <p>Funded by $100 of inference credit on <a href="https://lyber.ai">Lyber</a>, from Dr. J's giveaway. Each model proposes tools as short programs. Execution checks them. Only checked tools enter the library. Then the library faces problems deeper than anything used to build it.</p>
+    </div>
+    <div class="week">
+      <div class="model"><b>DeepSeek V4.1 Flash</b><span>⅓ of the budget</span></div>
+      <div class="model"><b>Kimi K3.1 Pro</b><span>⅓ of the budget</span></div>
+      <div class="model"><b>Qwen4 35B A3B</b><span>⅓ of the budget</span></div>
+    </div>
+    <div class="score">Score = <b>checked tools gained per dollar</b>, plus <b>accuracy at depths no model was given</b>.</div>
+  </div>
+</section>
+
+<section id="roadmap">
+  <div class="wrap narrow">
+    <p class="kicker">Roadmap</p>
+    <h2>Exams, not milestones.</h2>
+    <ol class="road">
+      <li class="done"><span class="when">Month 0 · done</span><b>Maze pilot</b><p>H2 partly supported. Gate and operators falsified as built.</p></li>
+      <li class="now"><span class="when">Now</span><b>The $100 week</b><p>Three models compete to build checked tools that hold at unseen depth.</p></li>
+      <li><span class="when">Month 3 · mid-term exam</span><b>Version 2: key-door worlds</b><p>Pass only if certified-only composition beats all-fragment composition and a library-learning baseline at depth 6 and above, and the gate beats no gate on budget overruns. Fail either and that part leaves the design.</p></li>
+      <li><span class="when">Month 9 · final exam</span><b>The tasks where stitching was diagnosed</b><p>Faith and Fate's multiplication and dynamic-programming splits. Pass only if accuracy decays more slowly with depth than every compute-matched baseline.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="log">
+  <div class="wrap narrow">
+    <p class="kicker">Log</p>
+    <h2>Every result goes here, failures too.</h2>
+    <table class="log">
+      <tbody>
+        <tr><td>2026-12-20</td><td>Plan and hypotheses published before any credit is spent.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Ithaka · Charles Finney &amp; Nathanael J. Bocker · Orbis Tertius Labs</span>
+    <span>Agent line, call or text: <a href="tel:+13322493276">+1 (332) 249-3276</a></span>
+    <span><a href="https://github.com/charlesfinney/ithaka">GitHub</a> · <a href="legal.html">Impressum &amp; privacy</a></span>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,59 @@
+# Ithaka
+
+**Budgeted straying as an exit from subgraph matching.**
+Charles Finney and Nathanael J. Bocker ([@therevemgineer1](https://x.com/therevemgineer1)), co-authors.
+
+Site: https://charlesfinney.github.io/ithaka/ · Agent line, call or text: +1 (332) 249-3276
+
+## The question
+
+Give a model a fixed budget it has to live on. Let it stray into distant fields hunting analogies. Let it come home only with tools that pass a check. Then stack those tools on problems deeper than any it has seen.
+
+Does it still collapse with depth?
+
+## Why it should collapse
+
+Transformers mostly solve multi-step problems by recalling and stitching together pieces of solutions they have already seen. Dziri et al. (2023, *Faith and Fate*) call this linearized subgraph matching. Accuracy falls off exponentially as problems get deeper.
+
+That proof rests on two assumptions: every step has a fixed chance of failing, and errors almost never get caught. Ithaka attacks both.
+
+- **Checked tools** push per-step error toward zero. A tool joins the library only after it passes a certificate, a coverage test run on data it has not seen.
+- **Coming home early** raises the chance of catching an error. When the certified prediction interval gets wide, the system stops straying and returns before the error compounds.
+
+The width of that interval is what we call *diffusivity*. It prices every input against one compute budget: narrow means use a tool you trust (Nostos, homing), moderate means fund a stray (Planetes), extreme means stop.
+
+## Hypotheses
+
+- **H0: the budget is a stopping rule.** A measured compute budget, priced by certified diffusivity, ends strays that stop paying and avoids noise traps without hand-tuned thresholds.
+- **H1: exit from subgraph matching.** Budgeted straying plus certification lets a system compose tools on held-out depth without the exponential decay.
+- **H2: bet-hedging.** Straying that looks wasteful before the world changes holds a foothold after it.
+
+## What we already know: the 20-seed maze pilot
+
+A 15-by-15 grid. At episode 150 of 300 a wall blocks the habitual route. A second condition adds a noisy-TV alcove (pure randomness, the classic curiosity trap).
+
+| Result | Verdict |
+|---|---|
+| Planetes paid about 0.09 in performance before the shift, then recovered **57 ± 44 episodes faster** than greedy | H2 partly supported |
+| Plain curiosity spent **94–98%** of its time at the noisy TV. Planetes spent **about 1%** | Learning progress beats the trap |
+| The overload gate did no useful work. With it switched off, Planetes still avoided the TV | **Falsified as built** |
+| Operators added nothing. The agent's own map plus search beat both operator composers at every depth | **Falsified as built** |
+
+Scope: one deterministic tabular world, one implementation, 20 seeds. The pilot killed two parts of our own design. We report that.
+
+## The $100 week
+
+Funded by $100 of inference credit on [Lyber](https://lyber.ai), from Dr. J's giveaway.
+
+- **Models.** DeepSeek V4.1 Flash, Kimi K3.1 Pro and Qwen4 35B A3B. Each gets an equal share of the dollars.
+- **Task.** Each model proposes tools as short programs. Execution checks them. Only checked tools enter the library. The library is then tested on problems deeper than anything used to build it.
+- **Score.** Checked tools gained per dollar, plus accuracy at depths no model was given.
+- **What kills H1.** If accuracy on held-out depth decays at the same rate with and without certification, H1 is refuted.
+
+## Log
+
+| Date | Entry |
+|---|---|
+| 2026-12-20 | Plan and hypotheses committed before any credit is spent. |
+
+Every result goes here, failures too.
