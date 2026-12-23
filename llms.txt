@@ -35,5 +35,5 @@ Reward for learning progress is modelled on dopamine, the compute budget on stre
 ## Pages
 
 - [Site](https://charlesfinney.github.io/ithaka/)
-- [Demo: Dopamine Hacking](https://charlesfinney.github.io/ithaka/dopamine-hacking/): replay of one real run, 23 December 2026. With and without a dopamine-like signal, 1 of 6 tools passed: a tie.
+- [Demo: Dopamine Hacking](https://charlesfinney.github.io/ithaka/dopamine-hacking/): replay of one real run, 23 December 2026. With and without a dopamine-like signal, 1 of 6 tools passed: a tie. Also in [German](https://charlesfinney.github.io/ithaka/dopamine-hacking/de/) and [Ukrainian](https://charlesfinney.github.io/ithaka/dopamine-hacking/uk/).
 - [README and log](https://github.com/charlesfinney/ithaka)
