@@ -63,6 +63,7 @@ Funded by $100 of inference credit on [Lyber](https://lyber.ai), from Dr. J's gi
 | Date | Entry |
 |---|---|
 | 2026-12-20 | Plan and hypotheses committed before any credit is spent. |
-| 2026-12-23 | New title, and the dopamine idea moved to the front. Hypotheses and kill conditions unchanged. No credit spent yet. |
+| 2026-12-23 | New title, and the dopamine idea moved to the front. Hypotheses and kill conditions unchanged. |
+| 2026-12-23 | First credit spent: an estimated $0.62 on a [demo](https://charlesfinney.github.io/ithaka/dopamine-hacking/), not on the main experiment. With and without dopamine, 1 of 6 tools passed the check: a tie. [Code and logs](dopamine-hacking/code). |
 
 Every result goes here, failures too.
