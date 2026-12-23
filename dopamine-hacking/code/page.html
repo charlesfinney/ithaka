@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ithaka demo</title>
+<style>
+:root{--sea:#102a38;--sea2:#183d4f;--paper:#f6f1e7;--salmon:#e9775c;--teal:#6cc3bd;--dim:#a9bcc4;--line:#2c5264;
+--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;--sans:system-ui,"Segoe UI",Roboto,Arial,sans-serif;--mono:ui-monospace,"Cascadia Mono",Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--sea);color:var(--paper);font:17px/1.45 var(--sans)}
+main{max-width:1240px;margin:0 auto;padding:22px 28px;display:grid;gap:18px}
+header{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:baseline}
+h1{font:600 34px/1.1 var(--serif);margin:0}
+h2{font:600 21px/1.2 var(--serif);margin:0 0 10px}
+.meta{color:var(--dim);font:15px var(--mono);margin-left:auto}
+#banner{background:var(--salmon);color:#1d1210;font-weight:650;padding:8px 14px;border-radius:6px}
+#ops{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+.op{background:var(--sea2);border:2px solid var(--line);border-radius:8px;padding:10px 12px;min-height:122px}
+.op b{font:600 15px var(--mono)} .op p{margin:6px 0 0;font-size:15px;color:var(--dim);overflow-wrap:anywhere}
+.bar{height:8px;border-radius:4px;background:var(--line);margin-top:9px;overflow:hidden} .bar i{display:block;height:100%;width:0;background:var(--salmon);transition:width .5s}
+.op.now{border-color:var(--paper)} .op.home{border-color:var(--teal)} .op.home b{color:var(--teal)}
+.op.dropped{border-style:dashed;border-color:var(--salmon)} .op.dropped b{color:var(--salmon)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+section{min-width:0}
+.panel{background:var(--sea2);border-radius:8px;padding:14px 16px;height:360px;overflow:auto}
+#feed div{padding:6px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere} #feed .stray{color:#ffc0ae} #feed .good{color:var(--teal)}
+pre{margin:0;font:14px/1.45 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere}
+svg{width:100%;height:auto;display:block} svg text{font:14px var(--sans);fill:var(--dim)}
+.key{display:flex;gap:22px;font-size:15px;flex-wrap:wrap} .key i{display:inline-block;width:22px;height:0;border-top:4px solid;margin-right:7px;vertical-align:middle}
+.note{color:var(--dim);font-size:15px;margin:8px 0 0}
+#end{font:600 22px/1.35 var(--serif);min-height:30px}
+@media(max-width:800px){#ops{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:minmax(0,1fr)}.meta{margin-left:0}}
+</style></head><body><main>
+<header><h1>Ithaka</h1><span>Dopamine picks where to stray. Only tools that pass come home.</span><span class="meta" id="meta">waiting</span></header>
+<div id="banner" hidden></div>
+<div id="ops"></div>
+<p class="note" id="barNote" hidden>Bar: how much the system wants to keep straying on that rule. It rises when a stray teaches it more than expected and falls when it does not.</p>
+<div class="two" id="work">
+<section><h2>The journey</h2><div class="panel" id="feed"></div></section>
+<section><h2 id="codeTitle">Latest tool</h2><div class="panel"><pre id="code"></pre></div></section>
+</div>
+<section id="deep" hidden><h2 id="deepTitle">Deeper problems</h2>
+<div class="key"><span><i style="color:var(--teal)"></i>Checked tools</span><span><i style="color:var(--salmon)"></i>First drafts, never checked</span></div>
+<svg id="chart" viewBox="0 0 1100 300" role="img" aria-label="Share of problems solved at each depth"></svg>
+<p class="note">Share of 200 problems solved at each depth. Both lines get the same problems, built only from rules the library has a checked tool for.</p></section>
+<div id="end" aria-live="polite"></div>
+</main><script>
+const $=id=>document.getElementById(id), OPS=["op_1","op_2","op_3","op_4","op_5","op_6"], label=o=>"Rule "+o.slice(3);
+const el=(tag,text,cls)=>{const e=document.createElement(tag);e.textContent=text;if(cls)e.className=cls;return e};   // model text is only ever shown as text
+let seen=0,depths=[],cards={};
+for(const o of OPS){const c=el("div","","op");const bar=el("div","","bar");bar.append(el("i",""));bar.hidden=true;c.append(el("b",label(o)),el("p","hidden"),bar);$("ops").append(c);cards[o]=c}
+const say=(t,c)=>{$("feed").append(el("div",t,c));$("feed").scrollTop=1e9};
+const card=(o,cls,t)=>{cards[o].className="op "+cls;cards[o].children[1].textContent=t};
+const want=(o,w)=>{if(!dopa)return;const b=cards[o].children[2];b.hidden=false;b.firstChild.style.width=Math.min(100,w*200)+"%"};
+const svg=(n,a,t)=>{const e=document.createElementNS("http://www.w3.org/2000/svg",n);for(const k in a)e.setAttribute(k,a[k]);if(t!=null)e.textContent=t;$("chart").append(e)};
+function chart(){$("chart").replaceChildren();const X=i=>70+i*235,Y=v=>255-v*225;
+ for(const v of[0,.5,1]){svg("line",{x1:60,x2:1040,y1:Y(v),y2:Y(v),stroke:"#2c5264"});svg("text",{x:50,y:Y(v)+5,"text-anchor":"end"},v*100+"%")}
+ [1,2,4,8,16].forEach((d,i)=>svg("text",{x:X(i),y:285,"text-anchor":"middle"},d===1?"1 step":d+" steps"));
+ for(const[k,c]of[["drafts","#e9775c"],["checked","#6cc3bd"]]){svg("polyline",{points:depths.map((d,i)=>X(i)+","+Y(d[k])).join(" "),fill:"none",stroke:c,"stroke-width":4});
+  depths.forEach((d,i)=>svg("circle",{cx:X(i),cy:Y(d[k]),r:6,fill:c}))}}
+let live=false,dopa=false,meta="";
+const handle={
+ start(e){live=e.live;dopa=!!e.dopamine;$("barNote").hidden=!dopa;$("banner").hidden=e.live;if(!e.live)$("banner").textContent="Rehearsal: answers written by hand. No AI model was used and these are not results.";
+  meta=e.live?e.model+" · cap $"+e.cap.toFixed(2):"no model · no cost";if(e.replay)meta+=" · replay"},
+ try(e){card(e.op,"now",e.kind==="home"?"trying close to home":"straying, attempt "+e.attempt);say(label(e.op)+(e.kind==="home"?": first try, close to home.":": straying for an analogy."),e.kind==="stray"?"stray":"")},
+ checked(e){$("codeTitle").textContent="Latest tool, "+label(e.op).toLowerCase();$("code").textContent=e.code||"(no function in the answer)";
+  if(e.analogy)say("Analogy: "+e.analogy,"stray");
+  say(e.note?"Check failed: "+e.note:"Check: "+e.right.toLocaleString("en")+" of 1,000 right. "+(e.right===1000?"Passed.":"Failed."),e.right===1000?"good":"")},
+ dopamine(e){want(e.op,e.want);say("Dopamine "+(e.signal>0.01?"up: learned more than expected.":e.signal<-0.01?"down: learned less than expected.":"steady: learned about as much as expected."),e.signal>0?"good":"");if(cards[e.op].className==="op now")card(e.op,"","home for now")},
+ waiting(e){card(e.op,"","first try failed");want(e.op,e.want)},
+ home(e){cards[e.op].children[2].hidden=true;card(e.op,"home",e.kind==="home"?"tool passed on the first try":"tool brought home after "+e.attempt+(e.attempt===1?" stray":" strays"))},
+ dropped(e){cards[e.op].children[2].hidden=true;card(e.op,"dropped","no tool passed, so nothing is kept");say(label(e.op)+": dropped.")},
+ stopped(e){say("Stopped: "+e.why,"stray");for(const o of OPS)if(cards[o].className==="op now")card(o,"dropped","not finished")},
+ deeper(e){$("work").hidden=true;$("barNote").hidden=true;$("work").style.display="none";$("deep").hidden=false;$("deepTitle").textContent="Now stack the tools: "+e.tools+" checked "+(e.tools===1?"tool":"tools")+", deeper problems"},
+ depth(e){depths.push(e);chart()},
+ done(e){let t=e.tools+" of "+e.of+" rules have a checked tool.";const d=depths.at(-1);
+  if(d)t+=" At 16 steps, checked tools solved "+Math.round(d.checked*100)+"% and unchecked first drafts "+Math.round(d.drafts*100)+"%.";
+  if(!e.complete)t+=" The run stopped early.";$("end").textContent=t+(live?" One demo run, not a result.":" Rehearsal only.")}
+};
+async function poll(){try{const all=await(await fetch("/events")).json();for(;seen<all.length;seen++){const e=all[seen];handle[e.what]?.(e);
+ $("meta").textContent=meta+(live&&e.spent!=null?" · spent about $"+e.spent.toFixed(3):"")}}catch{}setTimeout(poll,400)}
+poll();
+</script></body></html>

@@ -1,0 +1,4 @@
+{"what": "start", "at": 1798036405.11, "live": true, "model": "deepseek-v4.1-flash-1214-abliterated", "cap": 2.0, "seed": 2026, "dopamine": true}
+{"what": "try", "at": 1798036405.12, "op": "op_1", "kind": "home", "attempt": 0, "spent": 0.0}
+{"what": "stopped", "at": 1798036418.39, "why": "no usable answer: URLError"}
+{"what": "done", "at": 1798036418.39, "tools": 0, "of": 6, "spent": 0.044502299999999995, "complete": false}
