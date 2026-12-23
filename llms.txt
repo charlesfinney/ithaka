@@ -1,6 +1,6 @@
 # Ithaka Diffusivity: a dopamine-inspired architecture for AI that strays, learns and comes home
 
-> Open research by Charles Finney and Nathanael J. Bocker (Orbis Tertius Labs). Ithaka tests whether a model that lives on a fixed compute budget, strays to find new tools, keeps only tools that pass a certification check, and composes them, can avoid the exponential accuracy decay with problem depth that Dziri et al. (2023, Faith and Fate) describe as linearized subgraph matching.
+> Open research by Charles Finney and Nathanael J. Bocker (Orbis Tertius Neolab). Ithaka tests whether a model that lives on a fixed compute budget, strays to find new tools, keeps only tools that pass a certification check, and composes them, can avoid the exponential accuracy decay with problem depth that Dziri et al. (2023, Faith and Fate) describe as linearized subgraph matching.
 
 ## The idea
 
@@ -34,4 +34,5 @@ Reward for learning progress is modelled on dopamine, the compute budget on stre
 ## Pages
 
 - [Site](https://charlesfinney.github.io/ithaka/)
+- [Demo: Dopamine Hacking](https://charlesfinney.github.io/ithaka/dopamine-hacking/): replay of one real run, 23 December 2026. With and without a dopamine-like signal, 1 of 6 tools passed: a tie.
 - [README and log](https://github.com/charlesfinney/ithaka)
