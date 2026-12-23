@@ -11,6 +11,8 @@ Brains don't run on prediction alone. Dopamine helps them learn when things turn
 
 The long-term goal is a new architecture. The first step is smaller: test whether straying helps at all. These are analogies, not claims about how the brain works, and linking dopamine to machine learning is not new. What we want to test is the combination: reward for learning, straying like salmon, and bringing home only tools that pass a check.
 
+Charles had been working on the dopamine and stress idea in a private notebook for almost a year. In December 2026, [a video by "16 times the detail"](https://www.youtube.com/watch?v=bHYUdRmY5xk) laid out a closely related idea in public, and it prompted him to publish this work. We are glad to credit it.
+
 ## The question
 
 Give a model a fixed budget it has to live on. Let it stray into distant fields hunting analogies. Let it come home only with tools that pass a check. Then stack those tools on problems deeper than any it has seen.
