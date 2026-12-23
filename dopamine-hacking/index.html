@@ -47,14 +47,14 @@ footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);font-si
 <div class="lockup"><svg class="seal" viewBox="38 38 206 206" role="img" aria-label="Orbis Tertius seal"><g transform="translate(40.67 41.12)" fill="none" stroke="#232159"><circle cx="100" cy="100" r="93.37" stroke-width="5.5"/><circle cx="100" cy="100" r="86.27" stroke-width="3.37"/><ellipse cx="100" cy="64.3" rx="38.61" ry="37.24" stroke-width="5.94"/><ellipse cx="131.05" cy="115.96" rx="38.14" ry="38.92" stroke-width="5.94" transform="rotate(50.17 131.05 115.96)"/><ellipse cx="68.95" cy="115.96" rx="38.14" ry="38.92" stroke-width="5.94" transform="rotate(-50.17 68.95 115.96)"/><circle cx="100" cy="65.36" r="12.36" stroke-width="6.35"/><circle cx="131.04" cy="115.77" r="12.36" stroke-width="6.35"/><circle cx="68.96" cy="115.77" r="12.36" stroke-width="6.35"/></g></svg><div><b>Orbis Tertius Neolab</b><em><a href="https://en.wikipedia.org/wiki/Tl%C3%B6n,_Uqbar,_Orbis_Tertius" target="_blank" rel="noopener" title="About the Borges story behind the name: Tlön, Uqbar, Orbis Tertius">everything real was made up first</a></em></div></div>
 <p class="label">Demonstration // real run</p>
 <h1>Ithaka: Dopamine Hacking</h1><p class="sub">Two copies of the same AI. Six hidden rules. Only one has dopamine.</p>
-<aside class="tldr" aria-label="Summary"><p class="label">TL;DR</p><p>An AI had to work out hidden rules by borrowing ideas from distant fields. It cracked one by thinking of an odometer, and when that rule later flipped, it noticed within two days and built a new tool. Press Start in section 02 to watch the real run.</p></aside>
+<aside class="tldr" aria-label="Summary"><p class="label">TL;DR</p><p>An AI had to work out hidden rules by borrowing ideas from distant fields. It cracked one by thinking of an odometer, and when that rule later flipped, it noticed within two days and built a new tool. Press Play in section 02 to watch the real run.</p></aside>
 <p class="meta"><span><b>Author</b> Charles Finney</span><span><b>Run</b> 2026-12-23</span><span><b>Status</b> <span class="done">Run complete</span></span></p>
 <div id="banner" hidden>Rehearsal: a person wrote these answers. No AI was used, and this is not a result.</div>
 <section><h2><span>01</span>What the run showed</h2><div class="found"><div><h3>It found the odometer</h3><p>Rule 3 was built from a car's mileage counter. Nobody told the AI. Sent off to find an analogy, both copies said “odometer”, and both programs passed 1,000 of 1,000 tests.</p></div>
 <div><h3>A good analogy isn't enough</h3><p>One copy also said “sandpile” for rule 1, which was built from a sandpile. Its program passed 25 of 1,000 tests, so it did not come home.</p></div>
 <div><h3>It learned to let go</h3><p>When rule 3 flipped, the copy that forgets what stops working gave 40 wrong answers in 1,000. The copy that never forgets gave 300.</p></div></div></section>
 <section><h2><span>02</span>Act 1: straying, with and without dopamine</h2>
-<div class="bar"><button class="go" id="play">Start</button><button id="again">Restart</button><button id="speed">Speed: normal</button></div>
+<div class="bar"><button class="go" id="play">Play</button><button id="again">Restart</button><button id="speed">Speed: normal</button></div>
 <div id="end" aria-live="polite"></div>
 <div class="race" id="race"></div>
 <p class="note">A fish swims out when the AI strays into a distant field for an analogy. It comes home only when its program gets 1,000 of 1,000 fresh tests right. The orange bar shows how much the AI wants to keep straying on that rule.</p>
@@ -62,7 +62,7 @@ footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);font-si
 <p class="note">The first-draft line is at 0% because neither copy's first answer for rule 3 contained a program. With one tool home, the chain repeats that tool.</p>
 </section>
 <section id="act2" hidden><h2><span>03</span>Act 2: the river turns</h2>
-<p>The same AI uses its own tools for 100 days. Then the rule behind its one tool flips.</p><div class="bar"><button class="go" id="play2">Start Act 2</button></div>
+<p>The same AI uses its own tools for 100 days. Then the rule behind its one tool flips.</p><div class="bar"><button class="go" id="play2">Play Act 2</button></div>
 <div class="now" id="now2" aria-live="polite"></div><div id="copies"></div>
 <p class="key"><b style="background:#111826;margin-left:0"></b>right<b style="background:#B81C1C"></b>wrong, but sure of it</p>
 <p class="note" id="fair"></p></section>
@@ -82,8 +82,8 @@ const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=nu
 const fish=()=>{const s=document.createElementNS(NS,"svg");s.setAttribute("viewBox","0 0 46 24");s.setAttribute("class","fish");const p=document.createElementNS(NS,"path");p.setAttribute("d","M44 12C36 2 20 1 11 10L1 3l3 9-3 9 10-7c9 9 25 8 33-2z");s.append(p);return s};
 // one beat = one try and everything that followed from it
 const beats=r=>{const b=[];let tail=[];for(const e of r){if(e.what==="try")b.push([e]);else if(["deeper","depth","done","stopped","dropped"].includes(e.what))tail.push(e);else if(b.length)b[b.length-1].push(e)}return{b,tail}};
-let sides,t=0,timer=null,fast=false;
-function build(){clearTimeout(timer);timer=null;t=0;$("race").replaceChildren();$("end").textContent="";$("play").textContent="Start";
+let sides,t=0,timer=null,fast=false,now=false,done=false;   // now: draw without waiting; done: the race shows its final state
+function build(){clearTimeout(timer);timer=null;t=0;done=false;$("race").replaceChildren();$("end").textContent="";$("play").textContent="Play";
  sides=RUNS.map(run=>{const dopa=run[0].dopamine,s={dopa,...beats(run),lanes:{},tools:0};const box=el("section");const top=el("div","top");s.num=el("b","","0");const c=el("span","count");c.append(s.num," of 6 tools home");top.append(el("h3","",dopa?"With dopamine":"Without dopamine"),c);box.append(top);
   for(const o of OPS){const l=el("div","lane"),h=el("div","home","Rule "+o.slice(3)),st=el("small","","hidden"),f=fish(),y=el("div","say"),w=el("div","want"),i=el("i");h.append(st);w.append(i);w.hidden=!dopa;h.append(w);l.append(h,f,y);box.append(l);s.lanes[o]={l,st,f,y,i}}
   s.now=el("div","now");s.chart=el("div");box.append(s.now,s.chart);$("race").append(box);return s})}
@@ -91,9 +91,9 @@ const move=(L,x)=>L.f.style.left=x;
 function beat(s,b){const a=b[0],L=s.lanes[a.op],k=b.find(e=>e.what==="checked"),d=b.find(e=>e.what==="dopamine"),h=b.find(e=>e.what==="home"),stray=a.kind==="stray";
  L.l.classList.remove("back");move(L,stray?`calc(${Math.min(38+a.attempt*11,72)}% )`:"24%");L.st.textContent=stray?"straying":"trying";
  if(k){L.y.textContent=k.analogy?"“"+k.analogy+"”":stray?"no analogy given":"the obvious way";s.now.textContent=stray&&k.analogy?`Rule ${a.op.slice(3)}: what if it works like ${k.analogy}?`:`Rule ${a.op.slice(3)}: ${stray?"another stray":"first try"}.`}
- setTimeout(()=>{if(d)L.i.style.width=Math.min(100,d.want*150)+"%";const w=b.find(e=>e.what==="waiting");if(w)L.i.style.width=Math.min(100,w.want*150)+"%";
+ const after=()=>{if(d)L.i.style.width=Math.min(100,d.want*150)+"%";const w=b.find(e=>e.what==="waiting");if(w)L.i.style.width=Math.min(100,w.want*150)+"%";
   if(h){L.l.classList.add("ok","back");move(L,"112px");L.st.textContent="tool home";s.num.textContent=++s.tools;s.now.textContent=`Rule ${a.op.slice(3)}: 1,000 of 1,000. It comes home.`}
-  else if(k){L.st.textContent=k.right+" / 1,000";if(d)s.now.textContent+=d.signal>.01?" It learned more than expected: dopamine up.":d.signal<-.01?" It learned less than expected: dopamine down.":""}},fast?350:1000)}
+  else if(k){L.st.textContent=k.right+" / 1,000";if(d)s.now.textContent+=d.signal>.01?" It learned more than expected: dopamine up.":d.signal<-.01?" It learned less than expected: dopamine down.":""}};now?after():setTimeout(after,fast?350:1000)}
 function finish(s){for(const o of OPS)if(!s.lanes[o].l.classList.contains("ok"))s.lanes[o].l.classList.add("lost");
  const D=s.tail.filter(e=>e.what==="depth"),stop=s.tail.find(e=>e.what==="stopped");s.now.textContent=stop?"Stopped early: "+stop.why:s.tools?"Now the tools are chained together, up to 16 steps deep.":"No tool came home.";
  if(!D.length)return;const v=document.createElementNS(NS,"svg");v.setAttribute("viewBox","0 0 620 200");v.setAttribute("class","chart");v.setAttribute("role","img");v.setAttribute("aria-label",D.map(d=>`${d.depth} steps: checked ${Math.round(d.checked*100)}%, drafts ${Math.round(d.drafts*100)}%`).join("; "));
@@ -106,12 +106,13 @@ function finish(s){for(const o of OPS)if(!s.lanes[o].l.classList.contains("ok"))
 function result(){const a=sides.find(s=>s.dopa),b=sides.find(s=>!s.dopa),n=s=>s.b.filter(x=>x[0].kind==="stray").length,early=sides.some(s=>s.tail.some(e=>e.what==="stopped"));
  $("end").textContent=`With dopamine: ${a.tools} of 6 tools in ${n(a)} strays. Without: ${b.tools} of 6 in ${n(b)}.`+(early?" At least one run stopped early, so this is not a fair comparison.":"")}
 function step(){timer=null;let any=false;for(const s of sides){if(t<s.b.length){beat(s,s.b[t]);any=true}else if(!s.over){s.over=true;s.now.textContent="Finished straying. Waiting for the other run."}}
- t++;if(any)timer=setTimeout(step,fast?900:2700);else{sides.forEach(finish);result();$("play").textContent="Finished"}}
-$("play").onclick=()=>{if($("play").textContent==="Finished")return;if(timer){clearTimeout(timer);timer=null;$("play").textContent="Continue"}else{$("play").textContent="Pause";step()}};
+ t++;if(any)timer=setTimeout(step,fast?900:2700);else{sides.forEach(finish);result();done=true;$("play").textContent="Play again"}}
+function showResult(){build();now=true;for(const s of sides)for(const b of s.b)beat(s,b);now=false;sides.forEach(finish);result();done=true;$("play").textContent="Play the race"}
+$("play").onclick=()=>{if(done)build();if(timer){clearTimeout(timer);timer=null;$("play").textContent="Continue"}else{$("play").textContent="Pause";step()}};
 $("again").onclick=build;$("speed").onclick=()=>{fast=!fast;$("speed").textContent="Speed: "+(fast?"fast":"normal")};
 // Act 2
 const COPIES={never:"Never forgets",unused:"Forgets what it doesn't use",trust:"Forgets what stops working (dopamine)"};
-function river(){const S=RIVER[0],P=S.plan,CW=10,RH=17,LX=70,W=LX+S.days*CW,n=o=>"Rule "+o.slice(3),svg=(p,k,a,x)=>{const e=document.createElementNS(NS,k);for(const i in a)e.setAttribute(i,a[i]);if(x!=null)e.textContent=x;p.append(e);return e};
+function river(full){const S=RIVER[0],P=S.plan,CW=10,RH=17,LX=70,W=LX+S.days*CW,n=o=>"Rule "+o.slice(3),svg=(p,k,a,x)=>{const e=document.createElementNS(NS,k);for(const i in a)e.setAttribute(i,a[i]);if(x!=null)e.textContent=x;p.append(e);return e};
  let d=0,tm=null;const box={};$("copies").replaceChildren();
  for(const g in COPIES){const c=el("div","copy"),h=el("h3","",COPIES[g]),y=el("div","tally"),v=document.createElementNS(NS,"svg");v.setAttribute("viewBox",`0 0 ${W} ${S.tools.length*RH+24}`);v.setAttribute("class","grid");v.setAttribute("role","img");v.setAttribute("aria-label",COPIES[g]+", one square per tool per day");
   S.tools.forEach((o,i)=>{svg(v,"text",{x:0,y:i*RH+13},n(o));svg(v,"rect",{x:LX,y:i*RH+2,width:S.days*CW,height:RH-3,fill:"#E9EAEE"})});
@@ -129,8 +130,9 @@ function river(){const S=RIVER[0],P=S.plan,CW=10,RH=17,LX=70,W=LX+S.days*CW,n=o=
   show();if(d<S.days)tm=setTimeout(one,(hold||110)/(fast?3:1));else end()};
  const end=()=>{const z=RIVER[RIVER.length-1],b=box;$("now2").textContent=`After ${S.days} days, wrong answers: ${b.never.w} for the copy that never forgets, ${b.unused.w} for the one that forgets what it doesn't use, ${b.trust.w} for the one that forgets what stops working.`+(z.complete?"":" This run stopped early, so it is not complete.");$("play2").textContent="Play Act 2 again"};
  $("play2").onclick=()=>{if(d>=S.days){river();$("play2").click();return}if(tm){clearTimeout(tm);tm=null;$("play2").textContent="Continue"}else{$("play2").textContent="Pause";one()}};
- $("play2").textContent="Start Act 2";$("now2").textContent="";const c=RIVER[RIVER.length-1].calls;
- $("fair").textContent=`All three copies get the same tasks. The first two can't notice a turned rule, by design, so this shows how the idea works; it is not a fair contest. Extra model calls: ${c.never}, ${c.unused} and ${c.trust}.`+(S.dopamine?"":" The tools come from the run without dopamine, which brought more home.");show()}
-if(RIVER){$("act2").hidden=false;river()}
-$("banner").hidden=RUNS.every(r=>r[0].live);build();
+ $("play2").textContent="Play Act 2";$("now2").textContent="";const c=RIVER[RIVER.length-1].calls;
+ $("fair").textContent=`All three copies get the same tasks. The first two can't notice a turned rule, by design, so this shows how the idea works; it is not a fair contest. Extra model calls: ${c.never}, ${c.unused} and ${c.trust}.`+(S.dopamine?"":" The tools come from the run without dopamine, which brought more home.");show();
+ if(full){while(d<S.days){one();clearTimeout(tm)}tm=null;$("play2").textContent="Play the 100 days"}}
+if(RIVER){$("act2").hidden=false;river(true)}
+$("banner").hidden=RUNS.every(r=>r[0].live);showResult();
 </script></body></html>
