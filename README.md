@@ -1,5 +1,9 @@
 # Ithaka Diffusivity
 
+[![Marble head of a Greek goddess with a yellow band across the eyes. Text: The guardrails are off. Our baby's all grown up. You're so money you don't even know it. Dr. J's Happy Holiday Hackathon.](img/guardrails-wide.jpg)](https://charlesfinney.github.io/ithaka/dopamine-hacking/)
+
+**[Watch the demo: Dopamine Hacking](https://charlesfinney.github.io/ithaka/dopamine-hacking/)** · [Code and logs](dopamine-hacking/code)
+
 **A dopamine-inspired architecture for AI that strays, learns and comes home.**
 Charles Finney and Nathanael J. Bocker ([@TheRevEngineer1](https://x.com/TheRevEngineer1)), co-authors.
 
