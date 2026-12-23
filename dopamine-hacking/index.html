@@ -73,6 +73,8 @@ button.go,.next a.go{background:var(--prep);border-color:var(--prep);color:#000}
 .now{font-size:19px}#end{font-size:20px;font-weight:400;color:var(--prep)}.note{font-size:16px}.tally b{font-weight:600}footer{font-size:12px}
 @media(max-width:900px){h1{font-size:44px}h2{font-size:32px}.show{grid-template-columns:minmax(0,1fr);gap:28px}section{margin-top:56px}}
 @media(max-width:900px){.race section{margin:0}}
+.watch{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:48px;align-items:center;margin-top:48px}.watch video{display:block;width:100%;height:auto;border:1px solid var(--line);background:#000}.watch h3{font-size:32px;margin-bottom:16px}.watch ol{margin:0;padding-left:24px;color:var(--gray)}.watch li{margin:0 0 10px;max-width:60ch}
+@media(max-width:900px){.watch{grid-template-columns:minmax(0,1fr);gap:28px}}
 </style></head><body><main>
 <div class="lockup"><svg class="seal" viewBox="38 38 206 206" role="img" aria-label="Orbis Tertius seal"><g transform="translate(40.67 41.12)" fill="none" stroke="#F3EEE2"><circle cx="100" cy="100" r="93.37" stroke-width="5.5"/><circle cx="100" cy="100" r="86.27" stroke-width="3.37"/><ellipse cx="100" cy="64.3" rx="38.61" ry="37.24" stroke-width="5.94"/><ellipse cx="131.05" cy="115.96" rx="38.14" ry="38.92" stroke-width="5.94" transform="rotate(50.17 131.05 115.96)"/><ellipse cx="68.95" cy="115.96" rx="38.14" ry="38.92" stroke-width="5.94" transform="rotate(-50.17 68.95 115.96)"/><circle cx="100" cy="65.36" r="12.36" stroke-width="6.35"/><circle cx="131.04" cy="115.77" r="12.36" stroke-width="6.35"/><circle cx="68.96" cy="115.77" r="12.36" stroke-width="6.35"/></g></svg><div><b>Orbis Tertius Neolab</b><em><a href="https://en.wikipedia.org/wiki/Tl%C3%B6n,_Uqbar,_Orbis_Tertius" target="_blank" rel="noopener" title="About the Borges story behind the name: Tlön, Uqbar, Orbis Tertius">everything real was made up first</a></em></div></div>
 <nav aria-label="Ithaka project"><a href="https://charlesfinney.github.io/ithaka/">← Ithaka: the project</a><a href="https://charlesfinney.github.io/ithaka/#how">How it works</a><a href="https://github.com/charlesfinney/ithaka/tree/main/dopamine-hacking/code">Code and logs</a></nav>
@@ -81,6 +83,14 @@ button.go,.next a.go{background:var(--prep);border-color:var(--prep);color:#000}
 <h1>Ithaka: Dopamine Hacking</h1><p class="sub">Two copies of the same AI. Six hidden rules. Only one has dopamine.</p>
 <aside class="tldr" aria-label="Summary"><p class="label">TL;DR</p><p>An AI had to work out hidden rules by borrowing ideas from distant fields. It cracked one by thinking of an odometer, and when that rule later flipped, it noticed within two days and built a new tool. Press Play in section 03 to watch the real run.</p></aside>
 <p class="meta"><span><b>Author</b> Charles Finney</span><span><b>Run</b> 2026-12-23</span><span><b>Status</b> <span class="done">Run complete</span></span></p>
+<section class="watch"><video controls playsinline preload="none" width="1080" height="1350" poster="ithaka-demo-poster.jpg" aria-label="Captioned video of the real run, no sound"><source src="ithaka-demo.mp4" type="video/mp4"><a href="ithaka-demo.mp4">Download the video</a></video>
+<div><p class="label">Video // 67 seconds, no sound</p><h3>The whole run in about a minute</h3><ol>
+<li>We hide six rules from an AI. Can you spot the first one?</li>
+<li>Two copies of the AI look for them. One has a dopamine-like signal.</li>
+<li>Both think of an odometer, and both programs pass 1,000 of 1,000 tests.</li>
+<li>Act 1 ends in a tie: 1 of 6 tools each.</li>
+<li>Then the rule flips. The copy that never forgets gives 300 wrong answers in 1,000. The dopamine copy gives 40.</li>
+<li>The copy that never forgets can't notice a flipped rule, by design. One run is not proof.</li></ol></div></section>
 <div id="banner" hidden>Rehearsal: a person wrote these answers. No AI was used, and this is not a result.</div>
 <section><h2><span>01</span>Executive summary</h2><div class="exec"><div>
 <p><b>What this is.</b> <a href="https://charlesfinney.github.io/ithaka/">Ithaka</a> is an open research project. It asks whether an AI can leave what it knows, learn something useful in a distant field, and come home with a tool that really works. The model is the salmon. Most swim back to the river where they hatched. A few stray, and when the home river fails, the strays already live somewhere else.</p>
