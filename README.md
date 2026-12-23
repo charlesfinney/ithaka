@@ -1,9 +1,15 @@
-# Ithaka
+# Ithaka Diffusivity
 
-**Budgeted straying as an exit from subgraph matching.**
+**A dopamine-inspired architecture for AI that strays, learns and comes home.**
 Charles Finney and Nathanael J. Bocker ([@TheRevEngineer1](https://x.com/TheRevEngineer1)), co-authors.
 
 Site: https://charlesfinney.github.io/ithaka/ · Agent line, call or text: +1 (332) 249-3276
+
+## The idea
+
+Brains don't run on prediction alone. Dopamine helps them learn when things turn out better than expected. Stress warns them when the cost gets too high. Serotonin seems to help them wait. Ithaka borrows all three as design ideas: reward for learning, a budget, and patience.
+
+The long-term goal is a new architecture. The first step is smaller: test whether straying helps at all. These are analogies, not claims about how the brain works, and linking dopamine to machine learning is not new. What we want to test is the combination: reward for learning, straying like salmon, and bringing home only tools that pass a check.
 
 ## The question
 
@@ -55,5 +61,6 @@ Funded by $100 of inference credit on [Lyber](https://lyber.ai), from Dr. J's gi
 | Date | Entry |
 |---|---|
 | 2026-12-20 | Plan and hypotheses committed before any credit is spent. |
+| 2026-12-23 | New title, and the dopamine idea moved to the front. Hypotheses and kill conditions unchanged. No credit spent yet. |
 
 Every result goes here, failures too.
