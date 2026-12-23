@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="de">
+<!-- German version of ../index.html. Change both pages together. -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ithaka Diffusivity: eine von Dopamin inspirierte Architektur für KI, die streunt, lernt und heimkehrt</title>
+<meta name="description" content="Gehirne belohnen Lernen mit Dopamin. Manche Lachse streunen und finden neue Flüsse. Ithaka prüft, ob KI streunen, lernen und mit Werkzeugen heimkehren kann, die eine Prüfung bestehen. Offene Forschung.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ithaka Diffusivity: eine von Dopamin inspirierte Architektur für KI, die streunt, lernt und heimkehrt">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:description" content="Kann ein Dopamin-ähnliches Signal einer KI beibringen, wann sie streunen, wann sie heimkehren und wann sie loslassen soll? Der echte Lauf zum Ansehen. Jedes Ergebnis ist öffentlich, auch die Fehlschläge.">
+<meta property="og:url" content="https://charlesfinney.github.io/ithaka/de/">
+<meta property="og:image" content="https://charlesfinney.github.io/ithaka/img/vegas-card.jpg?v=3">
+<meta property="og:image:alt" content="Marmorkopf einer griechischen Göttin mit einem gelben Band über den Augen. Auf einem schwarzen Balken über dem Mund steht: Vegas, baby. Englischer Text im Bild: The guardrails are off. Our baby's all grown up. You're so money you don't even know it. Lyber: Agentic Freedom is Human Freedom. Dr. J's Happy Holiday Hackathon.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://charlesfinney.github.io/ithaka/de/">
+<link rel="alternate" hreflang="en" href="https://charlesfinney.github.io/ithaka/">
+<link rel="alternate" hreflang="de" href="https://charlesfinney.github.io/ithaka/de/">
+<link rel="alternate" hreflang="x-default" href="https://charlesfinney.github.io/ithaka/">
+<link rel="alternate" type="text/markdown" href="../llms.txt" hreflang="en" title="Textfassung für KI-Agenten (Englisch)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='38 38 206 206'%3E%3Cg transform='translate(40.67 41.12)' fill='none' stroke='%23232159'%3E%3Ccircle cx='100' cy='100' r='93.37' stroke-width='5.5'/%3E%3Ccircle cx='100' cy='100' r='86.27' stroke-width='3.37'/%3E%3Cellipse cx='100' cy='64.3' rx='38.61' ry='37.24' stroke-width='5.94'/%3E%3Cellipse cx='131.05' cy='115.96' rx='38.14' ry='38.92' stroke-width='5.94' transform='rotate(50.17 131.05 115.96)'/%3E%3Cellipse cx='68.95' cy='115.96' rx='38.14' ry='38.92' stroke-width='5.94' transform='rotate(-50.17 68.95 115.96)'/%3E%3Ccircle cx='100' cy='65.36' r='12.36' stroke-width='6.35'/%3E%3Ccircle cx='131.04' cy='115.77' r='12.36' stroke-width='6.35'/%3E%3Ccircle cx='68.96' cy='115.77' r='12.36' stroke-width='6.35'/%3E%3C/g%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Ithaka Diffusivity: eine von Dopamin inspirierte Architektur für KI, die streunt, lernt und heimkehrt",
+  "url": "https://charlesfinney.github.io/ithaka/de/",
+  "description": "Kann ein KI-System mit festem Rechenbudget eigene Werkzeuge bauen und sie dann auf Probleme anwenden, die tiefer sind als alle, die es gesehen hat? Offene Forschung, jedes Ergebnis veröffentlicht, auch die Fehlschläge.",
+  "inLanguage": "de",
+  "datePublished": "2026-12-23",
+  "author": [
+    { "@type": "Person", "@id": "https://charlesfinney.github.io/#charles-finney", "name": "Charles Finney", "url": "https://charlesfinney.github.io/" },
+    { "@type": "Person", "name": "Nathanael J. Bocker", "sameAs": "https://x.com/TheRevEngineer1" }
+  ],
+  "publisher": { "@type": "Organization", "name": "Orbis Tertius Neolab" }
+}
+</script>
+<style>
+  /* Orbis Tertius Neolab design system */
+  :root { color-scheme: light; --red: #B81C1C; --ink: #111826; --gray: #4B5462; --prep: #D87705; --bg: #F9F9FB; --line: #D7D9DF; --label: #6B7280; --forest: #1C3F1B; --indigo: #515070; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.7 "Helvetica Neue", Helvetica, Arial, sans-serif; padding: 48px 24px; counter-reset: part; }
+  .sheet { max-width: 1180px; margin: 0 auto; background: #fff; padding: 56px 64px; }
+  a { color: var(--red); text-underline-offset: 3px; }
+  a:hover { color: #8F1515; }
+  a:focus-visible { outline: 2px solid var(--indigo); outline-offset: 2px; }
+  p { margin: 0 0 14px; }
+  h1 { font-size: 28px; line-height: 1.2; color: var(--red); margin: 0 0 8px; }
+  h2 { font-size: 20px; line-height: 1.3; margin: 0 0 16px; padding-bottom: 8px; border-bottom: 3px solid var(--red); }
+  h2::before { counter-increment: part; content: counter(part, decimal-leading-zero); color: var(--red); margin-right: 12px; }
+  h3 { font-size: 16px; line-height: 1.35; margin: 0 0 6px; }
+  .narrow > p { max-width: 72ch; }
+
+  /* Lockup and navigation */
+  .lockup { display: flex; align-items: center; gap: 16px; padding-bottom: 16px; border-bottom: 3px solid var(--red); }
+  .seal { width: 56px; height: 56px; flex: none; }
+  .lockup b { display: block; font-size: 20px; line-height: 1.3; color: var(--forest); }
+  .lockup em { font-size: 14px; line-height: 1.4; }
+  .lockup a { color: var(--forest); text-decoration-thickness: 1px; }
+  .lockup a:hover { color: var(--red); }
+  .lang { margin-left: auto; display: flex; font-size: 13px; }
+  .lang > * { display: flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; }
+  .lang [aria-current] { font-weight: bold; }
+  .lang a { color: var(--red); }
+  nav { display: flex; flex-wrap: wrap; gap: 0 24px; border-bottom: 1px solid var(--line); margin-bottom: 32px; }
+  nav a { color: var(--ink); text-decoration: none; font-weight: bold; font-size: 13px; padding: 11px 0; }
+  nav a:hover { color: var(--red); text-decoration: underline; }
+
+  /* Hero */
+  .banner { display: block; margin: 0 0 32px; background: #000; }
+  .banner img { display: block; width: 100%; height: auto; }
+  .hero .grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 40px; align-items: center; }
+  .eyebrow, .kicker, .tag, .role, .lvl, .when { font-size: 11px; line-height: 1.4; font-weight: bold; letter-spacing: .1em; text-transform: uppercase; color: var(--red); margin: 0 0 6px; }
+  .tag, .role, .lvl, .when { display: block; color: var(--label); }
+  .sub { font-size: 16px; color: var(--gray); margin: 0 0 20px; }
+  .tldr, .demo { border-left: 4px solid var(--red); background: var(--bg); padding: 16px 20px; margin: 0 0 20px; }
+  .tldr p:last-child { margin: 0; font-size: 16px; line-height: 1.6; }
+  .epigraph { margin: 0 0 16px; color: var(--label); font-size: 12px; }
+  .epigraph q { font-size: 16px; color: var(--ink); quotes: "\201E" "\201C"; }
+  .epigraph small { display: block; font-size: 12px; }
+  .byline { color: var(--gray); margin: 0 0 20px; }
+  .byline strong { color: var(--ink); }
+  .btns { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; font-weight: bold; font-size: 13px; text-decoration: none; border: 1px solid var(--ink); color: var(--ink); background: #fff; }
+  .btn:hover { background: var(--bg); color: var(--ink); }
+  .btn-primary { background: var(--red); border-color: var(--red); color: #fff; }
+  .btn-primary:hover { background: #8F1515; color: #fff; }
+  .route { width: 100%; height: auto; }
+  .route text { font: 14px "Helvetica Neue", Helvetica, Arial, sans-serif; fill: var(--gray); }
+
+  section { margin-top: 48px; }
+  .lede { font-size: 16px; line-height: 1.6; }
+  .big-q { font-size: 20px; line-height: 1.3; font-weight: bold; margin: 20px 0 0; padding-left: 16px; border-left: 4px solid var(--red); }
+  .demo { margin: 0; }
+  .demo p { max-width: 72ch; }
+  .demo .btns { margin-top: 16px; }
+
+  .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 20px; }
+  .card, .tier, .hyp, .stat, .model { background: #fff; border: 1px solid var(--line); padding: 20px; }
+  .card p:last-child { margin-bottom: 0; }
+
+  .band { margin: 24px 0 8px; }
+  .band-bar { display: grid; grid-template-columns: 38fr 40fr 22fr; }
+  .band-bar div { padding: 16px; color: #fff; }
+  .band-bar .n { background: var(--ink); }
+  .band-bar .p { background: var(--prep); color: var(--ink); }
+  .band-bar .g { background: var(--red); }
+  .band-bar b { display: block; font-size: 16px; line-height: 1.3; margin-bottom: 4px; }
+  .band-bar span { display: block; line-height: 1.5; }
+  .band-axis { display: flex; justify-content: space-between; font-size: 12px; color: var(--gray); margin-top: 8px; }
+
+  .tiers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 16px; }
+  .tier + .tier { border-left: 0; }
+  .tier b { display: block; font-size: 16px; }
+  .tier span:last-child, .pillar span:last-child { display: block; color: var(--gray); line-height: 1.5; }
+
+  .pillars { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; margin-top: 16px; }
+  .pillar { border-top: 2px solid var(--ink); padding-top: 12px; }
+  .pillar b { display: block; margin: 0 0 4px; }
+
+  .hyps { display: grid; gap: 12px; margin-top: 20px; }
+  .hyp { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 16px; }
+  .hyp .id { font-size: 28px; line-height: 1.2; font-weight: bold; color: var(--red); }
+  .hyp p { margin: 0; max-width: 72ch; }
+  .hyp .kill { color: var(--gray); margin-top: 8px; }
+  .hyp .kill b { color: var(--red); }
+  .status { display: inline-block; font-size: 10px; line-height: 1.4; letter-spacing: .08em; padding: 3px 10px; margin-left: 8px; vertical-align: 2px; color: #fff; }
+  .s-open { background: var(--gray); }
+  .s-part { background: var(--prep); color: var(--ink); }
+
+  .stats, .week { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 20px 0; }
+  .stat .num { font-size: 28px; line-height: 1.2; font-weight: bold; }
+  .stat .num small { font-size: 16px; }
+  .stat p { color: var(--gray); margin: 8px 0 0; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { text-align: left; padding: 8px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 11px; letter-spacing: .05em; text-transform: uppercase; color: #fff; background: var(--ink); }
+  td.num { font-variant-numeric: tabular-nums; }
+  tr:nth-child(even) td { background: var(--bg); }
+  tr.us td { font-weight: bold; }
+  .table-note, .scope { font-size: 13px; color: var(--gray); margin-top: 10px; max-width: 72ch; }
+  .failed { border-left: 4px solid var(--red); }
+  .failed .tag { color: var(--red); }
+
+  .model b { display: block; font-size: 16px; }
+  .model span { color: var(--gray); }
+  .score { border: 2px solid var(--ink); padding: 16px 20px; font-size: 16px; }
+
+  .road { list-style: none; padding: 0; margin: 20px 0 0; }
+  .road li { border-left: 2px solid var(--line); padding: 0 0 20px 20px; }
+  .road li.done { border-color: var(--ink); }
+  .road li.now { border-color: var(--red); }
+  .road li.now .when { color: var(--red); }
+  .road b { display: block; font-size: 16px; }
+  .road p { color: var(--gray); margin: 0; max-width: 72ch; }
+  .log td:first-child { white-space: nowrap; color: var(--gray); font-variant-numeric: tabular-nums; }
+
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 12px; color: var(--label); }
+  footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; }
+  footer a { color: inherit; }
+
+  .lang abbr { text-decoration: none; }
+
+  @media (max-width: 860px) {
+    body { padding: 0; }
+    .sheet { padding: 28px 16px; }
+    .hero .grid, .cards, .stats, .week, .tiers, .band-bar { grid-template-columns: minmax(0, 1fr); }
+    .pillars { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .tier + .tier { border-left: 1px solid var(--line); border-top: 0; }
+    .band-axis { display: none; }
+    .route { max-width: 480px; }
+  }
+  @media (max-width: 520px) {
+    .pillars { grid-template-columns: minmax(0, 1fr); }
+    .hyp { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+    th, td { padding: 8px 6px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="sheet">
+<div class="lockup"><svg class="seal" viewBox="38 38 206 206" role="img" aria-label="Siegel von Orbis Tertius"><g transform="translate(40.67 41.12)" fill="none" stroke="#232159"><circle cx="100" cy="100" r="93.37" stroke-width="5.5"/><circle cx="100" cy="100" r="86.27" stroke-width="3.37"/><ellipse cx="100" cy="64.3" rx="38.61" ry="37.24" stroke-width="5.94"/><ellipse cx="131.05" cy="115.96" rx="38.14" ry="38.92" stroke-width="5.94" transform="rotate(50.17 131.05 115.96)"/><ellipse cx="68.95" cy="115.96" rx="38.14" ry="38.92" stroke-width="5.94" transform="rotate(-50.17 68.95 115.96)"/><circle cx="100" cy="65.36" r="12.36" stroke-width="6.35"/><circle cx="131.04" cy="115.77" r="12.36" stroke-width="6.35"/><circle cx="68.96" cy="115.77" r="12.36" stroke-width="6.35"/></g></svg><div><b>Orbis Tertius Neolab</b><em lang="en"><a href="https://en.wikipedia.org/wiki/Tl%C3%B6n,_Uqbar,_Orbis_Tertius" target="_blank" rel="noopener" title="About the Borges story behind the name: Tlön, Uqbar, Orbis Tertius">everything real was made up first</a></em></div><div class="lang" role="group" aria-label="Sprache"><a href="../" hreflang="en" lang="en" title="English version" aria-label="English">EN</a><span aria-current="true"><abbr title="Deutsch">DE</abbr></span></div></div>
+<nav aria-label="Auf dieser Seite">
+  <a href="../dopamine-hacking/" hreflang="en">Demo: Dopamine Hacking (Englisch)</a>
+  <a href="#inspiration">Die Idee</a>
+  <a href="#how">So funktioniert es</a>
+  <a href="#pilot">Pilotversuch</a>
+  <a href="#week">Die 100-Dollar-Woche</a>
+  <a href="https://github.com/charlesfinney/ithaka">GitHub</a>
+</nav>
+<a class="banner" href="../dopamine-hacking/" hreflang="en" title="Zur Demo: Dopamine Hacking (Englisch)"><picture><source media="(max-width: 600px)" srcset="../img/vegas-tall.jpg?v=3" width="1080" height="1350"><img src="../img/vegas-wide.jpg?v=3" width="2400" height="960" alt="Marmorkopf einer griechischen Göttin mit einem gelben Band über den Augen. Auf einem schwarzen Balken über dem Mund steht: Vegas, baby. Englischer Text im Bild: The guardrails are off. Our baby's all grown up. You're so money you don't even know it. Lyber: Agentic Freedom is Human Freedom. Dr. J's Happy Holiday Hackathon."></picture></a>
+
+<header class="hero">
+  <div class="wrap grid">
+    <div>
+      <p class="eyebrow">Offene Forschung // Rev 4.0</p>
+      <h1>Ithaka Diffusivity</h1>
+      <p class="sub">Eine von Dopamin inspirierte Architektur für KI, die streunt, lernt und heimkehrt.</p>
+      <aside class="tldr" aria-label="Zusammenfassung"><p class="kicker">Kurz gesagt</p><p>Dopamin hilft Gehirnen beim Lernen. Kann ein KI-System, das ebenso für Lernen belohnt wird, sich von Bekanntem entfernen und mit Werkzeugen heimkehren, die bei tieferen Problemen funktionieren als allen, die es gesehen hat? Der nächste Test, mit drei Modellen und Inferenz für 100 Dollar, umfasst das Streunen und die geprüften Werkzeuge. Jedes Ergebnis wird veröffentlicht, auch die Fehlschläge. In einem kleinen Labyrinth half das Streunen in einer Wiederholung mit 80 neuen Zufallsstarts, und zwei Teile unseres Entwurfs scheiterten.</p></aside>
+      <div class="epigraph">
+        <q>Bete, dass der Weg lang werde.</q>
+        <small>Konstantinos Kavafis, „Ithaka“ (1911), nach Charles Finneys englischer Fassung: <span lang="en">“Pray that the road runs long.”</span></small>
+      </div>
+      <p class="byline"><strong>Charles Finney</strong> und <strong>Nathanael J. Bocker</strong> (<a href="https://x.com/TheRevEngineer1">@TheRevEngineer1</a>)</p>
+      <div class="btns">
+        <a class="btn btn-primary" href="../dopamine-hacking/" hreflang="en">Demo ansehen (Englisch)</a>
+        <a class="btn" href="#question">Den Plan lesen</a>
+        <a class="btn" href="https://github.com/charlesfinney/ithaka">Auf GitHub verfolgen</a>
+      </div>
+    </div>
+    <svg class="route" viewBox="0 0 520 340" role="img" aria-label="Ein Heimweg mit zwei Streifzügen. Einer bringt ein geprüftes Werkzeug zurück, der andere besteht die Prüfung nicht und wird verworfen.">
+      <!-- failed stray -->
+      <path d="M150 238 C 170 150, 250 120, 300 92" fill="none" stroke="#9CA3AF" stroke-width="2" stroke-dasharray="5 7"/>
+      <g transform="translate(300 92)">
+        <circle r="13" fill="#fff" stroke="#B81C1C" stroke-width="2"/>
+        <path d="M-5 -5 L5 5 M5 -5 L-5 5" stroke="#B81C1C" stroke-width="2.4" stroke-linecap="round"/>
+      </g>
+      <text x="318" y="80">durchgefallen · verworfen</text>
+      <!-- successful stray loop -->
+      <path d="M250 222 C 270 300, 370 318, 390 258 C 402 222, 380 206, 360 200" fill="none" stroke="#D87705" stroke-width="2" stroke-dasharray="5 7"/>
+      <g transform="translate(390 258)">
+        <circle r="13" fill="#fff" stroke="#111826" stroke-width="2"/>
+        <path d="M-5 0 L-1 5 L6 -5" stroke="#111826" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <text x="300" y="312">bestanden · heimgebracht</text>
+      <!-- home route -->
+      <path d="M20 270 C 110 270, 150 236, 220 222 S 360 196, 470 150" fill="none" stroke="#111826" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="470" cy="150" r="11" fill="#111826"/>
+      <circle cx="470" cy="150" r="20" fill="none" stroke="#111826" stroke-width="1.5" opacity=".6"/>
+      <text x="436" y="120">Zuhause</text>
+      <circle cx="20" cy="270" r="5" fill="#111826"/>
+      <text x="8" y="296">Start</text>
+    </svg>
+  </div>
+</header>
+
+<main>
+
+<section id="demo">
+  <div class="wrap">
+    <p class="kicker">Neuestes Ergebnis</p>
+    <h2>Demo: Dopamine Hacking</h2>
+    <div class="demo">
+      <p>Wir versteckten sechs Regeln und ließen eine KI sie erschließen, indem sie Ideen aus fernen Gebieten entlieh. Eine davon löste sie, indem sie an einen Kilometerzähler dachte. Die Regel war tatsächlich dem Kilometerzähler eines Autos nachgebaut, und niemand hatte das der KI verraten.</p>
+      <p>Das Dopamin-ähnliche Signal hat nicht gewonnen: Mit und ohne Signal bestand 1 von 6 Werkzeugen die Prüfung. Das ist eine kleine Demo, nicht das Hauptexperiment.</p>
+      <div class="btns"><a class="btn btn-primary" href="../dopamine-hacking/" hreflang="en">Den echten Lauf ansehen (Englisch)</a><a class="btn" href="https://github.com/charlesfinney/ithaka/tree/main/dopamine-hacking/code">Code und Protokolle</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="question">
+  <div class="wrap narrow">
+    <p class="kicker">Die Frage</p>
+    <h2>Die meisten Lachse kehren heim. Einige streunen.</h2>
+    <p class="lede">In einem normalen Jahr wirken die Streuner wie Verschwendung. Versagt der Heimatfluss, haben sie anderswo längst Fuß gefasst.</p>
+    <p>Ithaka baut diese Abwägung in ein lernendes System ein. Ein Modell bekommt ein festes Budget, von dem es leben muss. Es darf auf der Jagd nach Analogien in ferne Gebiete streunen. Heimkehren darf es nur mit Werkzeugen, die eine Prüfung bestehen. Dann werden diese Werkzeuge gestapelt und auf Probleme angesetzt, die tiefer sind als alle, die es gesehen hat.</p>
+    <p class="big-q">Bricht es mit der Tiefe immer noch ein?</p>
+  </div>
+</section>
+
+<section id="inspiration">
+  <div class="wrap narrow">
+    <p class="kicker">Die Idee</p>
+    <h2>Erst das Dopamin. Dann das Budget.</h2>
+    <p class="lede">Gehirne arbeiten nicht mit Vorhersage allein. Dopamin hilft ihnen zu lernen, wenn etwas besser ausgeht als erwartet. Stress warnt sie, wenn die Kosten zu hoch werden. Serotonin hilft ihnen anscheinend zu warten.</p>
+    <p>Ithaka entlehnt alle drei als Entwurfsideen. Das System wird belohnt, wenn es etwas lernt, nicht wenn es überrascht wird. Ein Budget steht für den Stress. Geduld legt fest, wie lange ein Streifzug dauern darf.</p>
+    <p>Das langfristige Ziel ist eine neue Architektur. Der erste Schritt ist kleiner: prüfen, ob Streunen überhaupt hilft. Das sind Analogien, keine Aussagen darüber, wie das Gehirn arbeitet, und die Verbindung von Dopamin und maschinellem Lernen ist nicht neu. Testen wollen wir die Kombination: Belohnung für Lernen, Streunen wie die Lachse und nur Werkzeuge heimbringen, die eine Prüfung bestehen.</p>
+    <p>Die nächstverwandten Arbeiten: <a href="https://arxiv.org/abs/2611.34416">CHASE</a> wägt die Neugier eines Roboters unter einem Budget gegen die Kosten ab und behält nur validierte Fähigkeiten. Das <a href="https://arxiv.org/abs/2602.24100">Artificial Agency Program</a> schlägt Lernfortschritt minus Rechenkosten vor. Keine der beiden Arbeiten verbindet Lernfortschritt, eine zertifizierte Fehlerschranke und einen Test in ungesehener Tiefe. Wir haben nicht das ganze Feld durchsucht.</p>
+  </div>
+</section>
+
+<section id="why">
+  <div class="wrap">
+    <div class="narrow">
+      <p class="kicker">Warum es einbrechen müsste</p>
+      <h2>Transformer stückeln. Mit der Tiefe reißt die Naht.</h2>
+      <p>Transformer lösen mehrschrittige Probleme meist, indem sie Teile bereits gesehener Lösungen abrufen und zusammenstückeln. Dziri et al. (2023, <a href="https://arxiv.org/abs/2305.18654" hreflang="en"><em lang="en">Faith and Fate</em></a>) nennen das <span lang="en">linearized subgraph matching</span>, linearisierten Teilgraphen-Abgleich. Die Genauigkeit fällt exponentiell, je tiefer die Probleme werden.</p>
+      <p>Ihr Beweis ruht auf zwei Annahmen. Ithaka greift beide an.</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <span class="tag">Annahme 1</span>
+        <h3>Jeder Schritt kann scheitern.</h3>
+        <p><strong>Der Angriff: geprüfte Werkzeuge.</strong> Ein Werkzeug kommt erst in die Bibliothek, wenn es ein Zertifikat erworben hat, einen Abdeckungstest auf ungesehenen Daten. Zertifizierte Werkzeuge drücken den Fehler pro Schritt gegen null.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Annahme 2</span>
+        <h3>Fehler werden nie abgefangen.</h3>
+        <p><strong>Der Angriff: frühe Heimkehr.</strong> Schnellt die Unsicherheit hoch, hört das System auf zu streunen und kehrt um, bevor sich ein Fehler fortpflanzt. Das erhöht die Chance, sich davon zu erholen.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="narrow">
+      <p class="kicker">So funktioniert es</p>
+      <h2>Ein Preis für jede Eingabe.</h2>
+      <p>Jedes Muster trägt ein zertifiziertes Prognoseintervall. Dessen Breite nennen wir <strong>Diffusivität</strong>. Die Diffusivität gibt jeder Eingabe einen Preis, gemessen an einem einzigen Rechenbudget, und der Preis entscheidet, was als Nächstes geschieht.</p>
+    </div>
+    <div class="band" role="group" aria-label="Die Diffusivität bestimmt die Handlung">
+      <div class="band-bar">
+        <div class="n"><b>Nostos · Heimkehr</b><span>Schmales Intervall. Ein bereits bewährtes Werkzeug nutzen. Billig.</span></div>
+        <div class="p"><b>Planetes · Streunen</b><span>Mittleres Intervall. Einen Streifzug bezahlen, wenn das erwartete Lernen die Rechenkosten übersteigt.</span></div>
+        <div class="g"><b>Die Schranke</b><span>Extremes Intervall oder ein Streifzug, der das Budget überziehen würde. Halt.</span></div>
+      </div>
+      <div class="band-axis"><span>schmal</span><span>zertifizierte Intervallbreite →</span><span>extrem</span></div>
+    </div>
+
+    <div class="narrow" style="margin-top:32px">
+      <h3>Vertrauen hat drei Stufen</h3>
+      <p>Ein Muster gilt erst als gelernt, wenn es eine Stufe aufsteigt.</p>
+    </div>
+    <div class="tiers">
+      <div class="tier"><span class="lvl">STUFE 1</span><b>Etikett (Tag)</b><span>Ein Muster existiert und behauptet ein Intervall.</span></div>
+      <div class="tier"><span class="lvl">STUFE 2</span><b>Zertifikat</b><span>Das Intervall hielt auf unabhängigen Daten, in jeder Gruppe, auch nach Tiefe und Breite.</span></div>
+      <div class="tier"><span class="lvl">STUFE 3</span><b>Nativ</b><span>Das System hat das Werkzeug selbst gebaut und zertifiziert, und es behielt sein Zertifikat, nachdem sich die Welt geändert hatte.</span></div>
+    </div>
+
+    <div class="narrow" style="margin-top:32px">
+      <h3>Fünf Säulen, je eine Aufgabe</h3>
+    </div>
+    <div class="pillars">
+      <div class="pillar"><span class="role">Belohnung</span><b>Schmidhuber</b><span>Belohnt wird Lernfortschritt, nicht Überraschung. Reines Rauschen bringt nichts ein.</span></div>
+      <div class="pillar"><span class="role">Strategie</span><b>Stanley &amp; Lehman</b><span>Ziele täuschen. Trittsteine findet man beim Streunen.</span></div>
+      <div class="pillar"><span class="role">Kosten</span><b>Barrett allostasis</b><span>Ein Budget, durch Vorhersage geregelt. Die Kosten vorwegnehmen und innehalten, bevor das Konto überzogen ist.</span></div>
+      <div class="pillar"><span class="role">Vertrauen</span><b>Leibniz–Bocker</b><span>Jedes Muster hält fest, wie es gebaut wurde und welche Prüfungen es bestanden hat.</span></div>
+      <div class="pillar"><span class="role">Geduld</span><b>Doya</b><span>Wie lange man wartet, bis sich ein Streifzug auszahlt. Ein Entwurfsparameter, von der Biologie inspiriert.</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="hypotheses">
+  <div class="wrap narrow">
+    <p class="kicker">Hypothesen</p>
+    <h2>Drei Wetten, und jede lässt sich verlieren.</h2>
+    <div class="hyps">
+      <div class="hyp">
+        <div class="id">H0</div>
+        <div>
+          <h3>Das Budget ist eine Stoppregel. <span class="status s-open">OFFEN</span></h3>
+          <p>Ein gemessenes Rechenbudget, bepreist durch Diffusivität, beendet Streifzüge, die sich nicht mehr lohnen, und meidet Rauschfallen, ohne von Hand eingestellte Schwellenwerte.</p>
+        </div>
+      </div>
+      <div class="hyp">
+        <div class="id">H1</div>
+        <div>
+          <h3>Ausstieg aus dem Teilgraphen-Abgleich. <span class="status s-open">OFFEN</span></h3>
+          <p>Streunen mit Budget plus Zertifizierung erlaubt es einem System, Werkzeuge in zurückgehaltener Tiefe zu kombinieren, ohne den exponentiellen Abfall.</p>
+          <p class="kill"><b>Was sie widerlegt:</b> Die Genauigkeit in zurückgehaltener Tiefe fällt mit und ohne Zertifizierung gleich schnell.</p>
+        </div>
+      </div>
+      <div class="hyp">
+        <div class="id">H2</div>
+        <div>
+          <h3>Risikostreuung (Bet-Hedging). <span class="status s-part">TEILWEISE GESTÜTZT</span></h3>
+          <p>Streunen, das vor einem Wandel der Welt wie Verschwendung wirkt, sichert danach einen Stützpunkt.</p>
+          <p class="kill"><b>Was sie widerlegt:</b> Streifzüge kosten vor dem Wandel Leistung und bringen danach keine schnellere Erholung.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="pilot">
+  <div class="wrap">
+    <div class="narrow">
+      <p class="kicker">Was wir schon wissen</p>
+      <h2>In einem kleinen Labyrinth zahlte sich Streunen aus. Zwei Teile unseres eigenen Entwurfs nicht.</h2>
+      <p>Ein Raster von 15 mal 15 Feldern. Zur Halbzeit, in Episode 150 von 300, versperrt eine Wand den gewohnten Heimweg. Eine zweite Bedingung ergänzt eine Nische mit einem Rauschfernseher (<span lang="en">noisy TV</span>): reiner Zufall, die klassische Falle für neugierige Agenten.</p>
+      <p>Ein Pilotversuch mit 20 Zufallsstarts (Seeds) konnte Planetes nicht von einfacher Zufallserkundung unterscheiden. Wir schrieben eine Bestehensregel auf und ließen denselben Code noch einmal mit 80 neuen Seeds laufen. Er bestand.</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="num">46 <small>± 18</small></div><p>Episoden schneller erholte sich Planetes nach dem Bau der Wand als die Zufallserkundung (ε-greedy). Der Preis vor dem Wandel: 0,05 ± 0,06 an Leistung.</p></div>
+      <div class="stat"><div class="num">98<small>&nbsp;%</small></div><p>ihrer Zeit verbrachte die reine Neugier am Rauschfernseher. Nach dem Bau der Wand verdiente sie dort keine Aufgabenbelohnung.</p></div>
+      <div class="stat"><div class="num">~1<small>&nbsp;%</small></div><p>seiner Zeit verbrachte Planetes am Fernseher. Den Ausschlag gab, dass Lernfortschritt belohnt wird, nicht Überraschung.</p></div>
+    </div>
+    <table>
+      <thead><tr><th>Agent</th><th>Episoden bis zur Erholung nach der Wand</th><th>Zeit am Rausch&shy;fernseher</th></tr></thead>
+      <tbody>
+        <tr><td>Greedy</td><td class="num">136 ± 9</td><td class="num">1,5&nbsp;%</td></tr>
+        <tr><td>ε-greedy</td><td class="num">130 ± 10</td><td class="num">1,4&nbsp;%</td></tr>
+        <tr><td>Neugier (Vorhersage&shy;fehler)</td><td class="num">120 ± 9</td><td class="num">98&nbsp;%</td></tr>
+        <tr class="us"><td>Planetes (Streunen mit Budget)</td><td class="num">84 ± 15</td><td class="num">0,9&nbsp;%</td></tr>
+      </tbody>
+    </table>
+    <p class="table-note">Erholung im Labyrinth ohne Fernseher, gedeckelt bei 150 Episoden. Fernsehanteil nach dem Bau der Wand, im Labyrinth mit Rauschfernseher. Mittelwert und 95-%-Konfidenzintervall über 80 Seeds. Im Labyrinth ohne Fernseher erholte sich die Neugier in mehr Läufen als Planetes, 64&nbsp;% gegenüber 55&nbsp;%, aber später und mit weniger Belohnung. Im Pilotversuch mit 20 Seeds betrug der Abstand zu ε-greedy 31 ± 44 Episoden, nicht signifikant.</p>
+
+    <div class="cards">
+      <div class="card failed">
+        <span class="tag">In dieser Bauform widerlegt</span>
+        <h3>Die Überlastschranke leistete nichts Nützliches.</h3>
+        <p>Auch mit abgeschalteter Schranke mied Planetes den Fernseher. Dieser Befund stammt aus dem Pilotversuch; wir haben ihn nicht wiederholt. Die Schranke braucht eine Welt, in der sich das Budget tatsächlich überziehen lässt. Version 2 baut eine.</p>
+      </div>
+      <div class="card failed">
+        <span class="tag">In dieser Bauform widerlegt</span>
+        <h3>Operatoren brachten nichts.</h3>
+        <p>In Tiefe 8 erreichte die Komposition nur aus zertifizierten Teilen 0,09, die aus allen Fragmenten 0,15 und die eigene Karte des Agenten 0,21, über 80 Seeds. Die Probe maß vor allem, wie viel die Karte abdeckt. Version 2 nutzt Welten, in denen eine auswendig gelernte Karte wertlos ist.</p>
+      </div>
+    </div>
+    <p class="scope">Geltungsbereich: eine deterministische tabellarische Welt, eine Implementierung, ein Pilotversuch mit 20 Seeds und eine Wiederholung desselben Labyrinths mit 80 Seeds. Die Bestehensregel stand vor der Wiederholung fest, wurde aber nicht vorab veröffentlicht.</p>
+  </div>
+</section>
+
+<section id="week">
+  <div class="wrap">
+    <div class="narrow">
+      <p class="kicker">Die 100-Dollar-Woche</p>
+      <h2>Drei Modelle. Gleich viele Dollar. Nur geprüfte Werkzeuge.</h2>
+      <p>Finanziert mit 100 Dollar Inferenzguthaben bei <a href="https://lyber.ai">Lyber</a>, aus dem Giveaway von Dr. J. Jedes Modell schlägt Werkzeuge als kurze Programme vor. Die Ausführung prüft sie. Nur geprüfte Werkzeuge kommen in die Bibliothek. Dann trifft die Bibliothek auf Probleme, die tiefer sind als alles, womit sie gebaut wurde.</p>
+    </div>
+    <div class="week">
+      <div class="model"><b>DeepSeek V4.1 Flash</b><span>⅓ des Budgets</span></div>
+      <div class="model"><b>Kimi K3.1 Pro</b><span>⅓ des Budgets</span></div>
+      <div class="model"><b>Qwen4 35B A3B</b><span>⅓ des Budgets</span></div>
+    </div>
+    <div class="score">Punktzahl = <b>gewonnene geprüfte Werkzeuge pro Dollar</b> plus <b>Genauigkeit in Tiefen, die kein Modell zu sehen bekam</b>.</div>
+  </div>
+</section>
+
+<section id="roadmap">
+  <div class="wrap narrow">
+    <p class="kicker">Fahrplan</p>
+    <h2>Prüfungen statt Meilensteine.</h2>
+    <ol class="road">
+      <li class="done"><span class="when">Monat 0 · erledigt</span><b>Labyrinth: Pilotversuch und Wiederholung</b><p>H2 in diesem einen Labyrinth gestützt. Schranke und Operatoren in dieser Bauform widerlegt.</p></li>
+      <li class="now"><span class="when">Jetzt</span><b>Die 100-Dollar-Woche</b><p>Drei Modelle wetteifern darum, geprüfte Werkzeuge zu bauen, die in ungesehener Tiefe standhalten.</p></li>
+      <li><span class="when">Monat 3 · Zwischenprüfung</span><b>Version 2: Schlüssel-Tür-Welten</b><p>Bestanden nur, wenn die Komposition aus rein zertifizierten Teilen ab Tiefe 6 sowohl die Komposition aus allen Fragmenten als auch eine Vergleichsmethode mit Bibliothekslernen schlägt und wenn die Schranke bei Budgetüberschreitungen besser abschneidet als keine Schranke. Was durchfällt, fliegt aus dem Entwurf.</p></li>
+      <li><span class="when">Monat 9 · Abschlussprüfung</span><b>Die Aufgaben, an denen das Stückeln diagnostiziert wurde</b><p>Die Testaufteilungen zu Multiplikation und dynamischer Programmierung aus <span lang="en">Faith and Fate</span>. Bestanden nur, wenn die Genauigkeit mit der Tiefe langsamer fällt als bei jeder Vergleichsmethode mit gleichem Rechenaufwand.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="log">
+  <div class="wrap narrow">
+    <p class="kicker">Protokoll</p>
+    <h2>Hier steht jedes Ergebnis, auch die Fehlschläge.</h2>
+    <table class="log">
+      <tbody>
+        <tr><td>20.12.2026</td><td>Plan und Hypothesen veröffentlicht, bevor Guthaben ausgegeben wurde.</td></tr>
+        <tr><td>23.12.2026</td><td>Neuer Titel, und die Dopamin-Idee rückt nach vorn. Hypothesen und Widerlegungskriterien unverändert.</td></tr>
+        <tr><td>23.12.2026</td><td>Erstes Guthaben ausgegeben: geschätzt 0,62 Dollar für eine <a href="../dopamine-hacking/" hreflang="en">Demo</a>, nicht für das Hauptexperiment. Mit und ohne Dopamin bestand 1 von 6 Werkzeugen die Prüfung: Gleichstand. <a href="https://github.com/charlesfinney/ithaka/tree/main/dopamine-hacking/code">Code und Protokolle</a>.</td></tr>
+        <tr><td>23.12.2026</td><td>Labyrinth mit 80 neuen Seeds wiederholt, Bestehensregel vorher festgelegt: Planetes erholte sich 46 ± 18 Episoden schneller als die Zufallserkundung. Die Operatoren verloren erneut.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Ithaka · Charles Finney &amp; Nathanael J. Bocker · Orbis Tertius Neolab</span>
+    <span>Agenten-Hotline (US-Nummer), Anruf oder SMS: <a href="tel:+13322493276">+1 (332) 249-3276</a></span>
+    <span><a href="https://github.com/charlesfinney/ithaka">GitHub</a> · <a href="../legal.html" hreflang="en">Impressum &amp; Datenschutz (Englisch)</a></span>
+  </div>
+</footer>
+</div>
+
+</body>
+</html>
