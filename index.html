@@ -61,7 +61,8 @@
   .lockup a { color: var(--forest); text-decoration-thickness: 1px; }
   .lockup a:hover { color: var(--red); }
   .lang { margin-left: auto; display: flex; font-size: 13px; }
-  .lang > * { display: flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; }
+  .lang > * { display: flex; align-items: center; justify-content: center; gap: 6px; padding: 0 6px; min-width: 44px; min-height: 44px; }
+  .lang img { display: block; width: 21px; height: 14px; outline: 1px solid rgba(0,0,0,.15); }
   .lang [aria-current] { font-weight: bold; }
   .lang a { color: var(--red); }
   nav { display: flex; flex-wrap: wrap; gap: 0 24px; border-bottom: 1px solid var(--line); margin-bottom: 32px; }
@@ -173,6 +174,7 @@
     .route { max-width: 480px; }
   }
   @media (max-width: 520px) {
+    .lang > * { flex-direction: column; gap: 3px; padding: 0; }
     .pillars { grid-template-columns: minmax(0, 1fr); }
     .hyp { grid-template-columns: minmax(0, 1fr); gap: 4px; }
     th, td { padding: 8px 6px; }
@@ -182,7 +184,7 @@
 <body>
 
 <div class="sheet">
-<div class="lockup"><svg class="seal" viewBox="38 38 206 206" role="img" aria-label="Orbis Tertius seal"><g transform="translate(40.67 41.12)" fill="none" stroke="#232159"><circle cx="100" cy="100" r="93.37" stroke-width="5.5"/><circle cx="100" cy="100" r="86.27" stroke-width="3.37"/><ellipse cx="100" cy="64.3" rx="38.61" ry="37.24" stroke-width="5.94"/><ellipse cx="131.05" cy="115.96" rx="38.14" ry="38.92" stroke-width="5.94" transform="rotate(50.17 131.05 115.96)"/><ellipse cx="68.95" cy="115.96" rx="38.14" ry="38.92" stroke-width="5.94" transform="rotate(-50.17 68.95 115.96)"/><circle cx="100" cy="65.36" r="12.36" stroke-width="6.35"/><circle cx="131.04" cy="115.77" r="12.36" stroke-width="6.35"/><circle cx="68.96" cy="115.77" r="12.36" stroke-width="6.35"/></g></svg><div><b>Orbis Tertius Neolab</b><em><a href="https://en.wikipedia.org/wiki/Tl%C3%B6n,_Uqbar,_Orbis_Tertius" target="_blank" rel="noopener" title="About the Borges story behind the name: Tlön, Uqbar, Orbis Tertius">everything real was made up first</a></em></div><div class="lang" role="group" aria-label="Language"><span aria-current="true"><abbr title="English">EN</abbr></span><a href="de/" hreflang="de" lang="de" title="Deutsch" aria-label="Deutsch">DE</a><a href="uk/" hreflang="uk" lang="uk" title="Українська" aria-label="Українська">УКР</a></div></div>
+<div class="lockup"><svg class="seal" viewBox="38 38 206 206" role="img" aria-label="Orbis Tertius seal"><g transform="translate(40.67 41.12)" fill="none" stroke="#232159"><circle cx="100" cy="100" r="93.37" stroke-width="5.5"/><circle cx="100" cy="100" r="86.27" stroke-width="3.37"/><ellipse cx="100" cy="64.3" rx="38.61" ry="37.24" stroke-width="5.94"/><ellipse cx="131.05" cy="115.96" rx="38.14" ry="38.92" stroke-width="5.94" transform="rotate(50.17 131.05 115.96)"/><ellipse cx="68.95" cy="115.96" rx="38.14" ry="38.92" stroke-width="5.94" transform="rotate(-50.17 68.95 115.96)"/><circle cx="100" cy="65.36" r="12.36" stroke-width="6.35"/><circle cx="131.04" cy="115.77" r="12.36" stroke-width="6.35"/><circle cx="68.96" cy="115.77" r="12.36" stroke-width="6.35"/></g></svg><div><b>Orbis Tertius Neolab</b><em><a href="https://en.wikipedia.org/wiki/Tl%C3%B6n,_Uqbar,_Orbis_Tertius" target="_blank" rel="noopener" title="About the Borges story behind the name: Tlön, Uqbar, Orbis Tertius">everything real was made up first</a></em></div><div class="lang" role="group" aria-label="Language"><span aria-current="true"><img src="img/flag-en.svg" width="21" height="14" alt=""><abbr title="English">EN</abbr></span><a href="de/" hreflang="de" lang="de" title="Deutsch" aria-label="Deutsch"><img src="img/flag-de.svg" width="21" height="14" alt="">DE</a><a href="uk/" hreflang="uk" lang="uk" title="Українська" aria-label="Українська"><img src="img/flag-uk.svg" width="21" height="14" alt="">УКР</a></div></div>
 <nav aria-label="On this page">
   <a href="dopamine-hacking/">Demo: Dopamine Hacking</a>
   <a href="#inspiration">The idea</a>
