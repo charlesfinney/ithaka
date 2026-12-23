@@ -1,6 +1,6 @@
 # Ithaka Diffusivity
 
-[![Marble head of a Greek goddess with a yellow band across the eyes. Text: The guardrails are off. Our baby's all grown up. You're so money you don't even know it. Dr. J's Happy Holiday Hackathon.](img/guardrails-wide.jpg)](https://charlesfinney.github.io/ithaka/dopamine-hacking/)
+[![Marble head of a Greek goddess with a yellow band across the eyes. A black bar over the mouth says: Vegas, baby. Text: The guardrails are off. Our baby's all grown up. What strays in Vegas comes home. Dr. J's Happy Holiday Hackathon.](img/vegas-wide.jpg)](https://charlesfinney.github.io/ithaka/dopamine-hacking/)
 
 **[Watch the demo: Dopamine Hacking](https://charlesfinney.github.io/ithaka/dopamine-hacking/)** · [Code and logs](dopamine-hacking/code)
 
