@@ -189,7 +189,7 @@
       <p class="eyebrow">Open research // Rev 4.0</p>
       <h1>Ithaka Diffusivity</h1>
       <p class="sub">A dopamine-inspired architecture for AI that strays, learns and comes home.</p>
-      <aside class="tldr" aria-label="Summary"><p class="kicker">TL;DR</p><p>Can an AI system rewarded for learning, the way dopamine helps brains learn, stray from what it knows and come home with tools that work on problems deeper than any it has seen? The next test, with three models and $100 of inference, covers the straying and the checked tools. Every result is published, failures included. In a first small maze pilot, one idea partly held up and two parts of our design failed.</p></aside>
+      <aside class="tldr" aria-label="Summary"><p class="kicker">TL;DR</p><p>Can an AI system rewarded for learning, the way dopamine helps brains learn, stray from what it knows and come home with tools that work on problems deeper than any it has seen? The next test, with three models and $100 of inference, covers the straying and the checked tools. Every result is published, failures included. In a small maze, straying helped in a rerun with 80 new random starts, and two parts of our design failed.</p></aside>
       <div class="epigraph">
         <q>Pray that the road runs long.</q>
         <small>C. P. Cavafy, “Ithaka” (1911)</small>
@@ -258,6 +258,7 @@
     <p class="lede">Brains don't run on prediction alone. Dopamine helps them learn when things turn out better than expected. Stress warns them when the cost gets too high. Serotonin seems to help them wait.</p>
     <p>Ithaka borrows all three as design ideas. The system earns reward for learning something, not for being surprised. A budget stands in for stress. Patience sets how long a stray may stay out.</p>
     <p>The long-term goal is a new architecture. The first step is smaller: test whether straying helps at all. These are analogies, not claims about how the brain works, and linking dopamine to machine learning is not new. What we want to test is the combination: reward for learning, straying like salmon, and bringing home only tools that pass a check.</p>
+    <p>Closest work: <a href="https://arxiv.org/abs/2611.34416">CHASE</a> weighs a robot's curiosity against cost under a budget and keeps only validated skills. The <a href="https://arxiv.org/abs/2602.24100">Artificial Agency Program</a> proposes learning progress minus compute cost. Neither combines learning progress, a certified error bound and a test at unseen depth. We have not searched the whole field.</p>
   </div>
 </section>
 
@@ -359,38 +360,39 @@
   <div class="wrap">
     <div class="narrow">
       <p class="kicker">What we already know</p>
-      <h2>The 20-seed maze pilot backed one bet and killed two parts of our own design.</h2>
+      <h2>In a small maze, straying paid. Two parts of our own design did not.</h2>
       <p>A 15-by-15 grid. Halfway through, at episode 150 of 300, a wall blocks the habitual route home. A second condition adds a noisy-TV alcove: pure randomness, the classic trap for curious agents.</p>
+      <p>A 20-seed pilot could not tell Planetes from simple random exploration. We wrote down a pass rule and ran the same code once more on 80 new seeds. It passed.</p>
     </div>
     <div class="stats">
-      <div class="stat"><div class="num">57 <small>± 44</small></div><p>episodes faster to recover than greedy after the wall went up. Planetes paid about 0.09 in performance before the shift.</p></div>
-      <div class="stat"><div class="num">98<small>%</small></div><p>of plain curiosity's time went to the noisy TV. It earned zero task reward at every bonus weight tested.</p></div>
+      <div class="stat"><div class="num">46 <small>± 18</small></div><p>episodes faster to recover than random exploration (ε-greedy) after the wall went up. The price before the shift: 0.05 ± 0.06 in performance.</p></div>
+      <div class="stat"><div class="num">98<small>%</small></div><p>of plain curiosity's time went to the noisy TV. It earned no task reward there after the wall went up.</p></div>
       <div class="stat"><div class="num">~1<small>%</small></div><p>of Planetes' time went to the TV. Rewarding learning progress, not surprise, did the work.</p></div>
     </div>
     <table>
       <thead><tr><th>Agent</th><th>Episodes to recover after the wall</th><th>Time at the noisy TV</th></tr></thead>
       <tbody>
-        <tr><td>Greedy</td><td class="num">129 ± 24</td><td class="num">2.0%</td></tr>
-        <tr><td>ε-greedy</td><td class="num">103 ± 27</td><td class="num">1.8%</td></tr>
-        <tr><td>Curiosity (prediction error)</td><td class="num">120 ± 22</td><td class="num">98%</td></tr>
-        <tr class="us"><td>Planetes (budgeted straying)</td><td class="num">71.5 ± 33</td><td class="num">1.1%</td></tr>
+        <tr><td>Greedy</td><td class="num">136 ± 9</td><td class="num">1.5%</td></tr>
+        <tr><td>ε-greedy</td><td class="num">130 ± 10</td><td class="num">1.4%</td></tr>
+        <tr><td>Curiosity (prediction error)</td><td class="num">120 ± 9</td><td class="num">98%</td></tr>
+        <tr class="us"><td>Planetes (budgeted straying)</td><td class="num">84 ± 15</td><td class="num">0.9%</td></tr>
       </tbody>
     </table>
-    <p class="table-note">Recovery from the clean maze, capped at 150 episodes. TV share from the noisy-TV maze. Mean ± spread over 20 seeds. Against ε-greedy, the recovery gap is not significant.</p>
+    <p class="table-note">Recovery from the clean maze, capped at 150 episodes. TV share after the wall, from the noisy-TV maze. Mean and 95% confidence interval over 80 seeds. Curiosity recovered in more of the clean runs than Planetes, 64% against 55%, but later and with less reward. In the 20-seed pilot, the gap to ε-greedy was 31 ± 44 episodes, not significant.</p>
 
     <div class="cards">
       <div class="card failed">
         <span class="tag">Falsified as built</span>
         <h3>The overload gate did no useful work.</h3>
-        <p>With the gate switched off, Planetes still avoided the TV. The gate needs a world where overdraft is actually possible. Version 2 builds one.</p>
+        <p>With the gate switched off, Planetes still avoided the TV. That finding comes from the pilot; we did not rerun it. The gate needs a world where overdraft is actually possible. Version 2 builds one.</p>
       </div>
       <div class="card failed">
         <span class="tag">Falsified as built</span>
         <h3>Operators added nothing.</h3>
-        <p>At depth 8, certified-only composition scored 0.15, all fragments 0.19, the agent's own map 0.25. The probe mostly measured map coverage. Version 2 uses worlds where a memorised map is worthless.</p>
+        <p>At depth 8, certified-only composition scored 0.09, all fragments 0.15, the agent's own map 0.21, over 80 seeds. The probe mostly measured map coverage. Version 2 uses worlds where a memorised map is worthless.</p>
       </div>
     </div>
-    <p class="scope">Scope: one deterministic tabular world, one implementation, 20 seeds. Small, and reported in full.</p>
+    <p class="scope">Scope: one deterministic tabular world, one implementation, a 20-seed pilot and an 80-seed rerun of the same maze. The pass rule was written before the rerun but not published first.</p>
   </div>
 </section>
 
@@ -415,7 +417,7 @@
     <p class="kicker">Roadmap</p>
     <h2>Exams, not milestones.</h2>
     <ol class="road">
-      <li class="done"><span class="when">Month 0 · done</span><b>Maze pilot</b><p>H2 partly supported. Gate and operators falsified as built.</p></li>
+      <li class="done"><span class="when">Month 0 · done</span><b>Maze pilot and rerun</b><p>H2 supported in this one maze. Gate and operators falsified as built.</p></li>
       <li class="now"><span class="when">Now</span><b>The $100 week</b><p>Three models compete to build checked tools that hold at unseen depth.</p></li>
       <li><span class="when">Month 3 · mid-term exam</span><b>Version 2: key-door worlds</b><p>Pass only if certified-only composition beats all-fragment composition and a library-learning baseline at depth 6 and above, and the gate beats no gate on budget overruns. Fail either and that part leaves the design.</p></li>
       <li><span class="when">Month 9 · final exam</span><b>The tasks where stitching was diagnosed</b><p>Faith and Fate's multiplication and dynamic-programming splits. Pass only if accuracy decays more slowly with depth than every compute-matched baseline.</p></li>
@@ -432,6 +434,7 @@
         <tr><td>2026-12-20</td><td>Plan and hypotheses published before any credit is spent.</td></tr>
         <tr><td>2026-12-23</td><td>New title, and the dopamine idea moved to the front. Hypotheses and kill conditions unchanged.</td></tr>
         <tr><td>2026-12-23</td><td>First credit spent: an estimated $0.62 on a <a href="dopamine-hacking/">demo</a>, not on the main experiment. With and without dopamine, 1 of 6 tools passed the check: a tie. <a href="https://github.com/charlesfinney/ithaka/tree/main/dopamine-hacking/code">Code and logs</a>.</td></tr>
+        <tr><td>2026-12-23</td><td>Maze rerun on 80 new seeds, pass rule written first: Planetes recovered 46 ± 18 episodes faster than random exploration. The operators lost again.</td></tr>
       </tbody>
     </table>
   </div>

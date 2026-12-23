@@ -15,6 +15,8 @@ Brains don't run on prediction alone. Dopamine helps them learn when things turn
 
 The long-term goal is a new architecture. The first step is smaller: test whether straying helps at all. These are analogies, not claims about how the brain works, and linking dopamine to machine learning is not new. What we want to test is the combination: reward for learning, straying like salmon, and bringing home only tools that pass a check.
 
+**Closest work.** [CHASE](https://arxiv.org/abs/2611.34416) (2026) weighs a robot's curiosity against cost under a budget and keeps only validated skills. The [Artificial Agency Program](https://arxiv.org/abs/2602.24100) (2026) proposes learning progress minus compute cost. Neither combines learning progress, a certified error bound and a test at unseen depth. This covers the papers we have found, not the whole field.
+
 Charles had been working on the dopamine and stress idea in a private notebook for almost a year. In December 2026, [a video by "16 times the detail"](https://www.youtube.com/watch?v=bHYUdRmY5xk) laid out a closely related idea in public, and it prompted him to publish this work. We are glad to credit it.
 
 ## The question
@@ -40,18 +42,20 @@ The width of that interval is what we call *diffusivity*. It prices every input 
 - **H1: exit from subgraph matching.** Budgeted straying plus certification lets a system compose tools on held-out depth without the exponential decay.
 - **H2: bet-hedging.** Straying that looks wasteful before the world changes holds a foothold after it.
 
-## What we already know: the 20-seed maze pilot
+## What we already know: one small maze, run twice
 
-A 15-by-15 grid. At episode 150 of 300 a wall blocks the habitual route. A second condition adds a noisy-TV alcove (pure randomness, the classic curiosity trap).
+A 15-by-15 grid. At episode 150 of 300 a wall blocks the habitual route. A second condition adds a noisy-TV alcove (pure randomness, the classic curiosity trap). A 20-seed pilot could not tell Planetes from random exploration, so we wrote down a pass rule and ran the same code once on 80 new seeds.
 
 | Result | Verdict |
 |---|---|
-| Planetes paid about 0.09 in performance before the shift, then recovered **57 ± 44 episodes faster** than greedy | H2 partly supported |
-| Plain curiosity spent **94–98%** of its time at the noisy TV. Planetes spent **about 1%** | Learning progress beats the trap |
-| The overload gate did no useful work. With it switched off, Planetes still avoided the TV | **Falsified as built** |
+| Planetes recovered **46 ± 18 episodes faster** than random exploration (ε-greedy), the pass rule, and 52 ± 18 faster than greedy. Price before the shift: 0.05 ± 0.06 in performance | H2 supported in this maze |
+| Plain curiosity spent **93–98%** of its time at the noisy TV. Planetes spent **under 1%** | Learning progress beats the trap |
+| The overload gate did no useful work. With it switched off, Planetes still avoided the TV (pilot only, not rerun) | **Falsified as built** |
 | Operators added nothing. The agent's own map plus search beat both operator composers at every depth | **Falsified as built** |
 
-Scope: one deterministic tabular world, one implementation, 20 seeds. The pilot killed two parts of our own design. We report that.
+Ranges are 95% confidence intervals. Curiosity recovered in more of the clean runs than Planetes, 64% against 55%, but later and with less reward. In the pilot, the gap to ε-greedy was 31 ± 44 episodes, not significant.
+
+Scope: one deterministic tabular world, one implementation, 80 seeds in the rerun. The pass rule was written before the rerun but not published first. The maze killed two parts of our own design. We report that.
 
 ## The $100 week
 
@@ -69,5 +73,6 @@ Funded by $100 of inference credit on [Lyber](https://lyber.ai), from Dr. J's gi
 | 2026-12-20 | Plan and hypotheses committed before any credit is spent. |
 | 2026-12-23 | New title, and the dopamine idea moved to the front. Hypotheses and kill conditions unchanged. |
 | 2026-12-23 | First credit spent: an estimated $0.62 on a [demo](https://charlesfinney.github.io/ithaka/dopamine-hacking/), not on the main experiment. With and without dopamine, 1 of 6 tools passed the check: a tie. [Code and logs](dopamine-hacking/code). |
+| 2026-12-23 | Maze rerun on 80 new seeds, pass rule written first: Planetes recovered 46 ± 18 episodes faster than random exploration. The operators lost again. |
 
 Every result goes here, failures too.

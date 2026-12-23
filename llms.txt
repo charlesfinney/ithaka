@@ -4,7 +4,7 @@
 
 ## The idea
 
-Reward for learning progress is modelled on dopamine, the compute budget on stress, and patience on serotonin. These are design analogies, not biological claims. The combination we want to test: reward for learning, straying like salmon, and keeping only tools that pass a check. The long-term goal is a new architecture; nothing at scale has been shown yet.
+Reward for learning progress is modelled on dopamine, the compute budget on stress, and patience on serotonin. These are design analogies, not biological claims. The combination we want to test: reward for learning, straying like salmon, and keeping only tools that pass a check. The long-term goal is a new architecture; nothing at scale has been shown yet. Closest work: CHASE (arXiv:2611.34416) and the Artificial Agency Program (arXiv:2602.24100).
 
 ## Contact
 
@@ -23,12 +23,13 @@ Reward for learning progress is modelled on dopamine, the compute budget on stre
 
 - H0: a measured compute budget priced by diffusivity is a sufficient stopping rule for exploration.
 - H1: budgeted straying plus certification lets a system compose tools on held-out depth without exponential decay. Refuted if accuracy decays at the same rate with and without certification.
-- H2: straying that costs performance before an environmental shift shortens recovery after it. Partly supported by the pilot.
+- H2: straying that costs performance before an environmental shift shortens recovery after it. Supported in one small maze by a rerun on 80 new seeds; untested elsewhere.
 
-## Pilot results (20 seeds, 15x15 maze, wall added at episode 150 of 300)
+## Maze results (15x15 maze, wall added at episode 150 of 300; 20-seed pilot, then 80 new seeds)
 
-- Planetes recovered 57 ± 44 episodes faster than greedy, after paying about 0.09 in performance before the shift.
-- Plain curiosity spent 94-98% of its time at a noisy-TV cell; Planetes spent about 1%.
+- Rerun, 80 seeds, pass rule written first: Planetes recovered 46 ± 18 episodes faster than ε-greedy and 52 ± 18 faster than greedy (95% intervals), after paying 0.05 ± 0.06 in performance before the shift.
+- Pilot, 20 seeds: the gap to ε-greedy was 31 ± 44 episodes, not significant.
+- Plain curiosity spent 93-98% of its time at a noisy-TV cell; Planetes spent under 1%. Curiosity recovered in more clean runs than Planetes (64% against 55%), but later and with less reward.
 - The overload gate and the operator library added nothing as built. Both are retested in version 2.
 
 ## Pages
