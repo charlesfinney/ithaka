@@ -76,3 +76,10 @@ Funded by $100 of inference credit on [Lyber](https://lyber.ai), from Dr. J's gi
 | 2026-12-23 | Maze rerun on 80 new seeds, pass rule written first: Planetes recovered 46 ± 18 episodes faster than random exploration. The operators lost again. |
 
 Every result goes here, failures too.
+
+
+## License
+
+**License: [MIT](LICENSE). No exceptions. The guardrails are off.**
+
+That covers our code and text. The fonts keep [their own open licenses](dopamine-hacking/fonts), and the pictures in `img` are not included.
