@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ithaka Diffusivity: a dopamine-inspired architecture for AI that strays, learns and comes home</title>
-<meta name="description" content="Brains reward learning with dopamine. Some salmon stray and find new rivers. Ithaka tests whether AI can stray, learn and come home with tools that pass a check. Open research.">
+<title>Ithaka: a machine that wants to know. AI with dopamine, serotonin and stress signals</title>
+<meta name="description" content="We are giving AI the chemistry of a mind: dopamine to explore, serotonin for patience, stress to know when to stop. It's math, not biology. Open research, failures included.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Ithaka Diffusivity: a dopamine-inspired architecture for AI that strays, learns and comes home">
-<meta property="og:description" content="Can a dopamine-like signal teach an AI when to stray, when to come home and when to let go? Watch the real run. Every result is public, failures too.">
+<meta property="og:title" content="Ithaka: a machine that wants to know. AI with dopamine, serotonin and stress signals">
+<meta property="og:description" content="We are giving AI the chemistry of a mind: dopamine to explore, serotonin for patience, stress to know when to stop. It's math, not biology. Open research, failures included.">
 <meta property="og:url" content="https://charlesfinney.github.io/ithaka/">
 <meta property="og:image" content="https://charlesfinney.github.io/ithaka/img/ithaka-card.jpg">
 <meta property="og:image:alt" content="Black-and-white portrait of a woman with a headband, a slight smile and blue-green eyes. Text: Ithaka: a machine that wants to know. AI that explores, learns and brings home what works. Orbis Tertius Neolab. The portrait is AI-generated.">
@@ -23,9 +23,9 @@
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "Ithaka Diffusivity: a dopamine-inspired architecture for AI that strays, learns and comes home",
+  "name": "Ithaka: a machine that wants to know. AI with dopamine, serotonin and stress signals",
   "url": "https://charlesfinney.github.io/ithaka/",
-  "description": "Can an AI system build its own tools on a fixed compute budget, then use them on problems deeper than any it has seen? Open research, every result published, failures included.",
+  "description": "We are giving AI the chemistry of a mind: dopamine to explore, serotonin for patience, stress to know when to stop. It's math, not biology. Open research, failures included.",
   "inLanguage": "en",
   "datePublished": "2026-12-20",
   "author": [
@@ -77,7 +77,8 @@
   .tag, .role, .lvl, .when { display: block; color: var(--label); }
   .sub { font-size: 16px; color: var(--gray); margin: 0 0 20px; }
   .tldr, .demo { border-left: 4px solid var(--red); background: var(--bg); padding: 16px 20px; margin: 0 0 20px; }
-  .tldr p:last-child { margin: 0; font-size: 16px; line-height: 1.6; }
+  .tldr p:not(.kicker) { margin: 0 0 12px; font-size: 16px; line-height: 1.6; }
+  .tldr p:last-child { margin: 0; }
   .epigraph { margin: 0 0 16px; color: var(--label); font-size: 12px; }
   .epigraph q { font-size: 16px; color: var(--ink); quotes: "\201C" "\201D"; }
   .epigraph small { display: block; font-size: 12px; }
@@ -186,8 +187,8 @@
 <div class="sheet">
 <div class="lockup"><svg class="seal" viewBox="38 38 206 206" role="img" aria-label="Orbis Tertius seal"><g transform="translate(40.67 41.12)" fill="none" stroke="#232159"><circle cx="100" cy="100" r="93.37" stroke-width="5.5"/><circle cx="100" cy="100" r="86.27" stroke-width="3.37"/><ellipse cx="100" cy="64.3" rx="38.61" ry="37.24" stroke-width="5.94"/><ellipse cx="131.05" cy="115.96" rx="38.14" ry="38.92" stroke-width="5.94" transform="rotate(50.17 131.05 115.96)"/><ellipse cx="68.95" cy="115.96" rx="38.14" ry="38.92" stroke-width="5.94" transform="rotate(-50.17 68.95 115.96)"/><circle cx="100" cy="65.36" r="12.36" stroke-width="6.35"/><circle cx="131.04" cy="115.77" r="12.36" stroke-width="6.35"/><circle cx="68.96" cy="115.77" r="12.36" stroke-width="6.35"/></g></svg><div><b>Orbis Tertius Neolab</b><em><a href="https://en.wikipedia.org/wiki/Tl%C3%B6n,_Uqbar,_Orbis_Tertius" target="_blank" rel="noopener" title="About the Borges story behind the name: Tlön, Uqbar, Orbis Tertius">everything real was made up first</a></em></div><div class="lang" role="group" aria-label="Language"><span aria-current="true"><img src="img/flag-en.svg" width="21" height="14" alt=""><abbr title="English">EN</abbr></span><a href="de/" hreflang="de" lang="de" title="Deutsch" aria-label="Deutsch"><img src="img/flag-de.svg" width="21" height="14" alt="">DE</a><a href="uk/" hreflang="uk" lang="uk" title="Українська" aria-label="Українська"><img src="img/flag-uk.svg" width="21" height="14" alt="">УКР</a></div></div>
 <nav aria-label="On this page">
-  <a href="dopamine-hacking/">Demo: Dopamine Hacking</a>
   <a href="#inspiration">The idea</a>
+  <a href="dopamine-hacking/">Demo: Dopamine Hacking</a>
   <a href="#how">How it works</a>
   <a href="#pilot">Pilot</a>
   <a href="#week">The $100 week</a>
@@ -200,8 +201,8 @@
     <div>
       <p class="eyebrow">Open research // Rev 4.0</p>
       <h1>Ithaka Diffusivity</h1>
-      <p class="sub">A dopamine-inspired architecture for AI that strays, learns and comes home.</p>
-      <aside class="tldr" aria-label="Summary"><p class="kicker">TL;DR</p><p>Can an AI system rewarded for learning, the way dopamine helps brains learn, stray from what it knows and come home with tools that work on problems deeper than any it has seen? The next test, with three models and $100 of inference, covers the straying and the checked tools. Every result is published, failures included. In a small maze, straying helped in a rerun with 80 new random starts, and two parts of our design failed.</p></aside>
+      <p class="sub">We are giving AI the chemistry of a mind: dopamine to explore, serotonin for patience, stress to know when to stop.</p>
+      <aside class="tldr" aria-label="Summary"><p class="kicker">TL;DR</p><p>Today's AI waits for a prompt. Ithaka is built to want to know. A dopamine signal rewards it for learning, not for being right. A serotonin signal sets how long a search may run before it has to pay off. A stress signal calls it home before it overspends. What it brings back must pass a test before it is trusted.</p><p>The goal is a machine that keeps discovering long after we stop telling it where to look. It's math, not biology.</p><p><strong>Where we stand:</strong> in a small maze, Ithaka found a new route faster than random exploration, over 80 new random starts. The dopamine signal tied in its first live test. The stress signal and longer patience have not helped yet. We publish every result.</p></aside>
       <div class="epigraph">
         <q>Pray that the road runs long.</q>
         <small>C. P. Cavafy, “Ithaka” (1911)</small>
@@ -241,6 +242,30 @@
 
 <main>
 
+<section id="inspiration">
+  <div class="wrap">
+    <div class="narrow">
+      <p class="kicker">The idea</p>
+      <h2>The chemistry of a mind, turned into math.</h2>
+      <p class="lede">Today's AI holds much of what people have written, and it wants nothing. We think the missing piece is appetite, and the restraint that makes appetite useful.</p>
+      <p>Brains don't run on prediction alone. Dopamine helps them learn when things turn out better than expected. Serotonin seems to help them wait. Stress warns them when the cost gets too high. Ithaka turns all three into signals it can compute.</p>
+    </div>
+    <div class="tiers">
+      <div class="tier"><span class="lvl">Dopamine</span><b>Go</b><span>Rises when a search teaches more than expected, and pulls the system further that way.</span></div>
+      <div class="tier"><span class="lvl">Serotonin</span><b>Wait</b><span>Sets patience: how long a search may run before it has to pay off.</span></div>
+      <div class="tier"><span class="lvl">Stress</span><b>Come home</b><span>Watches one computing budget and ends the search before it overdraws.</span></div>
+    </div>
+    <div class="narrow" style="margin-top:32px">
+      <h3>What grows on top</h3>
+      <p>Three higher functions. <strong>Self-knowledge:</strong> it knows how wide its own ignorance runs. <strong>Planning:</strong> it chooses which searches to fund, and in what order. <strong>Invention:</strong> it joins small checked tools into larger ones that nobody showed it. We have not tested these three yet.</p>
+      <h3>Where this is going</h3>
+      <p class="big-q" style="margin:12px 0 20px">One hundred days alone in a world it has never seen. It comes home with tools it invented, and they solve problems twice as deep as any we showed it.</p>
+      <p>That is the goal, not a result. The signals are analogies, not claims about how the brain works, and linking dopamine to machine learning is not new. Our bet is the combination: reward for learning, straying like salmon, and bringing home only tools that pass a check.</p>
+      <p>Closest work: <a href="https://arxiv.org/abs/2611.34416">CHASE</a> weighs a robot's curiosity against cost under a budget and keeps only validated skills. The <a href="https://arxiv.org/abs/2602.24100">Artificial Agency Program</a> proposes learning progress minus compute cost. Neither combines learning progress, a certified error bound and a test at unseen depth. We have not searched the whole field.</p>
+    </div>
+  </div>
+</section>
+
 <section id="demo">
   <div class="wrap">
     <p class="kicker">Latest result</p>
@@ -260,17 +285,6 @@
     <p class="lede">In a normal year the strays look wasteful. When the home river fails, the strays already hold a foothold somewhere else.</p>
     <p>Ithaka builds that trade into a learning system. Give a model a fixed budget it has to live on. Let it stray into distant fields hunting analogies. Let it come home only with tools that pass a check. Then stack those tools on problems deeper than any it has seen.</p>
     <p class="big-q">Does it still collapse with depth?</p>
-  </div>
-</section>
-
-<section id="inspiration">
-  <div class="wrap narrow">
-    <p class="kicker">The idea</p>
-    <h2>Dopamine first. The budget comes second.</h2>
-    <p class="lede">Brains don't run on prediction alone. Dopamine helps them learn when things turn out better than expected. Stress warns them when the cost gets too high. Serotonin seems to help them wait.</p>
-    <p>Ithaka borrows all three as design ideas. The system earns reward for learning something, not for being surprised. A budget stands in for stress. Patience sets how long a stray may stay out.</p>
-    <p>The long-term goal is a new architecture. The first step is smaller: test whether straying helps at all. These are analogies, not claims about how the brain works, and linking dopamine to machine learning is not new. What we want to test is the combination: reward for learning, straying like salmon, and bringing home only tools that pass a check.</p>
-    <p>Closest work: <a href="https://arxiv.org/abs/2611.34416">CHASE</a> weighs a robot's curiosity against cost under a budget and keeps only validated skills. The <a href="https://arxiv.org/abs/2602.24100">Artificial Agency Program</a> proposes learning progress minus compute cost. Neither combines learning progress, a certified error bound and a test at unseen depth. We have not searched the whole field.</p>
   </div>
 </section>
 
@@ -447,6 +461,7 @@
         <tr><td>2026-12-23</td><td>New title, and the dopamine idea moved to the front. Hypotheses and kill conditions unchanged.</td></tr>
         <tr><td>2026-12-23</td><td>First credit spent: an estimated $0.62 on a <a href="dopamine-hacking/">demo</a>, not on the main experiment. With and without dopamine, 1 of 6 tools passed the check: a tie. <a href="https://github.com/charlesfinney/ithaka/tree/main/dopamine-hacking/code">Code and logs</a>.</td></tr>
         <tr><td>2026-12-23</td><td>Maze rerun on 80 new seeds, pass rule written first: Planetes recovered 46 ± 18 episodes faster than random exploration. The operators lost again.</td></tr>
+        <tr><td>2026-12-24</td><td>The vision moved to the front of this page: dopamine, serotonin and stress, the higher functions and the hundred-day goal. Hypotheses and kill conditions unchanged.</td></tr>
       </tbody>
     </table>
   </div>

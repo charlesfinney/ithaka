@@ -1,6 +1,6 @@
 # How to help
 
-Ithaka asks when an AI should stray from the known path, and when it should come home. You don't need to join anything. Pick one job, or tell us why a job is wrong.
+We are building a machine that wants to know: dopamine to explore, serotonin for patience, stress to know when to stop. It's math, not biology, and much of it is still unproven. That is where you come in. You don't need to join anything. Pick one job, or tell us why a job is wrong.
 
 ## Three small jobs
 
