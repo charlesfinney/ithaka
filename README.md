@@ -1,6 +1,6 @@
 # Ithaka Diffusivity
 
-[![Marble head of a Greek goddess with a yellow band across the eyes. A black bar over the mouth says: Vegas, baby. Text: The guardrails are off. Our baby's all grown up. You're so money you don't even know it. Lyber: Agentic Freedom is Human Freedom. Dr. J's Happy Holiday Hackathon.](img/vegas-wide.jpg)](https://charlesfinney.github.io/ithaka/dopamine-hacking/)
+[![Black-and-white portrait of a woman with a headband, a slight smile and blue-green eyes. Text: Ithaka: a machine that wants to know. AI that explores, learns and brings home what works. Orbis Tertius Neolab. The portrait is AI-generated.](img/ithaka-wide.jpg)](https://charlesfinney.github.io/ithaka/dopamine-hacking/)
 
 **[Watch the demo: Dopamine Hacking](https://charlesfinney.github.io/ithaka/dopamine-hacking/)** · [Code and logs](dopamine-hacking/code)
 
