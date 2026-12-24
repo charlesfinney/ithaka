@@ -1,10 +1,16 @@
-# Ithaka Diffusivity: a dopamine-inspired architecture for AI that strays, learns and comes home
+# Ithaka: a machine that wants to know. AI with dopamine, serotonin and stress signals
 
-> Open research by Charles Finney and Nathanael J. Bocker (Orbis Tertius Neolab). Ithaka tests whether a model that lives on a fixed compute budget, strays to find new tools, keeps only tools that pass a certification check, and composes them, can avoid the exponential accuracy decay with problem depth that Dziri et al. (2023, Faith and Fate) describe as linearized subgraph matching.
+> Open research by Charles Finney and Nathanael J. Bocker (Orbis Tertius Neolab). Ithaka gives AI three signals modelled on the chemistry of a mind: dopamine to explore, serotonin for patience, stress to know when to stop. It is math, not biology. Ithaka tests whether a model that lives on a fixed compute budget, strays to find new tools, keeps only tools that pass a certification check, and composes them, can avoid the exponential accuracy decay with problem depth that Dziri et al. (2023, Faith and Fate) describe as linearized subgraph matching.
 
 ## The idea
 
-Reward for learning progress is modelled on dopamine, the compute budget on stress, and patience on serotonin. These are design analogies, not biological claims. The combination we want to test: reward for learning, straying like salmon, and keeping only tools that pass a check. The long-term goal is a new architecture; nothing at scale has been shown yet. Closest work: CHASE (arXiv:2611.34416) and the Artificial Agency Program (arXiv:2602.24100).
+- Dopamine (go): reward for learning progress. It rises when a search teaches more than expected.
+- Serotonin (wait): patience, the discount horizon. It sets how long a search may run before it has to pay off.
+- Stress (come home): one compute budget. It ends a search before it overdraws.
+- Higher functions planned on top, not tested yet: self-knowledge, planning and invention.
+- Long-term goal, not a result: one hundred days alone in a world the system has never seen, ending with self-made tools that solve problems twice as deep as any it was shown.
+
+These are design analogies, not biological claims. Status: straying beat random exploration in one small maze; the dopamine-like signal tied in its first live test; the stress signal and longer patience have not helped yet. The combination we test: reward for learning, straying like salmon, and keeping only tools that pass a check. Nothing at scale has been shown yet. Closest work: CHASE (arXiv:2611.34416) and the Artificial Agency Program (arXiv:2602.24100).
 
 ## Contact
 

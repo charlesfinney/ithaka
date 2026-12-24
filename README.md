@@ -4,16 +4,28 @@
 
 **[Watch the demo: Dopamine Hacking](https://charlesfinney.github.io/ithaka/dopamine-hacking/)** · [Code and logs](dopamine-hacking/code)
 
-**A dopamine-inspired architecture for AI that strays, learns and comes home.**
+**We are giving AI the chemistry of a mind: dopamine to explore, serotonin for patience, stress to know when to stop. It's math, not biology.**
 Charles Finney and Nathanael J. Bocker ([@TheRevEngineer1](https://x.com/TheRevEngineer1)), co-authors.
 
 Site: https://charlesfinney.github.io/ithaka/ · Agent line, call or text: +1 (332) 249-3276
 
 ## The idea
 
-Brains don't run on prediction alone. Dopamine helps them learn when things turn out better than expected. Stress warns them when the cost gets too high. Serotonin seems to help them wait. Ithaka borrows all three as design ideas: reward for learning, a budget, and patience.
+Today's AI waits for a prompt. Ithaka is built to want to know.
 
-The long-term goal is a new architecture. The first step is smaller: test whether straying helps at all. These are analogies, not claims about how the brain works, and linking dopamine to machine learning is not new. What we want to test is the combination: reward for learning, straying like salmon, and bringing home only tools that pass a check.
+Brains don't run on prediction alone. Dopamine helps them learn when things turn out better than expected. Serotonin seems to help them wait. Stress warns them when the cost gets too high. Ithaka turns all three into signals it can compute:
+
+| Signal | Says | What it does in Ithaka |
+|---|---|---|
+| **Dopamine** | Go | Rises when a search teaches more than expected, and pulls the system further that way |
+| **Serotonin** | Wait | Sets patience: how long a search may run before it has to pay off |
+| **Stress** | Come home | Watches one computing budget and ends the search before it overdraws |
+
+What it brings home must pass a test before it is trusted. Three higher functions grow on top: **self-knowledge** (how wide its own ignorance runs), **planning** (which searches to fund) and **invention** (joining small checked tools into larger ones nobody showed it).
+
+**Where this is going:** one hundred days alone in a world it has never seen. It comes home with tools it invented, and they solve problems twice as deep as any we showed it.
+
+**Where we stand:** straying beat random exploration in one small maze. The dopamine signal tied in its first live test. The stress signal and longer patience have not helped yet, and the higher functions are untested. The signals are analogies, not claims about how the brain works, and linking dopamine to machine learning is not new. Our bet is the combination: reward for learning, straying like salmon, and bringing home only tools that pass a check.
 
 **Closest work.** [CHASE](https://arxiv.org/abs/2611.34416) (2026) weighs a robot's curiosity against cost under a budget and keeps only validated skills. The [Artificial Agency Program](https://arxiv.org/abs/2602.24100) (2026) proposes learning progress minus compute cost. Neither combines learning progress, a certified error bound and a test at unseen depth. This covers the papers we have found, not the whole field.
 
@@ -74,6 +86,7 @@ Funded by $100 of inference credit on [Lyber](https://lyber.ai), from Dr. J's gi
 | 2026-12-23 | New title, and the dopamine idea moved to the front. Hypotheses and kill conditions unchanged. |
 | 2026-12-23 | First credit spent: an estimated $0.62 on a [demo](https://charlesfinney.github.io/ithaka/dopamine-hacking/), not on the main experiment. With and without dopamine, 1 of 6 tools passed the check: a tie. [Code and logs](dopamine-hacking/code). |
 | 2026-12-23 | Maze rerun on 80 new seeds, pass rule written first: Planetes recovered 46 ± 18 episodes faster than random exploration. The operators lost again. |
+| 2026-12-24 | The vision moved to the front: dopamine, serotonin and stress, the higher functions and the hundred-day goal. Hypotheses and kill conditions unchanged. |
 
 Every result goes here, failures too.
 
