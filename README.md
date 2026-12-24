@@ -78,6 +78,10 @@ Funded by $100 of inference credit on [Lyber](https://lyber.ai), from Dr. J's gi
 Every result goes here, failures too.
 
 
+## How to help
+
+Three small jobs, no membership needed: [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## License
 
 **License: [MIT](LICENSE). No exceptions. The guardrails are off.**
