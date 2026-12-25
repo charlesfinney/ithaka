@@ -16,6 +16,7 @@
 a{color:var(--prep);text-underline-offset:3px}.back{font:400 14px "JetBrains Mono",Consolas,monospace;color:var(--gray)}
 h1{font-size:60px;line-height:1.05;font-weight:400;letter-spacing:-.025em;margin:20px 0 12px}.lead{font-size:21px;max-width:60ch;margin:0 0 12px}.how{color:var(--gray);max-width:72ch;margin:0}
 #fake{background:var(--prep);color:#000;padding:9px 14px;font-weight:600;margin:0 0 20px}
+.intro.with{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:48px;align-items:center}.intro figure{margin:0}.intro img{display:block;width:100%;max-width:400px;height:auto}.intro figcaption{font:400 13px "JetBrains Mono",Consolas,monospace;color:var(--gray);margin-top:10px}
 #bar{position:sticky;top:0;z-index:2;background:#000;display:flex;flex-wrap:wrap;gap:8px 40px;align-items:baseline;padding:14px 0;margin:28px 0 20px;border-bottom:1px solid var(--line);font:400 14px "JetBrains Mono",Consolas,monospace;color:var(--gray)}#bar b{font:400 36px/1 Newsreader,Georgia,serif;color:var(--ink);margin-right:8px}
 #now{flex:1 1 300px;font:400 18px/1.35 Newsreader,Georgia,serif;color:var(--ink);min-height:48px;display:flex;align-items:center}
 #rivers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;list-style:none;margin:0;padding:0}
@@ -28,14 +29,15 @@ h1{font-size:60px;line-height:1.05;font-weight:400;letter-spacing:-.025em;margin
 .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}.b{min-height:46px;padding:0 20px;background:none;border:1px solid var(--ink);color:var(--ink);font:400 15px "JetBrains Mono",Consolas,monospace;cursor:pointer}.b:hover{background:#1F1C16}.b.go{background:var(--prep);border-color:var(--prep);color:#000}
 .truth{border:1px solid var(--line);padding:20px 24px;margin-top:40px}.truth h2{font-size:26px;font-weight:400;margin:0 0 10px}.truth p{margin:0 0 10px;max-width:76ch;color:var(--gray)}.truth p:last-child{margin:0}
 footer{margin-top:40px;color:var(--gray);font:400 12px "JetBrains Mono",Consolas,monospace}
-@media(max-width:900px){main{padding:24px 16px 48px}h1{font-size:42px}#rivers{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.river{padding:12px;min-height:160px}.river q{font-size:15px}.score b{font-size:40px}#end{padding:16px}#end h2{font-size:30px}}
+@media(max-width:900px){.intro.with{grid-template-columns:minmax(0,1fr);gap:20px}.intro img{max-width:300px}main{padding:24px 16px 48px}h1{font-size:42px}#rivers{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.river{padding:12px;min-height:160px}.river q{font-size:15px}.score b{font-size:40px}#end{padding:16px}#end h2{font-size:30px}}
 @media(prefers-reduced-motion:reduce){.want i{transition:none}}
 </style></head><body><main>
 <p id="fake" hidden>Made-up numbers for testing. No AI was used, and this is not a result.</p>
 <a class="back" href="https://charlesfinney.github.io/ithaka/dopamine-hacking/">← Ithaka: Dopamine Hacking</a>
+<div class="intro"><div>
 <h1>Can you beat the dopamine?</h1>
 <p class="lead">Twelve rivers. Ten hide a rule that an AI is trying to work out. Two are pure noise, and nobody can learn those. The AI has had one try at each. You have <b>10 more</b>. Where should it look next?</p>
-<p class="how">The yellow bar shows how close its best try has come. A tool comes home only when it gets 1,000 of 1,000 fresh tests right. Careful: the bar can creep up a little even on noise.</p>
+<p class="how">The yellow bar shows how close its best try has come. A tool comes home only when it gets 1,000 of 1,000 fresh tests right. Careful: the bar can creep up a little even on noise.</p></div><!--goddess--></div>
 <div id="bar"><span><b id="left">10</b>tries left</span><span><b id="tools">0</b>tools home</span><span id="now" role="status">Pick a river.</span></div>
 <section id="end" tabindex="-1" hidden aria-label="Result"><h2 id="verdict"></h2><div class="score"><div><b id="you"></b>You<br><span id="younoise"></span></div><div><b id="dop"></b>Dopamine<br><span id="dopnoise"></span></div><div><b id="turns"></b>Taking turns<br><span id="turnnoise"></span></div></div>
 <div class="row"><button class="b go" id="new">New rivers</button><button class="b" id="again">Same rivers again</button><button class="b" id="copy">Copy my result</button></div></section>

@@ -26,7 +26,7 @@ def made_up():
             data.setdefault(op, {})[str(seed)] = tries
     return data
 
-def page(data, fake):
+def page(data, fake, goddess=False):
     river = {op: {s: [t[0] for t in v] for s, v in d.items()} for op, d in data.items()}; c = steer.compare(river)
     d, t, gap = c["dopamine"], c["take turns"], c["dopamine minus take turns"]
     verdict = "Dopamine won." if gap >= 1 else "Dopamine lost." if gap <= -1 else "By the rule we set beforehand, that is a tie."
@@ -35,8 +35,13 @@ def page(data, fake):
     s = (HERE/"game.template.html").read_text("utf-8")
     for a, b in (("__DATA__", json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")), ("__NOISE__", json.dumps(act3.NOISE)), ("__FAKE__", json.dumps(fake)), ("__FINDING__", finding)):
         assert s.count(a) == 1, a; s = s.replace(a, b)
+    if goddess:
+        for a, b in (('<div class="intro">', '<div class="intro with">'), ("<!--goddess-->", '<figure><img src="../../img/goddess.jpg" width="1000" height="1250" alt="Black-and-white portrait of a woman as a Greek goddess, with a gold diadem, blue-green eyes and a slight smile. A tilted black band below says: Dopamine."><figcaption>Your opponent.</figcaption></figure>'),
+                     ("img/vegas-card.jpg?v=4\">", "img/goddess-card.jpg\"><meta property=\"og:image:width\" content=\"1280\"><meta property=\"og:image:height\" content=\"640\"><meta property=\"og:image:alt\" content=\"Can you beat the dopamine? Ten tries, twelve rivers, two are pure noise. A goddess with a gold diadem above a band that says: Dopamine.\">"),
+                     ("has not been tuned on this game.</p>", "has not been tuned on this game. The goddess is a portrait edited with AI.</p>")):
+            assert s.count(a) == 1, a; s = s.replace(a, b)
     return s
 
 if __name__ == "__main__":
-    src, out = sys.argv[1:3]; fake = src == "--made-up"; Path(out).parent.mkdir(parents=True, exist_ok=True)
-    Path(out).write_text(page(made_up() if fake else real(src), fake), encoding="utf-8", newline="\n"); print("Built", out)
+    src, out = sys.argv[1:3]; fake = src == "--made-up"; goddess = "--goddess" in sys.argv; Path(out).parent.mkdir(parents=True, exist_ok=True)
+    Path(out).write_text(page(made_up() if fake else real(src), fake, goddess), encoding="utf-8", newline="\n"); print("Built", out)
