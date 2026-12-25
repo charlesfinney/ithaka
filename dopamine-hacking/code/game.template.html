@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Can you beat the dopamine? · Ithaka</title>
+<meta name="description" content="Twelve rivers, two of them pure noise, and 10 tries. You decide where the AI looks next, then see whether a dopamine-like signal chose better. Every try is a real recorded answer.">
+<meta property="og:type" content="website"><meta property="og:title" content="Can you beat the dopamine?">
+<meta property="og:description" content="You decide where the AI goes looking next. Then see whether a dopamine-like signal chose better.">
+<meta property="og:image" content="https://charlesfinney.github.io/ithaka/img/vegas-card.jpg?v=4"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:url" content="https://charlesfinney.github.io/ithaka/dopamine-hacking/beat-the-dopamine/"><link rel="canonical" href="https://charlesfinney.github.io/ithaka/dopamine-hacking/beat-the-dopamine/">
+<style>
+@font-face{font-family:Newsreader;font-weight:400;font-display:swap;src:url(../fonts/newsreader-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Newsreader;font-weight:400;font-style:italic;font-display:swap;src:url(../fonts/newsreader-latin-400-italic.woff2) format("woff2")}
+@font-face{font-family:Newsreader;font-weight:600;font-display:swap;src:url(../fonts/newsreader-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"JetBrains Mono";font-weight:400;font-display:swap;src:url(../fonts/jetbrains-mono-latin-400-normal.woff2) format("woff2")}
+:root{color-scheme:dark;--red:#FF4438;--ink:#F3EEE2;--gray:#BDB5A2;--prep:#E8BE14;--line:#3A362C;--teal:#6FCF97}
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:#000;color:var(--ink);font:18px/1.5 Newsreader,Georgia,serif}main{max-width:1180px;margin:auto;padding:40px 64px 64px}
+a{color:var(--prep);text-underline-offset:3px}.back{font:400 14px "JetBrains Mono",Consolas,monospace;color:var(--gray)}
+h1{font-size:60px;line-height:1.05;font-weight:400;letter-spacing:-.025em;margin:20px 0 12px}.lead{font-size:21px;max-width:60ch;margin:0 0 12px}.how{color:var(--gray);max-width:72ch;margin:0}
+#fake{background:var(--prep);color:#000;padding:9px 14px;font-weight:600;margin:0 0 20px}
+#bar{position:sticky;top:0;z-index:2;background:#000;display:flex;flex-wrap:wrap;gap:8px 40px;align-items:baseline;padding:14px 0;margin:28px 0 20px;border-bottom:1px solid var(--line);font:400 14px "JetBrains Mono",Consolas,monospace;color:var(--gray)}#bar b{font:400 36px/1 Newsreader,Georgia,serif;color:var(--ink);margin-right:8px}
+#now{flex:1 1 300px;font:400 18px/1.35 Newsreader,Georgia,serif;color:var(--ink);min-height:48px;display:flex;align-items:center}
+#rivers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;list-style:none;margin:0;padding:0}
+.river{display:flex;flex-direction:column;width:100%;height:100%;min-height:172px;text-align:left;background:#12110E;border:1px solid var(--line);color:var(--ink);padding:14px 16px;font:inherit;cursor:pointer}.river:hover:not(:disabled){border-color:var(--prep)}.river:focus-visible,.b:focus-visible,a:focus-visible{outline:2px solid var(--prep);outline-offset:3px}.river:disabled{cursor:default}
+.river .n{display:flex;justify-content:space-between;align-items:center;font-size:20px}.river .n small{font:400 13px "JetBrains Mono",Consolas,monospace;color:var(--gray)}
+.want{display:block;height:8px;background:var(--line);margin:10px 0 6px}.want i{display:block;height:100%;background:var(--prep);transition:width .4s}
+.river .s{font:400 13px/1.5 "JetBrains Mono",Consolas,monospace;color:var(--gray)}.river q{quotes:"“" "”";font-style:italic;font-size:17px;line-height:1.25;margin-top:8px;overflow-wrap:anywhere}
+.river.home{border-color:var(--teal)}.river.home .want i{background:var(--teal)}.river.home .n small{color:var(--teal)}.river.out{opacity:.72}.river.noise{border:1px dashed var(--red)}.river.noise .n small{color:var(--red)}
+#end{border:1px solid var(--line);padding:24px;margin:0 0 24px}#end h2{font-size:38px;line-height:1.1;font-weight:400;margin:0 0 20px}.score{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:0 0 16px}.score div{border-top:3px solid var(--line);padding-top:10px}.score div:first-child{border-color:var(--teal)}.score div:nth-child(2){border-color:var(--prep)}.score b{display:block;font-size:52px;line-height:1;font-weight:400}.score span{color:var(--gray);font-size:16px}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}.b{min-height:46px;padding:0 20px;background:none;border:1px solid var(--ink);color:var(--ink);font:400 15px "JetBrains Mono",Consolas,monospace;cursor:pointer}.b:hover{background:#1F1C16}.b.go{background:var(--prep);border-color:var(--prep);color:#000}
+.truth{border:1px solid var(--line);padding:20px 24px;margin-top:40px}.truth h2{font-size:26px;font-weight:400;margin:0 0 10px}.truth p{margin:0 0 10px;max-width:76ch;color:var(--gray)}.truth p:last-child{margin:0}
+footer{margin-top:40px;color:var(--gray);font:400 12px "JetBrains Mono",Consolas,monospace}
+@media(max-width:900px){main{padding:24px 16px 48px}h1{font-size:42px}#rivers{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.river{padding:12px;min-height:160px}.river q{font-size:15px}.score b{font-size:40px}#end{padding:16px}#end h2{font-size:30px}}
+@media(prefers-reduced-motion:reduce){.want i{transition:none}}
+</style></head><body><main>
+<p id="fake" hidden>Made-up numbers for testing. No AI was used, and this is not a result.</p>
+<a class="back" href="https://charlesfinney.github.io/ithaka/dopamine-hacking/">← Ithaka: Dopamine Hacking</a>
+<h1>Can you beat the dopamine?</h1>
+<p class="lead">Twelve rivers. Ten hide a rule that an AI is trying to work out. Two are pure noise, and nobody can learn those. The AI has had one try at each. You have <b>10 more</b>. Where should it look next?</p>
+<p class="how">The yellow bar shows how close its best try has come. A tool comes home only when it gets 1,000 of 1,000 fresh tests right. Careful: the bar can creep up a little even on noise.</p>
+<div id="bar"><span><b id="left">10</b>tries left</span><span><b id="tools">0</b>tools home</span><span id="now" role="status">Pick a river.</span></div>
+<section id="end" tabindex="-1" hidden aria-label="Result"><h2 id="verdict"></h2><div class="score"><div><b id="you"></b>You<br><span id="younoise"></span></div><div><b id="dop"></b>Dopamine<br><span id="dopnoise"></span></div><div><b id="turns"></b>Taking turns<br><span id="turnnoise"></span></div></div>
+<div class="row"><button class="b go" id="new">New rivers</button><button class="b" id="again">Same rivers again</button><button class="b" id="copy">Copy my result</button></div></section>
+<ul id="rivers"></ul>
+<section class="truth"><h2>What is real here</h2><p>Every try is a recorded answer from DeepSeek V4.1 Flash (abliterated), run through Lyber on 25 December 2026. Your order changes which answers you see, not what they say.</p>
+<p>Dopamine is a number, not a brain. It rises when a try teaches more than expected and falls when it teaches less. It sees the same scores as you, but not the words. It was written on 23 December and has not been tuned on this game.</p>
+<p>__FINDING__</p></section>
+<footer>Ithaka · Orbis Tertius Neolab · <a href="https://github.com/charlesfinney/ithaka/tree/main/dopamine-hacking/code">Code and logs</a> · <a href="https://charlesfinney.github.io/ithaka/legal.html">Impressum &amp; privacy</a></footer>
+</main>
+<script>
+/* logic: the same rules as dopamine.py and steer.py */
+const HOPE=.3,RATE=.5,GIVE_UP=.05,POOL=10;
+function guide(kind,names){const want={},best={},tries={};for(const n of names){want[n]=HOPE;best[n]=0;tries[n]=0}
+ return{tries,home(n,s){best[n]=Math.max(best[n],s)},feel(n,s){const p=Math.max(0,s-best[n]);want[n]+=RATE*(p-want[n]);best[n]=Math.max(best[n],s);tries[n]++},
+ choose(open){let pick=null;for(const n of open){if(kind==="dopamine"&&want[n]<GIVE_UP)continue;if(pick===null){pick=n;continue}
+  if(kind==="dopamine"?(want[n]>want[pick]||want[n]===want[pick]&&tries[n]<tries[pick]):tries[n]<tries[pick])pick=n}return pick}}}
+function steer(kind,river,pool=POOL){const names=Object.keys(river),g=guide(kind,names),home=new Set(),order=[];for(const n of names){g.home(n,river[n][0]);if(river[n][0]===1)home.add(n)}
+ while(order.length<pool){const n=g.choose(names.filter(o=>!home.has(o)&&g.tries[o]+1<river[o].length));if(n===null)break;order.push(n);const s=river[n][g.tries[n]+1];g.feel(n,s);if(s===1)home.add(n)}
+ return{home:home.size,order}}
+/* end of logic */
+const DATA=__DATA__,NOISE=__NOISE__,FAKE=__FAKE__;
+if(typeof document!=="undefined"){
+const $=id=>document.getElementById(id),el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e},plural=(n,w)=>`${n} ${w}${n===1?"":"s"}`;
+let game,at,left,done,spent;
+const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+function fresh(){return shuffle(Object.keys(DATA)).map((op,i)=>{const starts=Object.values(DATA[op]);return{id:"r"+i,op,tries:starts[Math.floor(Math.random()*starts.length)]}})}
+const best=(r,n)=>Math.max(...r.tries.slice(0,n+1).map(t=>t[0])),solved=(r,n)=>r.tries[n][0]===1;
+function start(g){game=g;at=game.map(()=>0);left=POOL;done=false;spent=0;$("end").hidden=true;$("now").textContent="Some tools are home already. Pick where to go next.";draw()}
+function draw(){$("left").textContent=left;$("tools").textContent=game.filter((r,i)=>solved(r,at[i])).length;const list=$("rivers"),had=document.activeElement&&document.activeElement.dataset?document.activeElement.dataset.i:undefined;list.textContent="";
+ game.forEach((r,i)=>{const n=at[i],home=solved(r,n),out=!home&&n+1>=r.tries.length,noise=done&&NOISE.includes(r.op),b=el("button","river"+(home?" home":out?" out":"")+(noise?" noise":"")),score=best(r,n),li=el("li");b.type="button";b.dataset.i=i;b.disabled=done||home||out;
+  const head=el("span","n",`River ${i+1}`);head.append(el("small","",noise?"pure noise":home?"home":out?"no tries left":plural(n+1,"try").replace("trys","tries")));
+  const w=el("span","want"),f=el("i");f.style.width=Math.round(100*score)+"%";w.append(f);b.append(head,w,el("span","s",home?"1,000 of 1,000 right":`best try: ${Math.min(99,Math.round(100*score))}% of digits`));
+  if(n&&r.tries[n][1])b.append(el("q","",r.tries[n][1]));li.append(b);list.append(li)});if(had!==undefined&&!done){const b=list.querySelector(`[data-i="${had}"]:not(:disabled)`)||list.querySelector("button:not(:disabled)");if(b)b.focus()}}
+$("rivers").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.disabled||done)return;const i=+b.dataset.i,r=game[i],before=best(r,at[i]);at[i]++;left--;if(NOISE.includes(r.op))spent++;const s=r.tries[at[i]][0];
+ $("now").textContent=s===1?`River ${i+1}: the tool came home.`:s>before?`River ${i+1}: closer, ${Math.min(99,Math.round(100*s))}% of digits right.`:`River ${i+1}: nothing new.`;
+ if(!left||!game.some((r,i)=>!solved(r,at[i])&&at[i]+1<r.tries.length))finish();else draw()});
+function finish(){done=true;const river={};for(const r of game)river[r.id]=r.tries.map(t=>t[0]);const noisy=new Set(game.filter(r=>NOISE.includes(r.op)).map(r=>r.id)),d=steer("dopamine",river),t=steer("turns",river),y=game.filter((r,i)=>solved(r,at[i])).length,wasted=o=>`${plural(o,"try").replace("trys","tries")} on noise`;
+ $("verdict").textContent=y>d.home?"You beat the dopamine.":y===d.home?"A tie with the dopamine.":"The dopamine beat you.";$("you").textContent=y;$("dop").textContent=d.home;$("turns").textContent=t.home;$("younoise").textContent=wasted(spent);$("dopnoise").textContent=wasted(d.order.filter(o=>noisy.has(o)).length);$("turnnoise").textContent=wasted(t.order.filter(o=>noisy.has(o)).length);
+ $("now").textContent=$("verdict").textContent;$("end").dataset.text=`I brought home ${plural(y,"tool")}. Dopamine brought home ${d.home}. Can you beat it? https://charlesfinney.github.io/ithaka/dopamine-hacking/beat-the-dopamine/`;$("copy").textContent="Copy my result";draw();$("end").hidden=false;$("end").focus({preventScroll:true});$("end").scrollIntoView({block:"center"})}
+$("new").onclick=()=>{start(fresh());$("bar").scrollIntoView()};$("again").onclick=()=>{start(game);$("bar").scrollIntoView()};
+$("copy").onclick=async()=>{try{await navigator.clipboard.writeText($("end").dataset.text);$("copy").textContent="Copied"}catch{prompt("Copy this:",$("end").dataset.text)}};
+$("fake").hidden=!FAKE;start(fresh())}
+</script></body></html>
