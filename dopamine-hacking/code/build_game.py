@@ -38,7 +38,7 @@ def page(data, fake, goddess=False):
     if goddess:
         for a, b in (('<div class="intro">', '<div class="intro with">'), ("<!--goddess-->", '<figure><img src="../../img/goddess.jpg" width="1000" height="1250" alt="Black-and-white portrait of a woman as a Greek goddess, with a gold diadem, blue-green eyes and a slight smile. A tilted black band below says: Dopamine."><figcaption>Your opponent.</figcaption></figure>'),
                      ("img/vegas-card.jpg?v=4\">", "img/goddess-card.jpg\"><meta property=\"og:image:width\" content=\"1280\"><meta property=\"og:image:height\" content=\"640\"><meta property=\"og:image:alt\" content=\"Can you beat the dopamine? Ten tries, twelve rivers, two are pure noise. A goddess with a gold diadem above a band that says: Dopamine.\">"),
-                     ("has not been tuned on this game.</p>", "has not been tuned on this game. The goddess is a portrait edited with AI.</p>")):
+                     ("has not been tuned on this game.</p>", "has not been tuned on this game. The goddess is a portrait made with AI.</p>")):
             assert s.count(a) == 1, a; s = s.replace(a, b)
     return s
 
