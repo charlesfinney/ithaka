@@ -184,6 +184,22 @@
     .hyp { grid-template-columns: minmax(0, 1fr); gap: 4px; }
     th, td { padding: 8px 6px; }
   }
+  @font-face{font-family:Newsreader;font-display:swap;src:url(../dopamine-hacking/fonts/newsreader-latin-400-normal.woff2) format("woff2")}
+  @font-face{font-family:Newsreader;font-style:italic;font-display:swap;src:url(../dopamine-hacking/fonts/newsreader-latin-400-italic.woff2) format("woff2")}
+  @font-face{font-family:"JetBrains Mono";font-display:swap;src:url(../dopamine-hacking/fonts/jetbrains-mono-latin-400-normal.woff2) format("woff2")}
+  @font-face{font-family:NewsreaderUk;font-display:swap;src:url(../dopamine-hacking/fonts/literata-cyrillic-400-normal.woff2) format("woff2");unicode-range:U+0400-052F}
+  @font-face{font-family:NewsreaderUk;font-style:italic;font-display:swap;src:url(../dopamine-hacking/fonts/literata-cyrillic-400-italic.woff2) format("woff2");unicode-range:U+0400-052F}
+  @font-face{font-family:"JetBrains Mono";font-display:swap;src:url(../dopamine-hacking/fonts/jetbrains-mono-cyrillic-400-normal.woff2) format("woff2");unicode-range:U+0400-052F}
+  .latent{position:relative;background:#000;color:#F3EEE2;overflow:hidden;aspect-ratio:5/2.35;margin:0}
+  .latent canvas{position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:pan-y}.latent canvas:active{cursor:grabbing}.latent canvas:focus-visible{outline:3px solid #E8BE14;outline-offset:-3px}
+  .latent .over{position:absolute;z-index:1;left:4.6%;top:8%;width:37%;pointer-events:none}.latent .over a{pointer-events:auto}
+  .latent .mark{display:flex;gap:12px;align-items:center;margin-bottom:clamp(16px,3.4vw,40px)}.latent .seal{width:46px;height:46px;flex:none}.latent .mark b{display:block;font:400 18px/1.3 Newsreader,NewsreaderUk,Georgia,serif}.latent .mark i{font:italic 400 14px/1.3 Newsreader,NewsreaderUk,Georgia,serif;color:#A9A08A}
+  .latent .big{font:400 clamp(34px,4.5vw,56px)/1.06 Newsreader,NewsreaderUk,Georgia,serif;letter-spacing:-.02em;margin:0 0 14px;color:#F3EEE2;text-wrap:balance}.latent .small{font:italic 400 clamp(18px,1.8vw,22px)/1.35 Newsreader,NewsreaderUk,Georgia,serif;color:#8CCFC4;margin:0 0 20px;max-width:24ch}
+  .latent .over a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;background:#E8BE14;color:#000;font:400 14px "JetBrains Mono",Consolas,monospace;text-decoration:none}.latent .over a:hover{background:#F3EEE2}.latent .over a:focus-visible,.latent .pause:focus-visible{outline:3px solid #F3EEE2;outline-offset:2px}
+  .latent .say{position:absolute;left:44%;right:110px;bottom:14px;margin:0;font:400 13px/1.45 "JetBrains Mono",Consolas,monospace;color:#F3EEE2;min-height:38px;display:flex;align-items:flex-end;text-shadow:0 0 6px #000,0 0 3px #000;pointer-events:none}.latent::after{content:"";position:absolute;left:41%;right:0;bottom:0;height:19%;background:linear-gradient(transparent,#000 78%);pointer-events:none}.latent .say,.latent .pause{z-index:1}
+  .latent .pause{position:absolute;right:14px;bottom:14px;min-height:36px;padding:0 12px;background:#000;border:1px solid #6F6858;color:#D8D0BD;font:400 12px "JetBrains Mono",Consolas,monospace;cursor:pointer}.latent .pause:hover{border-color:#F3EEE2;color:#fff}
+  .mapnote{font-size:13px;line-height:1.6;color:#4B5563;margin:10px 0 32px;max-width:100ch}.mapnote .k{font-weight:bold}.mapnote .k::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px;background:currentColor}.mapnote .gold::before{background:#D9A900}.mapnote .ink::before{background:#fff;border:1px solid #6B7280}.mapnote .red::before{background:#E5382C}
+  @media(max-width:700px){.latent{aspect-ratio:4/6.5;margin:0 -16px}.latent::after{left:0;height:15%}.latent .over{left:20px;right:20px;top:20px;width:auto}.latent .mark{margin-bottom:16px}.latent .big{font-size:32px;margin-bottom:8px}.latent .small{font-size:18px;margin-bottom:0;max-width:none}.latent .over a{display:none}.latent .say{left:20px;right:96px;bottom:14px;font-size:12px}}
 </style>
 </head>
 <body>
@@ -198,7 +214,13 @@
   <a href="#week">Тиждень на 100 доларів</a>
   <a href="https://github.com/charlesfinney/ithaka">GitHub</a>
 </nav>
-<a class="banner" href="../dopamine-hacking/uk/" title="До демо: Dopamine Hacking"><picture><source media="(max-width: 600px)" srcset="../img/ithaka-tall-uk.jpg" width="1080" height="1350"><img src="../img/ithaka-wide-uk.jpg" width="2400" height="960" alt="Чорно-білий портрет жінки з обручем на волоссі, легкою усмішкою і синьо-зеленими очима. Текст: Ітака: машина, яка хоче знати. ШІ, що досліджує, вчиться й приносить додому те, що працює. Orbis Tertius Neolab. Портрет створено ШІ."></picture></a>
+<section class="latent" aria-label="Карта з 207 ідей" data-words='{"stray": "Блукання", "of": "із", "right": "із 1000 правильно", "home": "повернулася додому, 1000 із 1000 правильно", "pause": "Пауза", "play": "Запустити", "regions": {"sandpiles": "купи піску", "gears": "шестерні", "locks": "замки", "odometers": "одометри", "neurons": "нейрони", "ciphers": "шифри", "rings": "кільця", "feedback": "зворотний зв’язок"}}'>
+<canvas tabindex="0" role="img" aria-label="Карта з 207 ідей, які ШІ записав під час блукання; вона обертається. Близькі за змістом ідеї розташовані поруч, у ділянках на кшталт куп піску, шестерень, замків, одометрів, нейронів і шифрів. Золоті ідеї повернулися додому з робочим інструментом. Стрілки обертають карту."></canvas>
+<div class="over"><div class="mark"><svg class="seal" viewBox="38 38 206 206" aria-hidden="true"><g transform="translate(40.67 41.12)" fill="none" stroke="#F3EEE2"><circle cx="100" cy="100" r="93.37" stroke-width="5.5"/><circle cx="100" cy="100" r="86.27" stroke-width="3.37"/><ellipse cx="100" cy="64.3" rx="38.61" ry="37.24" stroke-width="5.94"/><ellipse cx="131.05" cy="115.96" rx="38.14" ry="38.92" stroke-width="5.94" transform="rotate(50.17 131.05 115.96)"/><ellipse cx="68.95" cy="115.96" rx="38.14" ry="38.92" stroke-width="5.94" transform="rotate(-50.17 68.95 115.96)"/><circle cx="100" cy="65.36" r="12.36" stroke-width="6.35"/><circle cx="131.04" cy="115.77" r="12.36" stroke-width="6.35"/><circle cx="68.96" cy="115.77" r="12.36" stroke-width="6.35"/></g></svg><div><b>Orbis Tertius Neolab</b><i>everything real was made up first</i></div></div>
+<p class="big">Ітака:<br>машина, яка хоче знати</p><p class="small">ШІ, що досліджує, вчиться й приносить додому те, що працює.</p><a href="../dopamine-hacking/uk/">Дивитися демо</a></div>
+<p class="say" aria-live="off"></p><button class="pause" type="button">Пауза</button>
+</section>
+<p class="mapnote">Справжня карта: 207 ідей, які ШІ записав англійською під час блукання 25 грудня 2026 року. Поруч означає близько за змістом. <span class="k gold">Золоті</span> повернулися додому з робочим інструментом, <span class="k ink">світлі</span> ні, <span class="k red">червоні</span> шукали в чистому шумі. Саме там усі 18 таємних шифрів. Потягніть, щоб обернути.</p>
 
 <header class="hero">
   <div class="wrap grid">
@@ -482,5 +504,7 @@
 </footer>
 </div>
 
+<script src="../latent/ideas.js" defer></script>
+<script src="../latent/latent.js" defer></script>
 </body>
 </html>
