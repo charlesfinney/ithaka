@@ -225,7 +225,7 @@
       <p class="eyebrow">Offene Forschung // Rev 4.0</p>
       <h1>Ithaka Diffusivity</h1>
       <p class="sub">Wir geben der KI die Chemie eines Geistes: Dopamin zum Erkunden, Serotonin für Geduld, Stress, um rechtzeitig aufzuhören.</p>
-      <aside class="tldr" aria-label="Zusammenfassung"><p class="kicker">Kurz gesagt</p><p>Heutige KI wartet auf eine Eingabe. Ithaka ist darauf angelegt, wissen zu wollen. Ein Dopamin-Signal belohnt das Lernen, nicht das Rechthaben. Ein Serotonin-Signal legt fest, wie lange eine Suche dauern darf, bis sie sich lohnen muss. Ein Stress-Signal ruft das System heim, bevor es sein Budget überzieht. Was es mitbringt, muss eine Prüfung bestehen, bevor es als vertrauenswürdig gilt.</p><p>Das Ziel ist eine Maschine, die weiter entdeckt, lange nachdem wir aufgehört haben, ihr zu sagen, wo sie suchen soll. Das ist Mathematik, keine Biologie.</p><p><strong>Wo wir stehen:</strong> In einem kleinen Labyrinth fand Ithaka aus dem Kaltstart schneller einen neuen Weg als zufälliges Erkunden, über 80 neue Zufallsstarts. Das Dopamin-Signal kam im ersten Live-Test nur auf ein Unentschieden. Das Stress-Signal und längere Geduld haben bisher nicht geholfen. Wir veröffentlichen jedes Ergebnis.</p></aside>
+      <aside class="tldr" aria-label="Zusammenfassung"><p class="kicker">Kurz gesagt</p><p>Heutige KI wartet auf eine Eingabe. Ithaka ist darauf angelegt, wissen zu wollen. Ein Dopamin-Signal belohnt das Lernen, nicht das Rechthaben. Ein Serotonin-Signal legt fest, wie lange eine Suche dauern darf, bis sie sich lohnen muss. Ein Stress-Signal ruft das System heim, bevor es sein Budget überzieht. Was es mitbringt, muss eine Prüfung bestehen, bevor es als vertrauenswürdig gilt.</p><p>Das Ziel ist eine Maschine, die weiter entdeckt, lange nachdem wir aufgehört haben, ihr zu sagen, wo sie suchen soll. Das ist Mathematik, keine Biologie.</p><p><strong>Wo wir stehen:</strong> In einem kleinen Labyrinth fand Ithaka aus dem Kaltstart schneller einen neuen Weg als zufälliges Erkunden, über 80 neue Zufallsstarts. Das Dopamin-Signal kam im ersten Live-Test nur auf ein Unentschieden. In einem zweiten Test senkte das Stress-Signal die Zusammenbrüche von 30 auf 16 in 300 Tagen, doch eine einfache Tankleuchte schnitt etwas besser ab. Längere Geduld hat bisher nicht geholfen. Wir veröffentlichen jedes Ergebnis.</p></aside>
       <div class="epigraph">
         <q>Bete, dass der Weg lang werde.</q>
         <small>Konstantinos Kavafis, „Ithaka“ (1911), nach Charles Finneys englischer Fassung: <span lang="en">“Pray that the road runs long.”</span></small>
@@ -409,7 +409,7 @@
   <div class="wrap">
     <div class="narrow">
       <p class="kicker">Was wir schon wissen</p>
-      <h2>In einem kleinen Labyrinth zahlte sich Streunen aus. Zwei Teile unseres eigenen Entwurfs nicht.</h2>
+      <h2>In einem kleinen Labyrinth zahlte sich Streunen aus. Zwei Teile unseres eigenen Entwurfs versagten dort. In einem zweiten Test halfen sie, aber einfachere Regeln schlagen sie noch.</h2>
       <p>Ein Raster von 15 mal 15 Feldern. Zur Halbzeit, in Episode 150 von 300, versperrt eine Wand den gewohnten Heimweg. Eine zweite Bedingung ergänzt eine Nische mit einem Rauschfernseher (<span lang="en">noisy TV</span>): reiner Zufall, die klassische Falle für neugierige Agenten.</p>
       <p>Ein Pilotversuch mit 20 Zufallsstarts (Seeds) konnte Planetes nicht von einfacher Zufallserkundung unterscheiden. Wir schrieben eine Bestehensregel auf und ließen denselben Code noch einmal mit 80 neuen Seeds laufen. Er bestand.</p>
     </div>
@@ -432,16 +432,34 @@
     <div class="cards">
       <div class="card failed">
         <span class="tag">In dieser Bauform widerlegt</span>
-        <h3>Die Überlastschranke leistete nichts Nützliches.</h3>
-        <p>Auch mit abgeschalteter Schranke mied Planetes den Fernseher. Dieser Befund stammt aus dem Pilotversuch; wir haben ihn nicht wiederholt. Die Schranke braucht eine Welt, in der sich das Budget tatsächlich überziehen lässt. Version 2 baut eine.</p>
+        <h3>Im Labyrinth leistete die Überlastschranke nichts Nützliches.</h3>
+        <p>Auch mit abgeschalteter Schranke mied Planetes den Fernseher. Dieser Befund stammt aus dem Pilotversuch; wir haben ihn nicht wiederholt. Die Schranke braucht eine Welt, in der sich das Budget tatsächlich überziehen lässt. Der zweite Test unten hat eine.</p>
       </div>
       <div class="card failed">
         <span class="tag">In dieser Bauform widerlegt</span>
-        <h3>Operatoren brachten nichts.</h3>
-        <p>In Tiefe 8 erreichte die Komposition nur aus zertifizierten Teilen 0,09, die aus allen Fragmenten 0,15 und die eigene Karte des Agenten 0,21, über 80 Seeds. Die Probe maß vor allem, wie viel die Karte abdeckt. Version 2 nutzt Welten, in denen eine auswendig gelernte Karte wertlos ist.</p>
+        <h3>Im Labyrinth brachten Operatoren nichts.</h3>
+        <p>In Tiefe 8 erreichte die Komposition nur aus zertifizierten Teilen 0,09, die aus allen Fragmenten 0,15 und die eigene Karte des Agenten 0,21, über 80 Seeds. Die Probe maß vor allem, wie viel die Karte abdeckt. Der zweite Test unten ändert den Grundriss mit jeder Aufgabe.</p>
       </div>
     </div>
     <p class="scope">Geltungsbereich: eine deterministische tabellarische Welt, eine Implementierung, ein Pilotversuch mit 20 Seeds und eine Wiederholung desselben Labyrinths mit 80 Seeds. Die Bestehensregel stand vor der Wiederholung fest, wurde aber nicht vorab veröffentlicht. Der Vorsprung setzt einen Kaltstart voraus: In einer späteren Prüfung mit 200 neuen Seeds durften alle Agenten zuerst 30 Episoden kostenlos üben. Danach erholte sich Planetes 7,8 ± 3,7 Episoden langsamer als die Zufallserkundung.</p>
+    <div class="narrow" style="margin-top:32px">
+      <h3>Zweiter Test: ein Budget, das leer werden kann, und Türen, die wechseln</h3>
+      <p>Für die Schranke kostet nun jeder Schritt Energie, und mancher Boden kostet weit mehr, als man ihm ansieht. Ist die Reserve leer, endet der Tag, und drei weitere gehen verloren. Für die Operatoren hat jede Aufgabe einen neuen Grundriss aus Räumen, Schlüsseln und Türen. Die Agenten üben an kurzen Ketten und werden an Ketten von bis zu acht Schritten geprüft.</p>
+      <p>Wir legten die Bestehensregeln vorher fest und ließen jeden Teil einmal laufen, mit 200 neuen Seeds.</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <span class="tag">Wirkt, aber eine einfachere Regel gewinnt</span>
+        <h3>Die Schranke lohnt sich jetzt. Eine Tankleuchte ist etwas besser.</h3>
+        <p>Die Zusammenbrüche sanken von 30 auf 16 in 300 Tagen, und die Belohnung stieg um 48,0 ± 6,0. Aber die schlichte Regel „nicht streunen, wenn weniger als 90&nbsp;% der vollen Reserve übrig sind“ brachte 5,7 ± 2,3 mehr als die Schranke.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Wirkt, aber eine einfachere Regel gewinnt</span>
+        <h3>Geprüfte Operatoren kommen jetzt tiefer. Einfache Erfolgsquoten noch tiefer.</h3>
+        <p>In Tiefe 8 lösten zertifizierte Operatoren 79&nbsp;% der Aufgaben, ungeprüfte 61&nbsp;%. Ein Agent, der nur zählte, wie oft jeder Operator funktioniert hatte, löste 89&nbsp;%. Ebenso einer, der immer nur den nächsten Schritt wählte.</p>
+      </div>
+    </div>
+    <p class="scope">Geltungsbereich: Spielzeugwelten, eine Implementierung. Die Bestehensregeln standen vor dem Lauf fest, wurden aber nicht vorab veröffentlicht. Die Bereiche sind 99-%-Konfidenzintervalle. In der Energiewelt zahlte sich Streunen nicht aus: Ein Agent, der nie streunte, verdiente 19,1 ± 2,8 mehr als Planetes mit Schranke. Die Welt aus Schlüsseln und Türen verlangte keine langen Pläne. Sie prüfte also das Vertrauen in Operatoren, nicht die Komposition.</p>
   </div>
 </section>
 
@@ -467,8 +485,9 @@
     <h2>Prüfungen statt Meilensteine.</h2>
     <ol class="road">
       <li class="done"><span class="when">Monat 0 · erledigt</span><b>Labyrinth: Pilotversuch und Wiederholung</b><p>H2 in diesem einen Labyrinth gestützt, aus dem Kaltstart. Schranke und Operatoren in dieser Bauform widerlegt.</p></li>
+      <li class="done"><span class="when">27. Dezember · erledigt</span><b>Zweiter Test: Schranke und Operatoren</b><p>Die Schranke schlug den Betrieb ohne Schranke, geprüfte Operatoren schlugen ungeprüfte. Beide verloren gegen einfachere Regeln.</p></li>
       <li class="now"><span class="when">Jetzt</span><b>Die 100-Dollar-Woche</b><p>Drei Modelle wetteifern darum, geprüfte Werkzeuge zu bauen, die in ungesehener Tiefe standhalten.</p></li>
-      <li><span class="when">Monat 3 · Zwischenprüfung</span><b>Version 2: Schlüssel-Tür-Welten</b><p>Bestanden nur, wenn die Komposition aus rein zertifizierten Teilen ab Tiefe 6 sowohl die Komposition aus allen Fragmenten als auch eine Vergleichsmethode mit Bibliothekslernen schlägt und wenn die Schranke bei Budgetüberschreitungen besser abschneidet als keine Schranke. Was durchfällt, fliegt aus dem Entwurf.</p></li>
+      <li><span class="when">Monat 3 · Zwischenprüfung</span><b>Version 2: Schlüssel-Tür-Welten</b><p>Bestanden nur, wenn die Komposition aus rein zertifizierten Teilen ab Tiefe 6 sowohl die Komposition aus allen Fragmenten als auch eine Vergleichsmethode mit Bibliothekslernen schlägt und wenn die Schranke bei Budgetüberschreitungen besser abschneidet als keine Schranke. Was durchfällt, fliegt aus dem Entwurf. Der zweite Test erfüllte diese Bedingungen in einer ersten Fassung, mit einem einfachen Ersatz für das Bibliothekslernen. Die Prüfung bleibt offen: Ein Teil, der gegen eine einfachere Regel verliert, hat seinen Platz noch nicht verdient.</p></li>
       <li><span class="when">Monat 9 · Abschlussprüfung</span><b>Die Aufgaben, an denen das Stückeln diagnostiziert wurde</b><p>Die Testaufteilungen zu Multiplikation und dynamischer Programmierung aus <span lang="en">Faith and Fate</span>. Bestanden nur, wenn die Genauigkeit mit der Tiefe langsamer fällt als bei jeder Vergleichsmethode mit gleichem Rechenaufwand.</p></li>
     </ol>
   </div>
@@ -486,6 +505,7 @@
         <tr><td>23.12.2026</td><td>Labyrinth mit 80 neuen Seeds wiederholt, Bestehensregel vorher festgelegt: Planetes erholte sich 46 ± 18 Episoden schneller als die Zufallserkundung, aus dem Kaltstart, in einem einzigen Labyrinth. Die Operatoren verloren erneut.</td></tr>
         <tr><td>24.12.2026</td><td>Die Vision steht jetzt am Anfang dieser Seite: Dopamin, Serotonin und Stress, die höheren Funktionen und das Hundert-Tage-Ziel. Hypothesen und Abbruchbedingungen unverändert.</td></tr>
         <tr><td>27.12.2026</td><td>Grenze des Labyrinth-Ergebnisses gefunden: Der Vorsprung von 46 Episoden setzt einen Kaltstart voraus. Nach 30 kostenlosen Übungsepisoden für alle Agenten erholte sich Planetes langsamer als die Zufallserkundung. Nachträglich geprüft, mit 200 neuen Seeds.</td></tr>
+        <tr><td>27.12.2026</td><td>Zweiter Test, Bestehensregeln vorher festgelegt, 200 neue Seeds je Teil. Die Schranke schlug den Betrieb ohne Schranke und verlor gegen eine Tankleuchte. Zertifizierte Operatoren schlugen ungeprüfte und verloren gegen einfache Erfolgsquoten. Ein Abzug für vertraute Ideen hatte keine messbare Wirkung. Ein Agent, der nie streunte, schlug Planetes mit Schranke.</td></tr>
       </tbody>
     </table>
   </div>
