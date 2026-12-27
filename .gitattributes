@@ -1,0 +1,4 @@
+# Hashes must match on every machine, so Git never changes line endings here.
+claims/evidence/** -text
+claims/editions/** -text
+dopamine-hacking/code/runs/** -text

@@ -1,0 +1,11 @@
+{"map_min":0.5}|ownmap|same
+{"map_min":0.7}|ownmap|same
+{"map_min":0.85}|ownmap|same
+{"cs":0.15}|certified|same,flat
+{"cs":0.3}|certified|same,flat
+{"cs":0.5}|certified|same,flat
+{"eta":0.25}|avail|flat
+{"eta":0.5}|avail|flat
+{"eta":2}|avail|flat
+{"lib":1.5}|library|same
+{"lib":3}|library|same
