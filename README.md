@@ -25,7 +25,7 @@ What it brings home must pass a test before it is trusted. Three higher function
 
 **Where this is going:** one hundred days alone in a world it has never seen. It comes home with tools it invented, and they solve problems twice as deep as any we showed it.
 
-**Where we stand:** from a cold start, straying beat random exploration in one small maze. The dopamine signal tied in its first live test. The stress signal and longer patience have not helped yet, and the higher functions are untested. The signals are analogies, not claims about how the brain works, and linking dopamine to machine learning is not new. Our bet is the combination: reward for learning, straying like salmon, and bringing home only tools that pass a check.
+**Where we stand:** from a cold start, straying beat random exploration in one small maze. The dopamine signal tied in its first live test. In a second test, the stress signal cut breakdowns from 30 to 16 in 300 days, but a plain fuel light did slightly better. Longer patience has not helped yet, and the higher functions are untested. The signals are analogies, not claims about how the brain works, and linking dopamine to machine learning is not new. Our bet is the combination: reward for learning, straying like salmon, and bringing home only tools that pass a check.
 
 **Closest work.** [CHASE](https://arxiv.org/abs/2611.34416) (2026) weighs a robot's curiosity against cost under a budget and keeps only validated skills. The [Artificial Agency Program](https://arxiv.org/abs/2602.24100) (2026) proposes learning progress minus compute cost. Neither combines learning progress, a certified error bound and a test at unseen depth. This covers the papers we have found, not the whole field.
 
@@ -62,12 +62,29 @@ A 15-by-15 grid. At episode 150 of 300 a wall blocks the habitual route. A secon
 |---|---|
 | Planetes recovered **46 ± 18 episodes faster** than random exploration (ε-greedy), the pass rule, and 52 ± 18 faster than greedy, from a cold start, in one maze. Price before the shift: 0.05 ± 0.06 in performance | H2 supported in this maze, from a cold start |
 | Plain curiosity spent **93–98%** of its time at the noisy TV. Planetes spent **under 1%** | Learning progress beats the trap |
-| The overload gate did no useful work. With it switched off, Planetes still avoided the TV (pilot only, not rerun) | **Falsified as built** |
-| Operators added nothing. The agent's own map plus search beat both operator composers at every depth | **Falsified as built** |
+| In this maze, the overload gate did no useful work. With it switched off, Planetes still avoided the TV (pilot only, not rerun) | **Falsified as built** |
+| In this maze, operators added nothing. The agent's own map plus search beat both operator composers at every depth | **Falsified as built** |
 
 Ranges are 95% confidence intervals. Curiosity recovered in more of the clean runs than Planetes, 64% against 55%, but later and with less reward. In the pilot, the gap to ε-greedy was 31 ± 44 episodes, not significant.
 
 Scope: one deterministic tabular world, one implementation, 80 seeds in the rerun. The pass rule was written before the rerun but not published first. The lead needs a cold start: in a later check on 200 new seeds, every agent first got 30 free practice episodes, and Planetes then recovered 7.8 ± 3.7 episodes more slowly than random exploration. The maze killed two parts of our own design. We report that.
+
+## The second test: a budget that can run dry, and doors that change
+
+The gate got a world where every step costs energy and an empty reserve ends the day and costs three more. The operators got a new layout of rooms, keys and doors for every task, with practice up to depth 3 and tests up to depth 8. We wrote the pass marks first and ran each part once, on 200 new seeds.
+
+| Result | Verdict |
+|---|---|
+| The gate cut breakdowns from 30 to 16 in 300 days and raised reward by **48.0 ± 6.0** over no gate | Passed |
+| A fuel light ("do not stray below 90% of a full reserve") earned **5.7 ± 2.3 more** than the gate | **Lost to a simpler rule** |
+| An agent that never strayed earned **19.1 ± 2.8 more** than Planetes with the gate | **Straying did not pay here** |
+| Certified operators beat unchecked ones at depth 6 to 8, by 0.148 ± 0.026 in success rate, and a simple frequency library by 0.079 ± 0.025 | Passed |
+| Plain success-rate estimates beat certified operators by 0.096 ± 0.018. Choosing one step at a time beat them by 0.099 ± 0.022 | **Lost to simpler rules** |
+| A penalty on familiar ideas changed nothing we could measure: -0.011 ± 0.037 | **No effect** |
+
+Ranges are 99% confidence intervals. At depth 8, certified operators solved 79% of tasks, unchecked ones 61%, and success-rate estimates 89%.
+
+Scope: toy worlds, one implementation, pass marks written before the run but not published first. The frequency library is a stand-in for real library learning. The agent's own map ties with certified operators once its settings are fixed. One step at a time matched a planner that knew the true odds, so this world tested trust in operators, not composition.
 
 ## The $100 week
 
@@ -88,6 +105,7 @@ Funded by $100 of inference credit on [Lyber](https://lyber.ai), from Dr. J's gi
 | 2026-12-23 | Maze rerun on 80 new seeds, pass rule written first: Planetes recovered 46 ± 18 episodes faster than random exploration, from a cold start, in one maze. The operators lost again. |
 | 2026-12-24 | The vision moved to the front: dopamine, serotonin and stress, the higher functions and the hundred-day goal. Hypotheses and kill conditions unchanged. |
 | 2026-12-27 | Limit found on the maze result: the 46-episode lead needs a cold start. After 30 free practice episodes for every agent, Planetes recovered more slowly than random exploration. Checked after the fact, on 200 new seeds. |
+| 2026-12-27 | Second test, pass marks written first, 200 new seeds per part. The gate beat no gate and lost to a fuel light. Certified operators beat unchecked ones and lost to plain success rates. A penalty on familiar ideas had no measurable effect. An agent that never strayed beat gated Planetes. |
 
 Every result goes here, failures too.
 

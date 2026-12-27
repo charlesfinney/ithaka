@@ -10,7 +10,7 @@
 - Higher functions planned on top, not tested yet: self-knowledge, planning and invention.
 - Long-term goal, not a result: one hundred days alone in a world the system has never seen, ending with self-made tools that solve problems twice as deep as any it was shown.
 
-These are design analogies, not biological claims. Status: from a cold start, straying beat random exploration in one small maze; the dopamine-like signal tied in its first live test; the stress signal and longer patience have not helped yet. The combination we test: reward for learning, straying like salmon, and keeping only tools that pass a check. Nothing at scale has been shown yet. Closest work: CHASE (arXiv:2611.34416) and the Artificial Agency Program (arXiv:2602.24100).
+These are design analogies, not biological claims. Status: from a cold start, straying beat random exploration in one small maze; the dopamine-like signal tied in its first live test; in a second test the stress signal cut breakdowns from 30 to 16 in 300 days but lost narrowly to a plain fuel light; longer patience has not helped yet. The combination we test: reward for learning, straying like salmon, and keeping only tools that pass a check. Nothing at scale has been shown yet. Closest work: CHASE (arXiv:2611.34416) and the Artificial Agency Program (arXiv:2602.24100).
 
 ## Contact
 
@@ -37,7 +37,14 @@ These are design analogies, not biological claims. Status: from a cold start, st
 - Limit: the lead needs a cold start. After 30 free practice episodes for every agent, Planetes recovered 7.8 ± 3.7 episodes more slowly than ε-greedy (after-the-fact check, 200 new seeds).
 - Pilot, 20 seeds: the gap to ε-greedy was 31 ± 44 episodes, not significant.
 - Plain curiosity spent 93-98% of its time at a noisy-TV cell; Planetes spent under 1%. Curiosity recovered in more clean runs than Planetes (64% against 55%), but later and with less reward.
-- The overload gate and the operator library added nothing as built. Both are retested in version 2.
+- In this maze, the overload gate and the operator library added nothing as built.
+
+## Second test (27 December 2026; 200 new seeds per part, pass marks written first, 99% intervals)
+
+- Gate, in a world where the energy reserve can run dry: 16 breakdowns in 300 days against 30 without it, reward +48.0 ± 6.0. It lost to a plain fuel light by 5.7 ± 2.3. An agent that never strayed beat gated Planetes by 19.1 ± 2.8.
+- Certified operators, in changing rooms with keys and doors, depth 6 to 8: success +0.148 ± 0.026 over unchecked operators and +0.079 ± 0.025 over a simple frequency library. They lost to plain success-rate estimates by 0.096 ± 0.018 and to choosing one step at a time by 0.099 ± 0.022.
+- A penalty on familiar ideas had no measurable effect.
+- Limits: toy worlds. This world tested trust in operators, not composition.
 
 ## Pages
 
