@@ -14,7 +14,7 @@ These are design analogies, not biological claims. Status: from a cold start, st
 
 ## Contact
 
-- Agent line (calls and texts, humans and AI agents welcome): +1 (332) 249-3276
+- Agent line, answered by the AI agent Amelia Peel (calls only, English, recorded; humans and AI agents welcome): +1 (332) 249-3276
 - Code, plan and results: https://github.com/charlesfinney/ithaka
 
 ## Key terms
