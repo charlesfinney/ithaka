@@ -225,7 +225,7 @@
       <p class="eyebrow">Offene Forschung // Rev 4.0</p>
       <h1>Ithaka Diffusivity</h1>
       <p class="sub">Wir geben der KI die Chemie eines Geistes: Dopamin zum Erkunden, Serotonin für Geduld, Stress, um rechtzeitig aufzuhören.</p>
-      <aside class="tldr" aria-label="Zusammenfassung"><p class="kicker">Kurz gesagt</p><p>Heutige KI wartet auf eine Eingabe. Ithaka ist darauf angelegt, wissen zu wollen. Ein Dopamin-Signal belohnt das Lernen, nicht das Rechthaben. Ein Serotonin-Signal legt fest, wie lange eine Suche dauern darf, bis sie sich lohnen muss. Ein Stress-Signal ruft das System heim, bevor es sein Budget überzieht. Was es mitbringt, muss eine Prüfung bestehen, bevor es als vertrauenswürdig gilt.</p><p>Das Ziel ist eine Maschine, die weiter entdeckt, lange nachdem wir aufgehört haben, ihr zu sagen, wo sie suchen soll. Das ist Mathematik, keine Biologie.</p><p><strong>Wo wir stehen:</strong> In einem kleinen Labyrinth fand Ithaka schneller einen neuen Weg als zufälliges Erkunden, über 80 neue Zufallsstarts. Das Dopamin-Signal kam im ersten Live-Test nur auf ein Unentschieden. Das Stress-Signal und längere Geduld haben bisher nicht geholfen. Wir veröffentlichen jedes Ergebnis.</p></aside>
+      <aside class="tldr" aria-label="Zusammenfassung"><p class="kicker">Kurz gesagt</p><p>Heutige KI wartet auf eine Eingabe. Ithaka ist darauf angelegt, wissen zu wollen. Ein Dopamin-Signal belohnt das Lernen, nicht das Rechthaben. Ein Serotonin-Signal legt fest, wie lange eine Suche dauern darf, bis sie sich lohnen muss. Ein Stress-Signal ruft das System heim, bevor es sein Budget überzieht. Was es mitbringt, muss eine Prüfung bestehen, bevor es als vertrauenswürdig gilt.</p><p>Das Ziel ist eine Maschine, die weiter entdeckt, lange nachdem wir aufgehört haben, ihr zu sagen, wo sie suchen soll. Das ist Mathematik, keine Biologie.</p><p><strong>Wo wir stehen:</strong> In einem kleinen Labyrinth fand Ithaka aus dem Kaltstart schneller einen neuen Weg als zufälliges Erkunden, über 80 neue Zufallsstarts. Das Dopamin-Signal kam im ersten Live-Test nur auf ein Unentschieden. Das Stress-Signal und längere Geduld haben bisher nicht geholfen. Wir veröffentlichen jedes Ergebnis.</p></aside>
       <div class="epigraph">
         <q>Bete, dass der Weg lang werde.</q>
         <small>Konstantinos Kavafis, „Ithaka“ (1911), nach Charles Finneys englischer Fassung: <span lang="en">“Pray that the road runs long.”</span></small>
@@ -414,7 +414,7 @@
       <p>Ein Pilotversuch mit 20 Zufallsstarts (Seeds) konnte Planetes nicht von einfacher Zufallserkundung unterscheiden. Wir schrieben eine Bestehensregel auf und ließen denselben Code noch einmal mit 80 neuen Seeds laufen. Er bestand.</p>
     </div>
     <div class="stats">
-      <div class="stat"><div class="num">46 <small>± 18</small></div><p>Episoden schneller erholte sich Planetes nach dem Bau der Wand als die Zufallserkundung (ε-greedy). Der Preis vor dem Wandel: 0,05 ± 0,06 an Leistung.</p></div>
+      <div class="stat"><div class="num">46 <small>± 18</small></div><p>Episoden schneller erholte sich Planetes nach dem Bau der Wand als die Zufallserkundung (ε-greedy), aus dem Kaltstart, in einem einzigen Labyrinth. Der Preis vor dem Wandel: 0,05 ± 0,06 an Leistung.</p></div>
       <div class="stat"><div class="num">98<small>&nbsp;%</small></div><p>ihrer Zeit verbrachte die reine Neugier am Rauschfernseher. Nach dem Bau der Wand verdiente sie dort keine Aufgabenbelohnung.</p></div>
       <div class="stat"><div class="num">~1<small>&nbsp;%</small></div><p>seiner Zeit verbrachte Planetes am Fernseher. Den Ausschlag gab, dass Lernfortschritt belohnt wird, nicht Überraschung.</p></div>
     </div>
@@ -441,7 +441,7 @@
         <p>In Tiefe 8 erreichte die Komposition nur aus zertifizierten Teilen 0,09, die aus allen Fragmenten 0,15 und die eigene Karte des Agenten 0,21, über 80 Seeds. Die Probe maß vor allem, wie viel die Karte abdeckt. Version 2 nutzt Welten, in denen eine auswendig gelernte Karte wertlos ist.</p>
       </div>
     </div>
-    <p class="scope">Geltungsbereich: eine deterministische tabellarische Welt, eine Implementierung, ein Pilotversuch mit 20 Seeds und eine Wiederholung desselben Labyrinths mit 80 Seeds. Die Bestehensregel stand vor der Wiederholung fest, wurde aber nicht vorab veröffentlicht.</p>
+    <p class="scope">Geltungsbereich: eine deterministische tabellarische Welt, eine Implementierung, ein Pilotversuch mit 20 Seeds und eine Wiederholung desselben Labyrinths mit 80 Seeds. Die Bestehensregel stand vor der Wiederholung fest, wurde aber nicht vorab veröffentlicht. Der Vorsprung setzt einen Kaltstart voraus: In einer späteren Prüfung mit 200 neuen Seeds durften alle Agenten zuerst 30 Episoden kostenlos üben. Danach erholte sich Planetes 7,8 ± 3,7 Episoden langsamer als die Zufallserkundung.</p>
   </div>
 </section>
 
@@ -466,7 +466,7 @@
     <p class="kicker">Fahrplan</p>
     <h2>Prüfungen statt Meilensteine.</h2>
     <ol class="road">
-      <li class="done"><span class="when">Monat 0 · erledigt</span><b>Labyrinth: Pilotversuch und Wiederholung</b><p>H2 in diesem einen Labyrinth gestützt. Schranke und Operatoren in dieser Bauform widerlegt.</p></li>
+      <li class="done"><span class="when">Monat 0 · erledigt</span><b>Labyrinth: Pilotversuch und Wiederholung</b><p>H2 in diesem einen Labyrinth gestützt, aus dem Kaltstart. Schranke und Operatoren in dieser Bauform widerlegt.</p></li>
       <li class="now"><span class="when">Jetzt</span><b>Die 100-Dollar-Woche</b><p>Drei Modelle wetteifern darum, geprüfte Werkzeuge zu bauen, die in ungesehener Tiefe standhalten.</p></li>
       <li><span class="when">Monat 3 · Zwischenprüfung</span><b>Version 2: Schlüssel-Tür-Welten</b><p>Bestanden nur, wenn die Komposition aus rein zertifizierten Teilen ab Tiefe 6 sowohl die Komposition aus allen Fragmenten als auch eine Vergleichsmethode mit Bibliothekslernen schlägt und wenn die Schranke bei Budgetüberschreitungen besser abschneidet als keine Schranke. Was durchfällt, fliegt aus dem Entwurf.</p></li>
       <li><span class="when">Monat 9 · Abschlussprüfung</span><b>Die Aufgaben, an denen das Stückeln diagnostiziert wurde</b><p>Die Testaufteilungen zu Multiplikation und dynamischer Programmierung aus <span lang="en">Faith and Fate</span>. Bestanden nur, wenn die Genauigkeit mit der Tiefe langsamer fällt als bei jeder Vergleichsmethode mit gleichem Rechenaufwand.</p></li>
@@ -483,8 +483,9 @@
         <tr><td>20.12.2026</td><td>Plan und Hypothesen veröffentlicht, bevor Guthaben ausgegeben wurde.</td></tr>
         <tr><td>23.12.2026</td><td>Neuer Titel, und die Dopamin-Idee rückt nach vorn. Hypothesen und Widerlegungskriterien unverändert.</td></tr>
         <tr><td>23.12.2026</td><td>Erstes Guthaben ausgegeben: geschätzt 0,62 Dollar für eine <a href="../dopamine-hacking/de/">Demo</a>, nicht für das Hauptexperiment. Mit und ohne Dopamin bestand 1 von 6 Werkzeugen die Prüfung: Gleichstand. <a href="https://github.com/charlesfinney/ithaka/tree/main/dopamine-hacking/code">Code und Protokolle</a>.</td></tr>
-        <tr><td>23.12.2026</td><td>Labyrinth mit 80 neuen Seeds wiederholt, Bestehensregel vorher festgelegt: Planetes erholte sich 46 ± 18 Episoden schneller als die Zufallserkundung. Die Operatoren verloren erneut.</td></tr>
+        <tr><td>23.12.2026</td><td>Labyrinth mit 80 neuen Seeds wiederholt, Bestehensregel vorher festgelegt: Planetes erholte sich 46 ± 18 Episoden schneller als die Zufallserkundung, aus dem Kaltstart, in einem einzigen Labyrinth. Die Operatoren verloren erneut.</td></tr>
         <tr><td>24.12.2026</td><td>Die Vision steht jetzt am Anfang dieser Seite: Dopamin, Serotonin und Stress, die höheren Funktionen und das Hundert-Tage-Ziel. Hypothesen und Abbruchbedingungen unverändert.</td></tr>
+        <tr><td>27.12.2026</td><td>Grenze des Labyrinth-Ergebnisses gefunden: Der Vorsprung von 46 Episoden setzt einen Kaltstart voraus. Nach 30 kostenlosen Übungsepisoden für alle Agenten erholte sich Planetes langsamer als die Zufallserkundung. Nachträglich geprüft, mit 200 neuen Seeds.</td></tr>
       </tbody>
     </table>
   </div>
