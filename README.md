@@ -2,7 +2,7 @@
 
 [![Black-and-white portrait of a woman with a headband, a slight smile and blue-green eyes. Text: Ithaka: a machine that wants to know. AI that explores, learns and brings home what works. Orbis Tertius Neolab. The portrait is AI-generated.](img/ithaka-wide.jpg)](https://charlesfinney.github.io/ithaka/dopamine-hacking/)
 
-**[Watch the demo: Dopamine Hacking](https://charlesfinney.github.io/ithaka/dopamine-hacking/)** · [Code and logs](dopamine-hacking/code)
+**[Watch the demo: Dopamine Hacking](https://charlesfinney.github.io/ithaka/dopamine-hacking/)** · [Code and logs](dopamine-hacking/code) · [What we know, what broke](https://charlesfinney.github.io/ithaka/claims/)
 
 **We are giving AI the chemistry of a mind: dopamine to explore, serotonin for patience, stress to know when to stop. It's math, not biology.**
 Charles Finney and Nathanael J. Bocker ([@TheRevEngineer1](https://x.com/TheRevEngineer1)), co-authors.
@@ -106,6 +106,7 @@ Funded by $100 of inference credit on [Lyber](https://lyber.ai), from Dr. J's gi
 | 2026-12-24 | The vision moved to the front: dopamine, serotonin and stress, the higher functions and the hundred-day goal. Hypotheses and kill conditions unchanged. |
 | 2026-12-27 | Limit found on the maze result: the 46-episode lead needs a cold start. After 30 free practice episodes for every agent, Planetes recovered more slowly than random exploration. Checked after the fact, on 200 new seeds. |
 | 2026-12-27 | Second test, pass marks written first, 200 new seeds per part. The gate beat no gate and lost to a fuel light. Certified operators beat unchecked ones and lost to plain success rates. A penalty on familiar ideas had no measurable effect. An agent that never strayed beat gated Planetes. |
+| 2026-12-28 | [What we know, what broke](https://charlesfinney.github.io/ithaka/claims/): eight claims, each with its limits, its best rival and what would prove it wrong. The raw data and code of both maze tests are now in [claims/evidence](claims/evidence). |
 
 Every result goes here, failures too.
 

@@ -1,0 +1,24 @@
+name: Claims gate
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Claims match their data
+        run: python claims/gate.py
+      - name: Old evidence and editions are untouched
+        if: github.event_name == 'pull_request'
+        run: python claims/gate.py --base "origin/${{ github.base_ref }}"
+      - name: Bad entries are refused
+        run: python claims/test_gate.py

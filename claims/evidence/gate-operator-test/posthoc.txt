@@ -1,0 +1,6 @@
+Output of posthoc.py, run after the scored results were seen.
+A certified 0.808 ± 0.015 | own map 0.815 ± 0.014 | difference -0.007 ± 0.017
+B pilot maze free days 0 | Planetes - greedy: recovery -39.500 ± 10.288, reward 31.700 ± 9.300 | Planetes - egreedy: recovery -33.910 ± 10.702, reward 27.880 ± 9.499
+B pilot maze free days 30 | Planetes - greedy: recovery 4.175 ± 3.261, reward -26.753 ± 1.860 | Planetes - egreedy: recovery 7.830 ± 3.713, reward -26.809 ± 2.675
+B random mazes free days 0 | Planetes - greedy: recovery -24.605 ± 11.499, reward 41.321 ± 12.150 | Planetes - egreedy: recovery -10.595 ± 11.646, reward 30.356 ± 12.589
+B random mazes free days 30 | Planetes - greedy: recovery 12.865 ± 5.119, reward -23.790 ± 2.638 | Planetes - egreedy: recovery 24.420 ± 5.697, reward -30.304 ± 3.667
