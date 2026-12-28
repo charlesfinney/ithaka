@@ -21,11 +21,11 @@ Brains don't run on prediction alone. Dopamine helps them learn when things turn
 | **Serotonin** | Wait | Sets patience: how long a search may run before it has to pay off |
 | **Stress** | Come home | Watches one computing budget and ends the search before it overdraws |
 
-What it brings home must pass a test before it is trusted. Three higher functions grow on top: **self-knowledge** (how wide its own ignorance runs), **planning** (which searches to fund) and **invention** (joining small checked tools into larger ones nobody showed it).
+It trusts each tool it brings home only as far as its record goes. Three higher functions grow on top: **self-knowledge** (how wide its own ignorance runs), **planning** (which searches to fund) and **invention** (joining small tested tools into larger ones nobody showed it).
 
 **Where this is going:** one hundred days alone in a world it has never seen. It comes home with tools it invented, and they solve problems twice as deep as any we showed it.
 
-**Where we stand:** from a cold start, straying beat random exploration in one small maze. The dopamine signal tied in its first live test. In a second test, the stress signal cut breakdowns from 30 to 16 in 300 days, but a plain fuel light did slightly better. Longer patience has not helped yet, and the higher functions are untested. The signals are analogies, not claims about how the brain works, and linking dopamine to machine learning is not new. Our bet is the combination: reward for learning, straying like salmon, and bringing home only tools that pass a check.
+**Where we stand:** from a cold start, straying beat random exploration in one small maze. The dopamine signal tied in its first live test. In a second test, the stress signal cut breakdowns from 30 to 16 in 300 days, but a plain fuel light did slightly better. Longer patience has not helped yet, learning progress lost to simpler rules as a guide to where to stray, and the higher functions are untested. The signals are analogies, not claims about how the brain works, and linking dopamine to machine learning is not new. Our bet is the combination: reward for learning, straying like salmon, and trusting a tool only as far as its record goes.
 
 **Closest work.** [CHASE](https://arxiv.org/abs/2611.34416) (2026) weighs a robot's curiosity against cost under a budget and keeps only validated skills. The [Artificial Agency Program](https://arxiv.org/abs/2602.24100) (2026) proposes learning progress minus compute cost. Neither combines learning progress, a certified error bound and a test at unseen depth. This covers the papers we have found, not the whole field.
 
@@ -33,7 +33,7 @@ Charles had been working on the dopamine and stress idea in a private notebook f
 
 ## The question
 
-Give a model a fixed budget it has to live on. Let it stray into distant fields hunting analogies. Let it come home only with tools that pass a check. Then stack those tools on problems deeper than any it has seen.
+Give a model a fixed budget it has to live on. Let it stray into distant fields hunting analogies. Let it come home with tools that hold up in trials. Then stack those tools on problems deeper than any it has seen.
 
 Does it still collapse with depth?
 
@@ -43,7 +43,7 @@ Transformers mostly solve multi-step problems by recalling and stitching togethe
 
 Two numbers set how fast it falls: how often a step fails, and how often an error gets caught. Ithaka works on both. Neither change escapes the proof: while any error remains, accuracy still falls with depth, but more slowly.
 
-- **Checked tools** lower the error per step. A tool joins the library only after it passes a certificate, a coverage test run on data it has not seen.
+- **Tested tools** lower the error per step. The system tries each tool on fresh tasks. Every tool carries a trial record: how it was built, how often it was tried and how often it worked.
 - **Coming home early** should raise the chance of catching an error. We have not shown this yet. When the certified prediction interval gets wide, the system stops straying and returns before the error compounds.
 
 The width of that interval is what we call *diffusivity*. It prices every input against one compute budget: narrow means use a tool you trust (Nostos, homing), moderate means fund a stray (Planetes), extreme means stop.
@@ -51,7 +51,7 @@ The width of that interval is what we call *diffusivity*. It prices every input 
 ## Hypotheses
 
 - **H0: the budget is a stopping rule.** A measured compute budget, priced by certified diffusivity, ends strays that stop paying and avoids noise traps without hand-tuned thresholds.
-- **H1: deeper reach.** Where a test costs much less than practice, a system that spends part of its budget on testing its tools solves deeper problems at equal compute. The first version claimed this at any price. It failed: checked tools only tied with plain success rates. The narrower version passed its first test, in one toy world. The tests earned the lead. The pass-or-fail certificate added nothing.
+- **H1: deeper reach.** Where a test costs much less than practice, a system that spends part of its budget on testing its tools solves deeper problems at equal compute. The first version claimed this at any price. It failed: checked tools only tied with plain success rates. The narrower version passed its first test, in one toy world. The tests earned the lead. The pass-or-fail certificate added nothing and has left the design.
 - **H2: bet-hedging.** Straying that looks wasteful before the world changes holds a foothold after it.
 
 ## What we already know: one small maze, run twice
@@ -112,6 +112,7 @@ Funded by $100 of inference credit on [Lyber](https://lyber.ai), from Dr. J's gi
 | 2026-12-28 | Fourth test, pass marks written first, 800 new seeds. H1 failed. Checked tools beat unchecked ones and only tied with plain success rates, in a world that left room to win. The best checked agent hardly checked. H1 is now narrower and untested: testing pays where a test costs much less than practice. Raw data and code: [claims/evidence/reach-test](claims/evidence/reach-test). |
 | 2026-12-28 | Fifth test, pass marks written first, 800 new seeds. Testing tools pays where tests are cheap: H1 passed in one toy world, 5.1 ± 1.0 points ahead of plain success rates. The pass-or-fail certificate failed. Counting the results of the same kind of tests did as well or better. Raw data and code: [claims/evidence/decisive-test](claims/evidence/decisive-test). |
 | 2026-12-28 | Sixth test, pass marks written first, 2,000 new worlds that never run out of new tasks. Straying by learning progress failed. It lost to random straying among recent skills by 1.0 ± 0.3 points and to planning ahead by 3.4 ± 0.4. The first set of self-tuning signals (dopamine, stress, noradrenaline, serotonin) failed too: no better than fixed settings. Neither test used a language model, so that question stays open. Raw data and code: [claims/evidence/open-ended-test](claims/evidence/open-ended-test). |
+| 2026-12-28 | The certificate has left the design, and with it the three trust tiers. Every tool now carries a plain trial record: how it was built, how often it was tried and how often it worked. The month-3 exam now asks for tested tools instead of certified ones. |
 
 Every result goes here, failures too.
 

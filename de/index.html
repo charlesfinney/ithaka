@@ -226,7 +226,7 @@
       <p class="eyebrow">Offene Forschung // Rev 4.0</p>
       <h1>Ithaka Diffusivity</h1>
       <p class="sub">Wir geben der KI die Chemie eines Geistes: Dopamin zum Erkunden, Serotonin für Geduld, Stress, um rechtzeitig aufzuhören.</p>
-      <aside class="tldr" aria-label="Zusammenfassung"><p class="kicker">Kurz gesagt</p><p>Heutige KI wartet auf eine Eingabe. Ithaka ist darauf angelegt, wissen zu wollen. Ein Dopamin-Signal belohnt das Lernen, nicht das Rechthaben. Ein Serotonin-Signal legt fest, wie lange eine Suche dauern darf, bis sie sich lohnen muss. Ein Stress-Signal ruft das System heim, bevor es sein Budget überzieht. Was es mitbringt, muss eine Prüfung bestehen, bevor es als vertrauenswürdig gilt.</p><p>Das Ziel ist eine Maschine, die weiter entdeckt, lange nachdem wir aufgehört haben, ihr zu sagen, wo sie suchen soll. Das ist Mathematik, keine Biologie.</p><p><strong>Wo wir stehen:</strong> In einem kleinen Labyrinth fand Ithaka aus dem Kaltstart schneller einen neuen Weg als zufälliges Erkunden, über 80 neue Zufallsstarts. Das Dopamin-Signal kam im ersten Live-Test nur auf ein Unentschieden. In einem zweiten Test senkte das Stress-Signal die Zusammenbrüche von 30 auf 16 in 300 Tagen, doch eine einfache Tankleuchte schnitt etwas besser ab. Längere Geduld hat bisher nicht geholfen. Wir veröffentlichen jedes Ergebnis.</p></aside>
+      <aside class="tldr" aria-label="Zusammenfassung"><p class="kicker">Kurz gesagt</p><p>Heutige KI wartet auf eine Eingabe. Ithaka ist darauf angelegt, wissen zu wollen. Ein Dopamin-Signal belohnt das Lernen, nicht das Rechthaben. Ein Serotonin-Signal legt fest, wie lange eine Suche dauern darf, bis sie sich lohnen muss. Ein Stress-Signal ruft das System heim, bevor es sein Budget überzieht. Es vertraut jedem mitgebrachten Werkzeug nur so weit, wie dessen Bilanz reicht.</p><p>Das Ziel ist eine Maschine, die weiter entdeckt, lange nachdem wir aufgehört haben, ihr zu sagen, wo sie suchen soll. Das ist Mathematik, keine Biologie.</p><p><strong>Wo wir stehen:</strong> In einem kleinen Labyrinth fand Ithaka aus dem Kaltstart schneller einen neuen Weg als zufälliges Erkunden, über 80 neue Zufallsstarts. Das Dopamin-Signal kam im ersten Live-Test nur auf ein Unentschieden. In einem zweiten Test senkte das Stress-Signal die Zusammenbrüche von 30 auf 16 in 300 Tagen, doch eine einfache Tankleuchte schnitt etwas besser ab. Längere Geduld hat bisher nicht geholfen, und als Wegweiser beim Streunen verlor der Lernfortschritt gegen einfachere Regeln. Wir veröffentlichen jedes Ergebnis.</p></aside>
       <div class="epigraph">
         <q>Bete, dass der Weg lang werde.</q>
         <small>Konstantinos Kavafis, „Ithaka“ (1911), nach Charles Finneys englischer Fassung: <span lang="en">“Pray that the road runs long.”</span></small>
@@ -238,21 +238,21 @@
         <a class="btn" href="https://github.com/charlesfinney/ithaka">Auf GitHub verfolgen</a>
       </div>
     </div>
-    <svg class="route" viewBox="0 0 520 340" role="img" aria-label="Ein Heimweg mit zwei Streifzügen. Einer bringt ein geprüftes Werkzeug zurück, der andere besteht die Prüfung nicht und wird verworfen.">
+    <svg class="route" viewBox="0 0 520 340" role="img" aria-label="Ein Heimweg mit zwei Streifzügen. Einer bringt ein Werkzeug zurück, das sich in Versuchen bewährt hat. Das Werkzeug des anderen versagte immer wieder und wird verworfen.">
       <!-- failed stray -->
       <path d="M150 238 C 170 150, 250 120, 300 92" fill="none" stroke="#9CA3AF" stroke-width="2" stroke-dasharray="5 7"/>
       <g transform="translate(300 92)">
         <circle r="13" fill="#fff" stroke="#B81C1C" stroke-width="2"/>
         <path d="M-5 -5 L5 5 M5 -5 L-5 5" stroke="#B81C1C" stroke-width="2.4" stroke-linecap="round"/>
       </g>
-      <text x="318" y="80">durchgefallen · verworfen</text>
+      <text x="318" y="80">versagte oft · verworfen</text>
       <!-- successful stray loop -->
       <path d="M250 222 C 270 300, 370 318, 390 258 C 402 222, 380 206, 360 200" fill="none" stroke="#D87705" stroke-width="2" stroke-dasharray="5 7"/>
       <g transform="translate(390 258)">
         <circle r="13" fill="#fff" stroke="#111826" stroke-width="2"/>
         <path d="M-5 0 L-1 5 L6 -5" stroke="#111826" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
       </g>
-      <text x="300" y="312">bestanden · heimgebracht</text>
+      <text x="300" y="312">bewährt · heimgebracht</text>
       <!-- home route -->
       <path d="M20 270 C 110 270, 150 236, 220 222 S 360 196, 470 150" fill="none" stroke="#111826" stroke-width="3" stroke-linecap="round"/>
       <circle cx="470" cy="150" r="11" fill="#111826"/>
@@ -281,10 +281,10 @@
     </div>
     <div class="narrow" style="margin-top:32px">
       <h3>Was darauf aufbaut</h3>
-      <p>Drei höhere Funktionen. <strong>Selbstkenntnis:</strong> Das System weiß, wie weit sein eigenes Unwissen reicht. <strong>Planung:</strong> Es wählt, welche Suchen es bezahlt und in welcher Reihenfolge. <strong>Erfindung:</strong> Es fügt kleine geprüfte Werkzeuge zu größeren zusammen, die ihm niemand gezeigt hat. Diese drei haben wir noch nicht getestet.</p>
+      <p>Drei höhere Funktionen. <strong>Selbstkenntnis:</strong> Das System weiß, wie weit sein eigenes Unwissen reicht. <strong>Planung:</strong> Es wählt, welche Suchen es bezahlt und in welcher Reihenfolge. <strong>Erfindung:</strong> Es fügt kleine getestete Werkzeuge zu größeren zusammen, die ihm niemand gezeigt hat. Diese drei haben wir noch nicht getestet.</p>
       <h3>Wohin die Reise geht</h3>
       <p class="big-q" style="margin:12px 0 20px">Hundert Tage allein in einer Welt, die es nie gesehen hat. Es kehrt mit selbst erfundenen Werkzeugen heim, und sie lösen Probleme, die doppelt so tief sind wie alle, die wir ihm gezeigt haben.</p>
-      <p>Das ist das Ziel, kein Ergebnis. Die Signale sind Analogien, keine Aussagen darüber, wie das Gehirn arbeitet, und die Verbindung von Dopamin und maschinellem Lernen ist nicht neu. Wir setzen auf die Kombination: Belohnung für Lernen, Streunen wie die Lachse und nur Werkzeuge heimbringen, die eine Prüfung bestehen.</p>
+      <p>Das ist das Ziel, kein Ergebnis. Die Signale sind Analogien, keine Aussagen darüber, wie das Gehirn arbeitet, und die Verbindung von Dopamin und maschinellem Lernen ist nicht neu. Wir setzen auf die Kombination: Belohnung für Lernen, Streunen wie die Lachse und jedem Werkzeug nur so weit vertrauen, wie seine Bilanz reicht.</p>
       <p>Die nächstverwandten Arbeiten: <a href="https://arxiv.org/abs/2611.34416">CHASE</a> wägt die Neugier eines Roboters unter einem Budget gegen die Kosten ab und behält nur validierte Fähigkeiten. Das <a href="https://arxiv.org/abs/2602.24100">Artificial Agency Program</a> schlägt Lernfortschritt minus Rechenkosten vor. Keine der beiden Arbeiten verbindet Lernfortschritt, eine zertifizierte Fehlerschranke und einen Test in ungesehener Tiefe. Wir haben nicht das ganze Feld durchsucht.</p>
     </div>
   </div>
@@ -307,7 +307,7 @@
     <p class="kicker">Die Frage</p>
     <h2>Die meisten Lachse kehren heim. Einige streunen.</h2>
     <p class="lede">In einem normalen Jahr wirken die Streuner wie Verschwendung. Versagt der Heimatfluss, haben sie anderswo längst Fuß gefasst.</p>
-    <p>Ithaka baut diese Abwägung in ein lernendes System ein. Ein Modell bekommt ein festes Budget, von dem es leben muss. Es darf auf der Jagd nach Analogien in ferne Gebiete streunen. Heimkehren darf es nur mit Werkzeugen, die eine Prüfung bestehen. Dann werden diese Werkzeuge gestapelt und auf Probleme angesetzt, die tiefer sind als alle, die es gesehen hat.</p>
+    <p>Ithaka baut diese Abwägung in ein lernendes System ein. Ein Modell bekommt ein festes Budget, von dem es leben muss. Es darf auf der Jagd nach Analogien in ferne Gebiete streunen. Heimkehren soll es mit Werkzeugen, die sich in Versuchen bewähren. Dann werden diese Werkzeuge gestapelt und auf Probleme angesetzt, die tiefer sind als alle, die es gesehen hat.</p>
     <p class="big-q">Bricht es mit der Tiefe immer noch ein?</p>
   </div>
 </section>
@@ -324,7 +324,7 @@
       <div class="card">
         <span class="tag">Zahl 1</span>
         <h3>Wie oft ein Schritt scheitert.</h3>
-        <p><strong>Der Hebel: geprüfte Werkzeuge.</strong> Ein Werkzeug kommt erst in die Bibliothek, wenn es ein Zertifikat erworben hat, einen Abdeckungstest auf ungesehenen Daten. Zertifizierte Werkzeuge senken den Fehler pro Schritt.</p>
+        <p><strong>Der Hebel: getestete Werkzeuge.</strong> Das System probiert jedes Werkzeug an neuen Aufgaben aus und zählt, wie oft es funktioniert. Das Testen senkt den Fehler pro Schritt.</p>
       </div>
       <div class="card">
         <span class="tag">Zahl 2</span>
@@ -352,23 +352,23 @@
     </div>
 
     <div class="narrow" style="margin-top:32px">
-      <h3>Vertrauen hat drei Stufen</h3>
-      <p>Ein Muster gilt erst als gelernt, wenn es eine Stufe aufsteigt.</p>
+      <h3>Vertrauen ist eine Bilanz</h3>
+      <p>Jedes Werkzeug trägt eine Versuchsbilanz: wie es gebaut wurde, wie oft es versucht wurde und wie oft es funktionierte. Kein Werkzeug bekommt den Stempel „bestanden“ oder „durchgefallen“.</p>
     </div>
     <div class="tiers">
-      <div class="tier"><span class="lvl">STUFE 1</span><b>Etikett (Tag)</b><span>Ein Muster existiert und behauptet ein Intervall.</span></div>
-      <div class="tier"><span class="lvl">STUFE 2</span><b>Zertifikat</b><span>Das Intervall hielt auf unabhängigen Daten, in jeder Gruppe, auch nach Tiefe und Breite.</span></div>
-      <div class="tier"><span class="lvl">STUFE 3</span><b>Nativ</b><span>Das System hat das Werkzeug selbst gebaut und zertifiziert, und es behielt sein Zertifikat, nachdem sich die Welt geändert hatte.</span></div>
+      <div class="tier"><span class="lvl">Gebaut</span><b>Wie es entstand</b><span>Und aus welchen Werkzeugen es hervorging.</span></div>
+      <div class="tier"><span class="lvl">Versucht</span><b>Wie oft</b><span>Gezählt für jede Situation. Eine Bilanz bei ruhiger See sagt wenig über einen Sturm.</span></div>
+      <div class="tier"><span class="lvl">Bewährt</span><b>Wie oft es funktionierte</b><span>Daraus liest der Plan die Chancen ab. Ändert sich die Welt, verlieren alte Zählungen an Gewicht.</span></div>
     </div>
 
     <div class="narrow" style="margin-top:32px">
       <h3>Fünf Säulen, je eine Aufgabe</h3>
     </div>
     <div class="pillars">
-      <div class="pillar"><span class="role">Belohnung</span><b>Schmidhuber</b><span>Belohnt wird Lernfortschritt, nicht Überraschung. Reines Rauschen bringt nichts ein.</span></div>
+      <div class="pillar"><span class="role">Belohnung</span><b>Schmidhuber</b><span>Belohnt wird Lernfortschritt, nicht Überraschung. Reines Rauschen bringt nichts ein. Als Wegweiser beim Streunen verlor er in Spielzeugwelten gegen einfachere Regeln.</span></div>
       <div class="pillar"><span class="role">Strategie</span><b>Stanley &amp; Lehman</b><span>Ziele täuschen. Trittsteine findet man beim Streunen.</span></div>
       <div class="pillar"><span class="role">Kosten</span><b>Barrett allostasis</b><span>Ein Budget, durch Vorhersage geregelt. Die Kosten vorwegnehmen und innehalten, bevor das Konto überzogen ist.</span></div>
-      <div class="pillar"><span class="role">Vertrauen</span><b>Leibniz–Bocker</b><span>Jedes Muster hält fest, wie es gebaut wurde und welche Prüfungen es bestanden hat.</span></div>
+      <div class="pillar"><span class="role">Vertrauen</span><b>Leibniz–Bocker</b><span>Jedes Muster hält fest, wie es gebaut wurde, wie oft es versucht wurde und wie oft es funktionierte.</span></div>
       <div class="pillar"><span class="role">Geduld</span><b>Doya</b><span>Wie lange man wartet, bis sich ein Streifzug auszahlt. Ein Entwurfsparameter, von der Biologie inspiriert.</span></div>
     </div>
   </div>
@@ -390,7 +390,7 @@
         <div class="id">H1</div>
         <div>
           <h3>Größere Tiefe. <span class="status s-part">TEILWEISE GESTÜTZT</span></h3>
-          <p>Wo ein Test viel weniger kostet als Übung, löst ein System, das einen Teil seines Budgets für das Testen seiner Werkzeuge ausgibt, bei gleicher Rechenleistung tiefere Probleme. Die erste Fassung behauptete das für jeden Preis. Sie ist gescheitert: Geprüfte Werkzeuge erreichten nur einen Gleichstand mit einfachen Erfolgsquoten. Die engere Fassung hat ihren ersten Test bestanden, in einer einzigen Spielzeugwelt. Den Vorsprung brachten die Tests. Das Zertifikat mit Bestanden oder Durchgefallen brachte nichts.</p>
+          <p>Wo ein Test viel weniger kostet als Übung, löst ein System, das einen Teil seines Budgets für das Testen seiner Werkzeuge ausgibt, bei gleicher Rechenleistung tiefere Probleme. Die erste Fassung behauptete das für jeden Preis. Sie ist gescheitert: Geprüfte Werkzeuge erreichten nur einen Gleichstand mit einfachen Erfolgsquoten. Die engere Fassung hat ihren ersten Test bestanden, in einer einzigen Spielzeugwelt. Den Vorsprung brachten die Tests. Das Zertifikat mit Bestanden oder Durchgefallen brachte nichts und ist aus dem Entwurf verschwunden.</p>
           <p class="kill"><b>Was sie widerlegt:</b> Ein Test kostet höchstens ein Drittel eines durchschnittlichen Streifzugs, und das testende System schlägt einfache Erfolgsquoten bei Aufgaben mit sechs bis acht Schritten trotzdem nicht.</p>
         </div>
       </div>
@@ -488,7 +488,7 @@
       <li class="done"><span class="when">Monat 0 · erledigt</span><b>Labyrinth: Pilotversuch und Wiederholung</b><p>H2 in diesem einen Labyrinth gestützt, aus dem Kaltstart. Schranke und Operatoren in dieser Bauform widerlegt.</p></li>
       <li class="done"><span class="when">27. Dezember · erledigt</span><b>Zweiter Test: Schranke und Operatoren</b><p>Die Schranke schlug den Betrieb ohne Schranke, geprüfte Operatoren schlugen ungeprüfte. Beide verloren gegen einfachere Regeln.</p></li>
       <li class="now"><span class="when">Jetzt</span><b>Die 100-Dollar-Woche</b><p>Drei Modelle wetteifern darum, geprüfte Werkzeuge zu bauen, die in ungesehener Tiefe standhalten.</p></li>
-      <li><span class="when">Monat 3 · Zwischenprüfung</span><b>Version 2: Schlüssel-Tür-Welten</b><p>Bestanden nur, wenn die Komposition aus rein zertifizierten Teilen ab Tiefe 6 die Komposition aus allen Fragmenten, eine Vergleichsmethode mit Bibliothekslernen und einfache Erfolgsquoten schlägt und wenn die Schranke bei Budgetüberschreitungen besser abschneidet als keine Schranke und bei der Belohnung besser als eine einfache Tankleuchte. Was durchfällt, fliegt aus dem Entwurf. Nach dem zweiten Test haben wir diese Hürden erhöht: Dort halfen beide Teile, aber beide verloren gegen die einfachere Regel.</p></li>
+      <li><span class="when">Monat 3 · Zwischenprüfung</span><b>Version 2: Schlüssel-Tür-Welten</b><p>Bestanden nur, wenn die Komposition aus getesteten Werkzeugen ab Tiefe 6 die Komposition aus allen Fragmenten, eine Vergleichsmethode mit Bibliothekslernen und einfache Erfolgsquoten schlägt und wenn die Schranke bei Budgetüberschreitungen besser abschneidet als keine Schranke und bei der Belohnung besser als eine einfache Tankleuchte. Was durchfällt, fliegt aus dem Entwurf. Nach dem zweiten Test haben wir diese Hürden erhöht: Dort halfen beide Teile, aber beide verloren gegen die einfachere Regel.</p></li>
       <li><span class="when">Monat 9 · Abschlussprüfung</span><b>Die Aufgaben, an denen das Stückeln diagnostiziert wurde</b><p>Die Testaufteilungen zu Multiplikation und dynamischer Programmierung aus <span lang="en">Faith and Fate</span>. Bestanden nur, wenn die Genauigkeit mit der Tiefe langsamer fällt als bei jeder Vergleichsmethode mit gleichem Rechenaufwand.</p></li>
     </ol>
   </div>
@@ -512,6 +512,7 @@
         <tr><td>28.12.2026</td><td>Vierter Test, Bestehensregeln vorher festgelegt, 800 neue Seeds. H1 ist gescheitert. Geprüfte Werkzeuge schlugen ungeprüfte, erreichten aber nur einen Gleichstand mit einfachen Erfolgsquoten, in einer Welt, in der es etwas zu gewinnen gab. Der beste prüfende Agent prüfte kaum. H1 ist jetzt enger gefasst und ungetestet: Testen lohnt sich, wo ein Test viel weniger kostet als Übung. <a href="https://github.com/charlesfinney/ithaka/tree/main/claims/evidence/reach-test">Rohdaten und Code</a>.</td></tr>
         <tr><td>28.12.2026</td><td>Fünfter Test, Bestehensregeln vorher festgelegt, 800 neue Seeds. Werkzeuge zu testen lohnt sich, wo Tests billig sind: H1 bestand in einer Spielzeugwelt, 5,1 ± 1,0 Punkte vor einfachen Erfolgsquoten. Das Zertifikat mit Bestanden oder Durchgefallen ist gescheitert. Die Ergebnisse gleichartiger Tests nur zu zählen, war genauso gut oder besser. <a href="https://github.com/charlesfinney/ithaka/tree/main/claims/evidence/decisive-test">Rohdaten und Code</a>.</td></tr>
         <tr><td>28.12.2026</td><td>Sechster Test, Bestehensregeln vorher festgelegt, 2.000 neue Welten, denen die neuen Aufgaben nie ausgehen. Streunen nach Lernfortschritt ist gescheitert. Es verlor gegen zufälliges Streunen unter jüngst gebrauchten Fertigkeiten um 1,0 ± 0,3 Punkte und gegen Vorausplanen um 3,4 ± 0,4. Auch die erste Fassung der selbstregelnden Signale (Dopamin, Stress, Noradrenalin, Serotonin) ist gescheitert: nicht besser als feste Einstellungen. Kein Test nutzte ein Sprachmodell, diese Frage bleibt also offen. <a href="https://github.com/charlesfinney/ithaka/tree/main/claims/evidence/open-ended-test">Rohdaten und Code</a>.</td></tr>
+        <tr><td>28.12.2026</td><td>Das Zertifikat hat den Entwurf verlassen, und mit ihm die drei Vertrauensstufen. Jedes Werkzeug trägt jetzt eine einfache Versuchsbilanz: wie es gebaut wurde, wie oft es versucht wurde und wie oft es funktionierte. Die Zwischenprüfung in Monat 3 verlangt nun getestete statt zertifizierte Werkzeuge.</td></tr>
       </tbody>
     </table>
   </div>

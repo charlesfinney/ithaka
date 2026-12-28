@@ -331,7 +331,7 @@
   "result": "On tasks of six to eight steps, after practice on at most three, checked tools raised the success rate by 0.148 ± 0.026 over unchecked ones. At eight steps they solved 79% of tasks against 61%.",
   "limits": "One small world of rooms, keys and doors. We cut the tasks into tools by hand; the AI did not discover them. In the first maze, checked tools did not help. That world also left little to win: knowing the true odds beat simple counting by only 0.005 ± 0.003.",
   "rival": "Counting how often each tool has worked. That simple record beat our certificates by 0.096 ± 0.018 and solved 89% at eight steps.",
-  "falsified_if": "Success with checked tools falls as fast with depth as success without them. We also set an exit: the certificate leaves the design if checked tools don't beat simple counting in the next test, in a world that leaves room to win. That exit has been reached. In the next test the two tied, 0.3 ± 0.9 points apart (ithaka-008). By that rule the certificate leaves our maze design.",
+  "falsified_if": "Success with checked tools falls as fast with depth as success without them. We also set an exit: the certificate leaves the design if checked tools don't beat simple counting in the next test, in a world that leaves room to win. That exit has been reached. In the next test the two tied, 0.3 ± 0.9 points apart (ithaka-008). The certificate has left the design; a plain trial record replaces it.",
   "checks": [
    {
     "says": "0.148 ± 0.026",
@@ -1302,7 +1302,7 @@
   "status": "broke",
   "since": "2026-12-28",
   "statement": "A pass-or-fail certificate adds something that counting results does not.",
-  "result": "It did not. We compared checked tools with the same kind of tests and no label, in three worlds. The certificate had to win by a full point in at least one. It tied in the world with cheap tests, 0.4 ± 0.8 points behind. It lost by 1.5 ± 0.8 where tools fail in one of four situations, and by 1.3 ± 0.7 where both held.",
+  "result": "It did not. We compared checked tools with the same kind of tests and no label, in three worlds. The certificate had to win by a full point in at least one. It tied in the world with cheap tests, 0.4 ± 0.8 points behind. It lost by 1.5 ± 0.8 where tools fail in one of four situations, and by 1.3 ± 0.7 where both held. The certificate has left the design; a plain trial record replaces it.",
   "limits": "One family of toy worlds, written by us, where every AI counts real outcomes honestly. Checked tools did beat plain success rates, by 4.7 ± 1.0 points with cheap tests. The tests earned that lead: planned by plain rates, the same tests came within 0.2 ± 0.1 points. A model that misjudges its own confidence might still need a hard check. That is untested.",
   "rival": "Test the tools, count the results and keep the record.",
   "falsified_if": "Already failed as tested, by a pass mark written first. It comes back only if certificates beat plain counting by a full point in a new test.",
