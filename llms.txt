@@ -28,7 +28,7 @@ These are design analogies, not biological claims. Status: from a cold start, st
 ## Hypotheses
 
 - H0: a measured compute budget priced by diffusivity is a sufficient stopping rule for exploration.
-- H1: at equal compute, a system that builds with certified tools solves deeper problems than the same system without certificates. Certification slows the decay with depth; it does not end it. Refuted if accuracy decays at the same rate with and without certification.
+- H1 (narrowed, untested): where a test costs much less than practice, a system that spends part of its budget on testing its tools solves deeper problems at equal compute. Refuted if, where a test costs a third of an average stray or less, the testing system does not beat plain success rates on tasks of six to eight steps. The first version claimed this for certified tools at any price; it failed in the fourth test.
 - H2: straying that costs performance before an environmental shift shortens recovery after it. Supported from a cold start in one small maze by a rerun on 80 new seeds; not supported there once every agent has practised first.
 
 ## Maze results (15x15 maze, wall added at episode 150 of 300; 20-seed pilot, then 80 new seeds)
@@ -52,6 +52,14 @@ These are design analogies, not biological claims. Status: from a cold start, st
 - It tied with learning progress alone (+0.1 ± 1.2 points) and lost to a plain count of which tools appear in the plans at hand (-2.1 ± 1.0).
 - With no early sight of future tasks it fell 14.7 ± 2.0 points behind learning progress.
 - A perfect forecast would have won by 4.8 ± 1.1, so the test left room to win. Limits: one toy world, one simple forecast.
+
+## Fourth test (28 December 2026; 800 new seeds, pass marks written first, 99% intervals, share of tasks solved at depth 6 to 8)
+
+- H1 in its first form failed. Checked tools beat every tool that ever worked (+9.5 ± 0.9 points) and the most-used tools (+2.0 ± 0.9), and tied with plain success rates (-0.3 ± 0.9).
+- The world left room to win: knowing the true rates beat plain success rates by 14.2 ± 0.8.
+- The best checked agent hardly checked: it held about 2 certificates, and 20 tools mattered.
+- Side result without a pass mark: with cheap tests, checked tools led by 5.8 ± 0.9. That suggests the narrowed H1; it does not support it as a test would.
+- Limits: one toy world, and the verdict depends on the budget.
 
 ## Pages
 
