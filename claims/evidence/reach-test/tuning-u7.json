@@ -1,0 +1,102 @@
+{
+ "rates": {
+  "train": {
+   "kappa": 0.3,
+   "q": 0.5,
+   "window": 10
+  },
+  "table": {},
+  "score": 76.3,
+  "settings": 24
+ },
+ "react": {
+  "train": {
+   "kappa": 0.3,
+   "q": 0.5,
+   "window": 30
+  },
+  "table": {},
+  "score": 53.8,
+  "settings": 24
+ },
+ "all": {
+  "train": {
+   "kappa": 0.5,
+   "q": 0.5,
+   "window": 30
+  },
+  "table": {
+   "lam": 0.01,
+   "val": "one"
+  },
+  "score": 65.3,
+  "settings": 48
+ },
+ "library": {
+  "train": {
+   "kappa": 0.3,
+   "q": 0.5,
+   "window": 10
+  },
+  "table": {
+   "size": 15,
+   "lam": 0.01,
+   "val": "one"
+  },
+  "score": 73.4,
+  "settings": 48
+ },
+ "checked": {
+  "train": {
+   "kappa": 0.6,
+   "cs": 0.7,
+   "need": 3,
+   "q": 0.5
+  },
+  "table": {
+   "lam": 0.1,
+   "val": "rate"
+  },
+  "score": 76.6,
+  "settings": 648
+ },
+ "bench": {
+  "train": {
+   "kappa": 0.3,
+   "cs": 0.15,
+   "by": "nar",
+   "window": 30,
+   "q": 0.5
+  },
+  "table": {},
+  "score": 77.0,
+  "settings": 24
+ },
+ "strict": {
+  "train": {
+   "kappa": 0.9,
+   "cs": 0.7,
+   "need": 3,
+   "q": 0.5
+  },
+  "table": {
+   "lam": 0.0
+  },
+  "score": 30.0,
+  "settings": 72
+ },
+ "first": {
+  "train": {
+   "kappa": 0.6,
+   "cs": 0.5,
+   "need": 3,
+   "q": 0.5
+  },
+  "table": {
+   "lam": 0.01,
+   "val": "one"
+  },
+  "score": 75.5,
+  "settings": 72
+ }
+}

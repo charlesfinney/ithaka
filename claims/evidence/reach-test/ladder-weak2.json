@@ -1,0 +1,170 @@
+[
+ {
+  "units": 30000,
+  "weak": 2,
+  "best": {
+   "kappa": 0.5,
+   "q": 0.5,
+   "window": 10
+  },
+  "tuned": 85.3,
+  "worst": 83.5,
+  "rates": [
+   84.91,
+   1.04
+  ],
+  "truth": [
+   86.36,
+   0.78
+  ],
+  "room": [
+   1.45,
+   0.68
+  ],
+  "planning": [
+   16.7,
+   1.62
+  ],
+  "passes": false
+ },
+ {
+  "units": 20000,
+  "weak": 2,
+  "best": {
+   "kappa": 0.7,
+   "q": 0.5,
+   "window": 10
+  },
+  "tuned": 83.9,
+  "worst": 82.1,
+  "rates": [
+   84.41,
+   1.07
+  ],
+  "truth": [
+   86.36,
+   0.78
+  ],
+  "room": [
+   1.95,
+   0.71
+  ],
+  "planning": [
+   16.7,
+   1.62
+  ],
+  "passes": false
+ },
+ {
+  "units": 14000,
+  "weak": 2,
+  "best": {
+   "kappa": 0.7,
+   "q": 0.5,
+   "window": 10
+  },
+  "tuned": 82.5,
+  "worst": 79.8,
+  "rates": [
+   81.91,
+   1.18
+  ],
+  "truth": [
+   86.36,
+   0.78
+  ],
+  "room": [
+   4.45,
+   1.01
+  ],
+  "planning": [
+   16.7,
+   1.62
+  ],
+  "passes": false
+ },
+ {
+  "units": 10000,
+  "weak": 2,
+  "best": {
+   "kappa": 0.7,
+   "q": 0.5,
+   "window": 10
+  },
+  "tuned": 79.5,
+  "worst": 76.0,
+  "rates": [
+   79.36,
+   1.77
+  ],
+  "truth": [
+   86.36,
+   0.78
+  ],
+  "room": [
+   7.0,
+   1.54
+  ],
+  "planning": [
+   16.7,
+   1.62
+  ],
+  "passes": false
+ },
+ {
+  "units": 7000,
+  "weak": 2,
+  "best": {
+   "kappa": 0.3,
+   "q": 0.5,
+   "window": 10
+  },
+  "tuned": 76.2,
+  "worst": 70.6,
+  "rates": [
+   74.92,
+   2.17
+  ],
+  "truth": [
+   86.36,
+   0.78
+  ],
+  "room": [
+   11.44,
+   2.06
+  ],
+  "planning": [
+   16.7,
+   1.62
+  ],
+  "passes": false
+ },
+ {
+  "units": 5000,
+  "weak": 2,
+  "best": {
+   "kappa": 0.5,
+   "q": 0.5,
+   "window": 30
+  },
+  "tuned": 71.3,
+  "worst": 67.1,
+  "rates": [
+   72.62,
+   2.35
+  ],
+  "truth": [
+   86.36,
+   0.78
+  ],
+  "room": [
+   13.74,
+   2.2
+  ],
+  "planning": [
+   16.7,
+   1.62
+  ],
+  "passes": true
+ }
+]

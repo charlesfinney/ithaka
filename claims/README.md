@@ -12,6 +12,10 @@
 
 "Win" and "loss" mean that the confidence interval excludes zero. The gate works that out from the raw data; nobody types it in.
 
+Some pass marks demand a win against several rivals. If one of them holds out, the claim failed: that comparison is a main result, and the text reports the wins beside it.
+
+Large raw files may be compressed (`.jsonl.gz`). The hash then covers the compressed file.
+
 A result counts as repeated only when someone outside the project gets it: not Charles Finney, not Nathanael J. Bocker, not Claude. Their file goes into `evidence/` and their name into `repeated_by`.
 
 ## Change a claim

@@ -57,5 +57,5 @@ These are design analogies, not biological claims. Status: from a cold start, st
 
 - [Site](https://charlesfinney.github.io/ithaka/)
 - [Demo: Dopamine Hacking](https://charlesfinney.github.io/ithaka/dopamine-hacking/): replay of one real run, 23 December 2026. With and without a dopamine-like signal, 1 of 6 tools passed: a tie. Also in [German](https://charlesfinney.github.io/ithaka/dopamine-hacking/de/) and [Ukrainian](https://charlesfinney.github.io/ithaka/dopamine-hacking/uk/).
-- [What we know, what broke](https://charlesfinney.github.io/ithaka/claims/): nine claims with status, limits, best rival and falsification criterion. As data: [claims.json](https://charlesfinney.github.io/ithaka/claims/claims.json). No result has been repeated by anyone outside the project yet.
+- [What we know, what broke](https://charlesfinney.github.io/ithaka/claims/): ten claims with status, limits, best rival and falsification criterion. As data: [claims.json](https://charlesfinney.github.io/ithaka/claims/claims.json). No result has been repeated by anyone outside the project yet.
 - [README and log](https://github.com/charlesfinney/ithaka)
