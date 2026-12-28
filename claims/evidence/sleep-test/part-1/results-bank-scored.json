@@ -1,0 +1,281 @@
+{
+ "share right, held out": {
+  "none": {
+   "shift-1": 43.5,
+   "shift-5": 43.5,
+   "mixed-1": 55.6,
+   "mixed-5": 55.6
+  },
+  "recent": {
+   "shift-1": 43.6,
+   "shift-5": 44.2,
+   "mixed-1": 52.5,
+   "mixed-5": 58.0
+  },
+  "random": {
+   "shift-1": 56.1,
+   "shift-5": 62.9,
+   "mixed-1": 60.2,
+   "mixed-5": 66.1
+  },
+  "surprise": {
+   "shift-1": 54.2,
+   "shift-5": 62.2,
+   "mixed-1": 59.8,
+   "mixed-5": 66.5
+  },
+  "wins": {
+   "shift-1": 56.5,
+   "shift-5": 61.8,
+   "mixed-1": 60.3,
+   "mixed-5": 65.9
+  },
+  "surprise_max": {
+   "shift-1": 47.0,
+   "shift-5": 51.8,
+   "mixed-1": 57.3,
+   "mixed-5": 55.5
+  },
+  "failures": {
+   "shift-1": 54.2,
+   "shift-5": 63.1,
+   "mixed-1": 54.1,
+   "mixed-5": 64.9
+  },
+  "balanced": {
+   "shift-1": 56.1,
+   "shift-5": 62.7,
+   "mixed-1": 60.5,
+   "mixed-5": 66.4
+  },
+  "stale": {
+   "shift-1": 56.3,
+   "shift-5": 63.0,
+   "mixed-1": 60.4,
+   "mixed-5": 66.2
+  },
+  "gain_need": {
+   "shift-1": 53.0,
+   "shift-5": 60.6,
+   "mixed-1": 60.0,
+   "mixed-5": 66.2
+  },
+  "half_recent": {
+   "shift-1": 52.2,
+   "shift-5": 61.5,
+   "mixed-1": 58.4,
+   "mixed-5": 65.1
+  },
+  "dream": {
+   "shift-1": 55.9,
+   "shift-5": 63.7,
+   "mixed-1": 59.6,
+   "mixed-5": 66.2
+  },
+  "downscale": {
+   "shift-1": 54.4,
+   "shift-5": 61.5,
+   "mixed-1": 57.3,
+   "mixed-5": 65.0
+  },
+  "random_plus20": {
+   "shift-1": 56.4,
+   "shift-5": 64.3,
+   "mixed-1": 61.0,
+   "mixed-5": 67.2
+  },
+  "awake": {
+   "shift-1": 54.9,
+   "shift-5": 61.6,
+   "mixed-1": 59.7,
+   "mixed-5": 65.8
+  },
+  "linucb": {
+   "shift-1": 71.9,
+   "mixed-1": 74.7
+  }
+ },
+ "share right while learning": {
+  "none": {
+   "shift-1": 57.0,
+   "shift-5": 57.0,
+   "mixed-1": 48.2,
+   "mixed-5": 48.2
+  },
+  "recent": {
+   "shift-1": 59.9,
+   "shift-5": 63.7,
+   "mixed-1": 46.5,
+   "mixed-5": 50.3
+  },
+  "random": {
+   "shift-1": 64.3,
+   "shift-5": 65.7,
+   "mixed-1": 48.9,
+   "mixed-5": 55.1
+  },
+  "surprise": {
+   "shift-1": 66.8,
+   "shift-5": 65.8,
+   "mixed-1": 50.8,
+   "mixed-5": 53.8
+  },
+  "wins": {
+   "shift-1": 64.6,
+   "shift-5": 64.3,
+   "mixed-1": 49.2,
+   "mixed-5": 55.0
+  },
+  "surprise_max": {
+   "shift-1": 57.9,
+   "shift-5": 59.4,
+   "mixed-1": 49.1,
+   "mixed-5": 49.8
+  },
+  "failures": {
+   "shift-1": 67.0,
+   "shift-5": 64.9,
+   "mixed-1": 47.0,
+   "mixed-5": 54.4
+  },
+  "balanced": {
+   "shift-1": 66.4,
+   "shift-5": 65.7,
+   "mixed-1": 50.9,
+   "mixed-5": 55.2
+  },
+  "stale": {
+   "shift-1": 65.4,
+   "shift-5": 64.9,
+   "mixed-1": 50.9,
+   "mixed-5": 55.5
+  },
+  "gain_need": {
+   "shift-1": 62.1,
+   "shift-5": 67.4,
+   "mixed-1": 50.8,
+   "mixed-5": 53.7
+  },
+  "half_recent": {
+   "shift-1": 68.7,
+   "shift-5": 68.2,
+   "mixed-1": 50.0,
+   "mixed-5": 54.6
+  },
+  "dream": {
+   "shift-1": 64.7,
+   "shift-5": 64.7,
+   "mixed-1": 50.9,
+   "mixed-5": 55.2
+  },
+  "downscale": {
+   "shift-1": 65.6,
+   "shift-5": 65.4,
+   "mixed-1": 49.7,
+   "mixed-5": 54.6
+  },
+  "random_plus20": {
+   "shift-1": 65.6,
+   "shift-5": 65.0,
+   "mixed-1": 51.1,
+   "mixed-5": 53.9
+  },
+  "awake": {
+   "shift-1": 65.2,
+   "shift-5": 63.2,
+   "mixed-1": 50.8,
+   "mixed-5": 55.3
+  },
+  "linucb": {
+   "shift-1": 68.1,
+   "mixed-1": 61.0
+  }
+ },
+ "S1 random - none": [
+  11.81,
+  11.31,
+  12.32
+ ],
+ "S2 surprise - random": [
+  -0.68,
+  -0.9,
+  -0.45
+ ],
+ "S3 each - random, 99.5%": {
+  "recent": [
+   -11.73,
+   -12.4,
+   -11.04
+  ],
+  "surprise": [
+   -0.68,
+   -1.0,
+   -0.35
+  ],
+  "surprise_max": [
+   -8.45,
+   -9.15,
+   -7.75
+  ],
+  "wins": [
+   -0.2,
+   -0.54,
+   0.11
+  ],
+  "failures": [
+   -2.25,
+   -2.64,
+   -1.88
+  ],
+  "balanced": [
+   0.1,
+   -0.23,
+   0.41
+  ],
+  "stale": [
+   0.15,
+   -0.16,
+   0.48
+  ],
+  "gain_need": [
+   -1.39,
+   -1.73,
+   -1.06
+  ],
+  "half_recent": [
+   -2.03,
+   -2.35,
+   -1.69
+  ],
+  "dream": [
+   0.0,
+   -0.32,
+   0.31
+  ],
+  "downscale": [
+   -1.76,
+   -2.06,
+   -1.45
+  ]
+ },
+ "random_plus20 - random": [
+  0.89,
+  0.68,
+  1.11
+ ],
+ "awake - random": [
+  -0.82,
+  -1.05,
+  -0.59
+ ],
+ "validity: model - word counts, budget 5": [
+  7.17,
+  5.99,
+  8.34
+ ],
+ "linucb - random, budget 1": [
+  15.02,
+  14.22,
+  15.81
+ ]
+}
