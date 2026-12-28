@@ -51,7 +51,7 @@ The width of that interval is what we call *diffusivity*. It prices every input 
 ## Hypotheses
 
 - **H0: the budget is a stopping rule.** A measured compute budget, priced by certified diffusivity, ends strays that stop paying and avoids noise traps without hand-tuned thresholds.
-- **H1: deeper reach.** Where a test costs much less than practice, a system that spends part of its budget on testing its tools solves deeper problems at equal compute. The first version claimed this at any price. It failed: checked tools only tied with plain success rates.
+- **H1: deeper reach.** Where a test costs much less than practice, a system that spends part of its budget on testing its tools solves deeper problems at equal compute. The first version claimed this at any price. It failed: checked tools only tied with plain success rates. The narrower version passed its first test, in one toy world. The tests earned the lead. The pass-or-fail certificate added nothing.
 - **H2: bet-hedging.** Straying that looks wasteful before the world changes holds a foothold after it.
 
 ## What we already know: one small maze, run twice
@@ -110,6 +110,8 @@ Funded by $100 of inference credit on [Lyber](https://lyber.ai), from Dr. J's gi
 | 2026-12-28 | Third test, pass marks written first, 200 new seeds. Ranking strays by expected reuse failed. It tied with learning progress alone and lost to a plain count of which tools appear in the plans at hand. With no early sight of future tasks it fell far behind. Raw data and code: [claims/evidence/interest-test](claims/evidence/interest-test). |
 | 2026-12-28 | Correction: H1 used to promise tools that combine without the exponential decay. That was wrong. Certification can slow the decay with depth, not end it. We also said the proof behind it assumes that errors never get caught. It allows for some that do. What kills H1 is unchanged. |
 | 2026-12-28 | Fourth test, pass marks written first, 800 new seeds. H1 failed. Checked tools beat unchecked ones and only tied with plain success rates, in a world that left room to win. The best checked agent hardly checked. H1 is now narrower and untested: testing pays where a test costs much less than practice. Raw data and code: [claims/evidence/reach-test](claims/evidence/reach-test). |
+| 2026-12-28 | Fifth test, pass marks written first, 800 new seeds. Testing tools pays where tests are cheap: H1 passed in one toy world, 5.1 ± 1.0 points ahead of plain success rates. The pass-or-fail certificate failed. Counting the results of the same kind of tests did as well or better. Raw data and code: [claims/evidence/decisive-test](claims/evidence/decisive-test). |
+| 2026-12-28 | Sixth test, pass marks written first, 2,000 new worlds that never run out of new tasks. Straying by learning progress failed. It lost to random straying among recent skills by 1.0 ± 0.3 points and to planning ahead by 3.4 ± 0.4. The first set of self-tuning signals (dopamine, stress, noradrenaline, serotonin) failed too: no better than fixed settings. Neither test used a language model, so that question stays open. Raw data and code: [claims/evidence/open-ended-test](claims/evidence/open-ended-test). |
 
 Every result goes here, failures too.
 

@@ -66,11 +66,11 @@
 <a class="back" href="../">← Ithaka</a>
 <main>
 <h1>What we know, what broke</h1>
-<p class="lede">We are building a machine that wants to know: dopamine to explore, serotonin for patience, stress to know when to stop. A dream that size has to survive its own tests. These are the ten bets it rests on, and how each one stands today.</p>
+<p class="lede">We are building a machine that wants to know: dopamine to explore, serotonin for patience, stress to know when to stop. A dream that size has to survive its own tests. These are the thirteen bets it rests on, and how each one stands today.</p>
 <p class="plain">The signals are analogies in math, not claims about the brain. Nobody outside the project has repeated any of these results yet, so read every result as “tested by us”.</p>
-<ul class="tally"><li class="held"><b>2</b>held up</li><li class="beaten"><b>2</b>work, but lose to a simpler rule</li><li class="no-gain"><b>2</b>showed no gain</li><li class="broke"><b>3</b>failed</li><li class="open"><b>1</b>still open</li></ul>
+<ul class="tally"><li class="held"><b>3</b>held up</li><li class="beaten"><b>2</b>work, but lose to a simpler rule</li><li class="no-gain"><b>2</b>showed no gain</li><li class="broke"><b>6</b>failed</li><li class="open"><b>0</b>still open</li></ul>
 
-<h2>The ten bets</h2>
+<h2>The thirteen bets</h2>
 <article class="claim" id="ithaka-001">
   <p class="mark held">Held up</p>
   <h3>When the world changes, an AI that strayed beforehand finds a new way sooner.</h3>
@@ -94,6 +94,18 @@
   </dl>
   <details><summary>Evidence: 1 file</summary><ul><li><a href="https://github.com/charlesfinney/ithaka/blob/main/claims/evidence/pilot-rerun-80/per_seed_metrics.csv">pilot-rerun-80/per_seed_metrics.csv</a></li></ul></details>
   <p class="meta">Tested by us · since 23 December 2026 · <a href="#ithaka-002">ithaka-002</a></p>
+</article>
+<article class="claim" id="ithaka-010">
+  <p class="mark held">Held up</p>
+  <h3>Testing tools on purpose pays when a test costs much less than practice.</h3>
+  <p class="result">It passed, in one toy world, with the pass mark written first and 800 fresh runs. Where a test cost less than a third of its usual price, an AI that tested its tools and counted the results solved 77.9% of the tasks of six to eight steps. Plain success rates without tests solved 72.8%. The lead was 5.1 ± 1.0 points.</p>
+  <dl>
+    <div><dt>Where it stops</dt><dd>One family of toy worlds, written by us. The lead fades as tests get dearer: at the price of ordinary exploring it was 0.2 ± 1.0 points, a tie. The winning AI counted results. It handed out no certificates (ithaka-011). Every AI here counted real outcomes, so this says nothing yet about a language model that misjudges its own confidence.</dd></div>
+    <div><dt>Best rival</dt><dd>Success rates kept for each situation, without any tests. In a world where tools fail in one of four situations, they came within 1.0 ± 0.8 points at the usual price of a test.</dd></div>
+    <div><dt>What would prove it wrong</dt><dd>Someone repeats it with cheap tests and fresh runs, and testing does not beat well-tuned plain success rates on tasks of six to eight steps.</dd></div>
+  </dl>
+  <details><summary>Evidence: 1 file</summary><ul><li><a href="https://github.com/charlesfinney/ithaka/blob/main/claims/evidence/decisive-test/raw/scored.jsonl.gz">decisive-test/raw/scored.jsonl.gz</a></li></ul></details>
+  <p class="meta">Tested by us · since 28 December 2026 · <a href="#ithaka-010">ithaka-010</a></p>
 </article>
 <article class="claim" id="ithaka-003">
   <p class="mark beaten">Works, but a simpler rule wins</p>
@@ -162,7 +174,7 @@
   <dl>
     <div><dt>Where it stops</dt><dd>One toy world, written by us, where a check cost as much as exploring. The best checked agent hardly checked: it held about two certificates, and twenty tools mattered. So this is a tie with an agent that spent little on checks. With a budget two fifths larger the checked agent led by 1.0 ± 0.8 points. The world did leave room: knowing the true odds beat plain success rates by 14.2 ± 0.8 points. Earlier, our program chained small tools written by an AI sixteen deep. Checked chains were right 100% of the time, unchecked first tries 4%, but those tools could not fail.</dd></div>
     <div><dt>Best rival</dt><dd>Plain success rates that start sceptical: trust a tool only as far as its record goes. They cost nothing extra and did as well.</dd></div>
-    <div><dt>What would prove it wrong</dt><dd>Already failed as tested, by a pass mark written first. A narrower bet takes its place (ithaka-010).</dd></div>
+    <div><dt>What would prove it wrong</dt><dd>Already failed as tested, by a pass mark written first. A narrower bet took its place and passed its first test (ithaka-010).</dd></div>
   </dl>
   <details><summary>Evidence: 2 files</summary><ul><li><a href="https://github.com/charlesfinney/ithaka/blob/main/claims/evidence/reach-test/raw/scored.jsonl.gz">reach-test/raw/scored.jsonl.gz</a></li><li><a href="https://github.com/charlesfinney/ithaka/blob/main/dopamine-hacking/code/runs/20261225-165652-ask-the-river.jsonl">runs/20261225-165652-ask-the-river.jsonl</a></li></ul></details>
   <p class="meta">Tested by us · since 28 December 2026 · <a href="#ithaka-008">ithaka-008</a></p>
@@ -179,19 +191,43 @@
   <details><summary>Evidence: 1 file</summary><ul><li><a href="https://github.com/charlesfinney/ithaka/blob/main/claims/evidence/interest-test/raw/scored.jsonl">interest-test/raw/scored.jsonl</a></li></ul></details>
   <p class="meta">Tested by us · since 28 December 2026 · <a href="#ithaka-009">ithaka-009</a></p>
 </article>
-<article class="claim" id="ithaka-010">
-  <p class="mark open">Not tested yet</p>
-  <h3>Testing tools on purpose pays when a test costs much less than practice.</h3>
-  <p class="result">Untested. The hint comes from a side world in the last test, where a check cost less than a third of its usual price. There the checked agent beat plain success rates by 5.8 ± 0.9 points. No pass mark covered that comparison, so it does not count as a win.</p>
+<article class="claim" id="ithaka-011">
+  <p class="mark broke">Failed</p>
+  <h3>A pass-or-fail certificate adds something that counting results does not.</h3>
+  <p class="result">It did not. We compared checked tools with the same kind of tests and no label, in three worlds. The certificate had to win by a full point in at least one. It tied in the world with cheap tests, 0.4 ± 0.8 points behind. It lost by 1.5 ± 0.8 where tools fail in one of four situations, and by 1.3 ± 0.7 where both held.</p>
   <dl>
-    <div><dt>Where it stops</dt><dd>One toy world, and the lead was a side result. The extra tests did the work, not the certificate: planning by plain rates on the same tests came within 0.2 ± 0.1 points.</dd></div>
-    <div><dt>Best rival</dt><dd>Plain success rates that start sceptical, with all the compute spent on practice.</dd></div>
-    <div><dt>What would prove it wrong</dt><dd>On fresh runs, with a test at a third of the price of exploring or less, an AI that tests on purpose does not beat well-tuned plain success rates on tasks of six to eight steps.</dd></div>
+    <div><dt>Where it stops</dt><dd>One family of toy worlds, written by us, where every AI counts real outcomes honestly. Checked tools did beat plain success rates, by 4.7 ± 1.0 points with cheap tests. The tests earned that lead: planned by plain rates, the same tests came within 0.2 ± 0.1 points. A model that misjudges its own confidence might still need a hard check. That is untested.</dd></div>
+    <div><dt>Best rival</dt><dd>Test the tools, count the results and keep the record.</dd></div>
+    <div><dt>What would prove it wrong</dt><dd>Already failed as tested, by a pass mark written first. It comes back only if certificates beat plain counting by a full point in a new test.</dd></div>
   </dl>
-  <details><summary>Evidence: 1 file</summary><ul><li><a href="https://github.com/charlesfinney/ithaka/blob/main/claims/evidence/reach-test/raw/scored.jsonl.gz">reach-test/raw/scored.jsonl.gz</a></li></ul></details>
-  <p class="meta">Waiting for a test · since 28 December 2026 · <a href="#ithaka-010">ithaka-010</a></p>
+  <details><summary>Evidence: 1 file</summary><ul><li><a href="https://github.com/charlesfinney/ithaka/blob/main/claims/evidence/decisive-test/raw/scored.jsonl.gz">decisive-test/raw/scored.jsonl.gz</a></li></ul></details>
+  <p class="meta">Tested by us · since 28 December 2026 · <a href="#ithaka-011">ithaka-011</a></p>
 </article>
-<p class="plain" style="margin-top:24px">Ranges are 95% confidence intervals in ithaka-001, ithaka-006 and 99% in ithaka-003, ithaka-004, ithaka-007, ithaka-008, ithaka-009, ithaka-010. One small test is not on the list: a penalty on familiar ideas had no measurable effect. The <a href="https://github.com/charlesfinney/ithaka#the-second-test-a-budget-that-can-run-dry-and-doors-that-change">README</a> has the numbers.</p>
+<article class="claim" id="ithaka-012">
+  <p class="mark broke">Failed</p>
+  <h3>In a world that never runs out of new tasks, straying where you learn most prepares you best.</h3>
+  <p class="result">It did not. We built 2,000 random worlds where new kinds of tasks keep arriving, and counted how many an AI could solve on arrival. Following learning progress solved 16.3%, straying at random 17.3%, planning for expected needs 19.7%. It had to win by five points. It lost to random straying by 1.0 ± 0.3 points and to the planner by 3.4 ± 0.4.</p>
+  <dl>
+    <div><dt>Where it stops</dt><dd>Toy worlds, written by us, where learning follows formulas and not a trained network. This says nothing direct about language models. The random rival was strong: it stuck to recent skills it had not mastered. Against blind straying the learner led by 9.6 ± 0.9 points. We changed the test twice in practice, never the pass marks. After the run we repaired a handicap of the learner, and it still did not win.</dd></div>
+    <div><dt>Best rival</dt><dd>Plan for what you expect to need, and stray at random when nothing is worth planning.</dd></div>
+    <div><dt>What would prove it wrong</dt><dd>Already failed as tested, by a pass mark written first. It comes back only if following learning progress beats both rivals in a new test, for example with a real language model.</dd></div>
+  </dl>
+  <details><summary>Evidence: 1 file</summary><ul><li><a href="https://github.com/charlesfinney/ithaka/blob/main/claims/evidence/open-ended-test/raw/scored.jsonl.gz">open-ended-test/raw/scored.jsonl.gz</a></li></ul></details>
+  <p class="meta">Tested by us · since 28 December 2026 · <a href="#ithaka-012">ithaka-012</a></p>
+</article>
+<article class="claim" id="ithaka-013">
+  <p class="mark broke">Failed</p>
+  <h3>Signals modelled on dopamine, stress, noradrenaline and serotonin let an AI tune itself better than fixed settings do.</h3>
+  <p class="result">Not in this version. In the same 2,000 worlds, the self-tuning AI solved 16.7% of new kinds of tasks on arrival. The same AI with the best fixed settings solved 16.8%, a tie at 0.1 ± 0.2 points. It had to win by two. It also lost to straying at random, by 0.7 ± 0.3 points.</p>
+  <dl>
+    <div><dt>Where it stops</dt><dd>One way to wire the signals, in toy worlds, with learning that follows formulas. The signals are design analogies, not biology. The self-tuning AI beat blind straying by 9.9 ± 0.9 points, but its base settings did that, not its signals. Whether such signals can help a language model stays open, and we keep working on it.</dd></div>
+    <div><dt>Best rival</dt><dd>Try first what you have tried least. That simple rule won by 1.3 ± 0.3 points.</dd></div>
+    <div><dt>What would prove it wrong</dt><dd>This version already failed, by a pass mark written first. The idea returns when a new version beats its own best fixed settings in a new test.</dd></div>
+  </dl>
+  <details><summary>Evidence: 1 file</summary><ul><li><a href="https://github.com/charlesfinney/ithaka/blob/main/claims/evidence/open-ended-test/raw/scored.jsonl.gz">open-ended-test/raw/scored.jsonl.gz</a></li></ul></details>
+  <p class="meta">Tested by us · since 28 December 2026 · <a href="#ithaka-013">ithaka-013</a></p>
+</article>
+<p class="plain" style="margin-top:24px">Ranges are 95% confidence intervals in ithaka-001, ithaka-006, 99% in ithaka-003, ithaka-004, ithaka-007, ithaka-008, ithaka-009, ithaka-012, ithaka-013 and 99.67% in ithaka-010, ithaka-011, where three worlds gave three chances to win. One small test is not on the list: a penalty on familiar ideas had no measurable effect. The <a href="https://github.com/charlesfinney/ithaka#the-second-test-a-budget-that-can-run-dry-and-doors-that-change">README</a> has the numbers.</p>
 
 <h2>Break one of these</h2>
 <p class="plain">Take a claim, run our code or write your own, and send us what you find in an <a href="https://github.com/charlesfinney/ithaka/issues">issue</a>. If your result holds, your name goes on the claim, whichever way it falls. Charles Finney, Nathanael J. Bocker and the AI that wrote much of the code don't count as outsiders.</p>
@@ -203,8 +239,8 @@ python claims/gate.py</pre>
 
 <h2>Editions</h2>
 <p class="plain">A change to any claim makes a new numbered edition. Old editions never change, so you can cite one and it will still say the same thing next year.</p>
-<p class="plain"><b>Cite this one:</b> Finney, C. and Bocker, N. J. (2026). Ithaka: what we know, what broke. Edition 5, 28 December 2026. <span style="overflow-wrap:anywhere">https://charlesfinney.github.io/ithaka/claims/editions/5.json</span></p>
-<ul class="editions"><li><b><a href="editions/5.json">Edition 5</a>, 28 December 2026</b><p>The main bet failed. Checked tools only tied with plain success rates in a world that left room to win. Claim eight moves to failed, the certificate in claim four reaches its exit, and a narrower, untested bet joins as claim ten.</p><ul><li>ithaka-010 added: not tested yet.</li><li>ithaka-004 reworded or given new evidence, same standing.</li><li>ithaka-008 moved from “not tested yet” to “failed”.</li></ul></li><li><b><a href="editions/4.json">Edition 4</a>, 28 December 2026</b><p>A fairness rule for the next test of checked tools: the test world must leave room to win. In the last one it left almost none. No result changed.</p><ul><li>ithaka-004 reworded or given new evidence, same standing.</li></ul></li><li><b><a href="editions/3.json">Edition 3</a>, 28 December 2026</b><p>Claim nine added, and it failed: exploring what you expect to use again did not beat exploring what teaches you most. No earlier result changed.</p><ul><li>ithaka-009 added: failed.</li></ul></li><li><b><a href="editions/2.json">Edition 2</a>, 28 December 2026</b><p>Two stricter exits: the stress gate and the certificate leave the design if a simpler rule beats them again in the next test. No result changed.</p><ul><li>ithaka-003 reworded or given new evidence, same standing.</li><li>ithaka-004 reworded or given new evidence, same standing.</li></ul></li><li><b><a href="editions/1.json">Edition 1</a>, 28 December 2026</b><p>The first edition: eight bets from the white paper and the live runs, losses included.</p></li></ul>
+<p class="plain"><b>Cite this one:</b> Finney, C. and Bocker, N. J. (2026). Ithaka: what we know, what broke. Edition 6, 28 December 2026. <span style="overflow-wrap:anywhere">https://charlesfinney.github.io/ithaka/claims/editions/6.json</span></p>
+<ul class="editions"><li><b><a href="editions/6.json">Edition 6</a>, 28 December 2026</b><p>Two more tests. Testing tools pays when tests are cheap: claim ten passed. Three new claims failed: the certificate, straying by learning progress and the self-tuning signals.</p><ul><li>ithaka-011 added: failed.</li><li>ithaka-012 added: failed.</li><li>ithaka-013 added: failed.</li><li>ithaka-008 reworded or given new evidence, same standing.</li><li>ithaka-010 moved from “not tested yet” to “held up”.</li></ul></li><li><b><a href="editions/5.json">Edition 5</a>, 28 December 2026</b><p>The main bet failed. Checked tools only tied with plain success rates in a world that left room to win. Claim eight moves to failed, the certificate in claim four reaches its exit, and a narrower, untested bet joins as claim ten.</p><ul><li>ithaka-010 added: not tested yet.</li><li>ithaka-004 reworded or given new evidence, same standing.</li><li>ithaka-008 moved from “not tested yet” to “failed”.</li></ul></li><li><b><a href="editions/4.json">Edition 4</a>, 28 December 2026</b><p>A fairness rule for the next test of checked tools: the test world must leave room to win. In the last one it left almost none. No result changed.</p><ul><li>ithaka-004 reworded or given new evidence, same standing.</li></ul></li><li><b><a href="editions/3.json">Edition 3</a>, 28 December 2026</b><p>Claim nine added, and it failed: exploring what you expect to use again did not beat exploring what teaches you most. No earlier result changed.</p><ul><li>ithaka-009 added: failed.</li></ul></li><li><b><a href="editions/2.json">Edition 2</a>, 28 December 2026</b><p>Two stricter exits: the stress gate and the certificate leave the design if a simpler rule beats them again in the next test. No result changed.</p><ul><li>ithaka-003 reworded or given new evidence, same standing.</li><li>ithaka-004 reworded or given new evidence, same standing.</li></ul></li><li><b><a href="editions/1.json">Edition 1</a>, 28 December 2026</b><p>The first edition: eight bets from the white paper and the live runs, losses included.</p></li></ul>
 </main>
 <footer><span>Ithaka · Charles Finney &amp; Nathanael J. Bocker · Orbis Tertius Neolab</span><span><a href="https://github.com/charlesfinney/ithaka">GitHub</a> · <a href="../legal.html">Impressum &amp; privacy</a></span></footer>
 </div>

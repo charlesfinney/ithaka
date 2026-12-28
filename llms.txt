@@ -28,7 +28,7 @@ These are design analogies, not biological claims. Status: from a cold start, st
 ## Hypotheses
 
 - H0: a measured compute budget priced by diffusivity is a sufficient stopping rule for exploration.
-- H1 (narrowed, untested): where a test costs much less than practice, a system that spends part of its budget on testing its tools solves deeper problems at equal compute. Refuted if, where a test costs a third of an average stray or less, the testing system does not beat plain success rates on tasks of six to eight steps. The first version claimed this for certified tools at any price; it failed in the fourth test.
+- H1 (narrowed, held in one toy world in the fifth test): where a test costs much less than practice, a system that spends part of its budget on testing its tools solves deeper problems at equal compute. Refuted if, where a test costs a third of an average stray or less, the testing system does not beat plain success rates on tasks of six to eight steps. The first version claimed this for certified tools at any price; it failed in the fourth test.
 - H2: straying that costs performance before an environmental shift shortens recovery after it. Supported from a cold start in one small maze by a rerun on 80 new seeds; not supported there once every agent has practised first.
 
 ## Maze results (15x15 maze, wall added at episode 150 of 300; 20-seed pilot, then 80 new seeds)
@@ -61,9 +61,21 @@ These are design analogies, not biological claims. Status: from a cold start, st
 - Side result without a pass mark: with cheap tests, checked tools led by 5.8 ± 0.9. That suggests the narrowed H1; it does not support it as a test would.
 - Limits: one toy world, and the verdict depends on the budget.
 
+## Fifth test (28 December 2026; 800 new seeds, pass marks written first, 99.67% intervals, share of tasks solved at depth 6 to 8)
+
+- Testing pays where tests are cheap: +5.1 ± 1.0 points over plain success rates. At the price of ordinary exploring the lead is 0.2 ± 1.0, a tie.
+- The pass-or-fail certificate failed in all three worlds: -0.4 ± 0.8, -1.5 ± 0.8 and -1.3 ± 0.7 against tests without a label.
+- Limits: one family of toy worlds; every agent counts real outcomes honestly.
+
+## Sixth test (28 December 2026; 2,000 new worlds, pass marks written first, 99% intervals, share of new kinds of tasks solved on arrival)
+
+- Straying by learning progress failed: -1.0 ± 0.3 points against strong random straying, -3.4 ± 0.4 against a planner. It needed +5. Against blind straying it led by 9.6 ± 0.9.
+- Self-tuning signals modelled on dopamine, stress, noradrenaline and serotonin failed in their first version: -0.1 ± 0.2 against the best fixed settings.
+- Limits: toy worlds where learning follows formulas. The test says nothing direct about language models; that question stays open.
+
 ## Pages
 
 - [Site](https://charlesfinney.github.io/ithaka/)
 - [Demo: Dopamine Hacking](https://charlesfinney.github.io/ithaka/dopamine-hacking/): replay of one real run, 23 December 2026. With and without a dopamine-like signal, 1 of 6 tools passed: a tie. Also in [German](https://charlesfinney.github.io/ithaka/dopamine-hacking/de/) and [Ukrainian](https://charlesfinney.github.io/ithaka/dopamine-hacking/uk/).
-- [What we know, what broke](https://charlesfinney.github.io/ithaka/claims/): ten claims with status, limits, best rival and falsification criterion. As data: [claims.json](https://charlesfinney.github.io/ithaka/claims/claims.json). No result has been repeated by anyone outside the project yet.
+- [What we know, what broke](https://charlesfinney.github.io/ithaka/claims/): thirteen claims with status, limits, best rival and falsification criterion. As data: [claims.json](https://charlesfinney.github.io/ithaka/claims/claims.json). No result has been repeated by anyone outside the project yet.
 - [README and log](https://github.com/charlesfinney/ithaka)

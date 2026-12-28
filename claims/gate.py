@@ -6,7 +6,7 @@
 
 Python 3.10 or newer, no packages to install.
 """
-import argparse, csv, gzip, hashlib, json, math, os, re, statistics, subprocess, sys
+import argparse, csv, functools, gzip, hashlib, json, math, os, re, statistics, subprocess, sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -31,18 +31,19 @@ def canonical(claims):
 
 # ---------- reading the evidence ----------
 
+@functools.lru_cache(maxsize=None)
+def read(p):
+    data = (ROOT / p).read_bytes()
+    text = (gzip.decompress(data) if p.endswith(".gz") else data).decode("utf-8")
+    if p.endswith((".jsonl", ".jsonl.gz")):
+        return [json.loads(line) for line in text.splitlines() if line.strip()]
+    if p.endswith(".csv"):
+        return list(csv.DictReader(text.splitlines()))
+    raise ValueError(f"{p}: cannot read numbers from this kind of file")
+
+
 def rows(paths):
-    out = []
-    for p in paths:
-        data = (ROOT / p).read_bytes()
-        text = (gzip.decompress(data) if p.endswith(".gz") else data).decode("utf-8")
-        if p.endswith((".jsonl", ".jsonl.gz")):
-            out += [json.loads(line) for line in text.splitlines() if line.strip()]
-        elif p.endswith(".csv"):
-            out += csv.DictReader(text.splitlines())
-        else:
-            raise ValueError(f"{p}: cannot read numbers from this kind of file")
-    return out
+    return [r for p in paths for r in read(p)]
 
 
 def dig(row, path):

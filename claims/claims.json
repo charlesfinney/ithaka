@@ -685,7 +685,7 @@
   "result": "This was our main bet, and it failed. It had to beat three rivals on tasks of six to eight steps, over 800 fresh runs. It beat using every tool that ever worked by 9.5 ± 0.9 points and favouring the most-used tools by 2.0 ± 0.9. Against plain success rates it only tied: 72.0% solved against 72.3%, a gap of 0.3 ± 0.9. An AI that used checked tools and nothing else solved 12.5%, which is 59.9 ± 1.1 points behind.",
   "limits": "One toy world, written by us, where a check cost as much as exploring. The best checked agent hardly checked: it held about two certificates, and twenty tools mattered. So this is a tie with an agent that spent little on checks. With a budget two fifths larger the checked agent led by 1.0 ± 0.8 points. The world did leave room: knowing the true odds beat plain success rates by 14.2 ± 0.8 points. Earlier, our program chained small tools written by an AI sixteen deep. Checked chains were right 100% of the time, unchecked first tries 4%, but those tools could not fail.",
   "rival": "Plain success rates that start sceptical: trust a tool only as far as its record goes. They cost nothing extra and did as well.",
-  "falsified_if": "Already failed as tested, by a pass mark written first. A narrower bet takes its place (ithaka-010).",
+  "falsified_if": "Already failed as tested, by a pass mark written first. A narrower bet took its place and passed its first test (ithaka-010).",
   "checks": [
    {
     "says": "0.3 ± 0.9",
@@ -1153,19 +1153,165 @@
  },
  {
   "id": "ithaka-010",
-  "status": "open",
+  "status": "held",
   "since": "2026-12-28",
   "statement": "Testing tools on purpose pays when a test costs much less than practice.",
-  "result": "Untested. The hint comes from a side world in the last test, where a check cost less than a third of its usual price. There the checked agent beat plain success rates by 5.8 ± 0.9 points. No pass mark covered that comparison, so it does not count as a win.",
-  "limits": "One toy world, and the lead was a side result. The extra tests did the work, not the certificate: planning by plain rates on the same tests came within 0.2 ± 0.1 points.",
-  "rival": "Plain success rates that start sceptical, with all the compute spent on practice.",
-  "falsified_if": "On fresh runs, with a test at a third of the price of exploring or less, an AI that tests on purpose does not beat well-tuned plain success rates on tasks of six to eight steps.",
+  "result": "It passed, in one toy world, with the pass mark written first and 800 fresh runs. Where a test cost less than a third of its usual price, an AI that tested its tools and counted the results solved 77.9% of the tasks of six to eight steps. Plain success rates without tests solved 72.8%. The lead was 5.1 ± 1.0 points.",
+  "limits": "One family of toy worlds, written by us. The lead fades as tests get dearer: at the price of ordinary exploring it was 0.2 ± 1.0 points, a tie. The winning AI counted results. It handed out no certificates (ithaka-011). Every AI here counted real outcomes, so this says nothing yet about a language model that misjudges its own confidence.",
+  "rival": "Success rates kept for each situation, without any tests. In a world where tools fail in one of four situations, they came within 1.0 ± 0.8 points at the usual price of a test.",
+  "falsified_if": "Someone repeats it with cheap tests and fresh runs, and testing does not beat well-tuned plain success rates on tasks of six to eight steps.",
   "checks": [
    {
-    "says": "5.8 ± 0.9",
+    "says": "5.1 ± 1.0",
     "calc": "paired",
     "files": [
-     "claims/evidence/reach-test/raw/scored.jsonl.gz"
+     "claims/evidence/decisive-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {
+      "world": "cheap"
+     },
+     "fields": [
+      "res/bench|6/0",
+      "res/bench|7/0",
+      "res/bench|8/0"
+     ]
+    },
+    "b": {
+     "where": {
+      "world": "cheap"
+     },
+     "fields": [
+      "res/plain|6/0",
+      "res/plain|7/0",
+      "res/plain|8/0"
+     ]
+    },
+    "better": "up",
+    "level": 99.6667,
+    "times": 2.5,
+    "role": "main"
+   },
+   {
+    "says": "77.9%",
+    "calc": "mean",
+    "files": [
+     "claims/evidence/decisive-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {
+      "world": "cheap"
+     },
+     "fields": [
+      "res/bench|6/0",
+      "res/bench|7/0",
+      "res/bench|8/0"
+     ]
+    },
+    "times": 2.5
+   },
+   {
+    "says": "72.8%",
+    "calc": "mean",
+    "files": [
+     "claims/evidence/decisive-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {
+      "world": "cheap"
+     },
+     "fields": [
+      "res/plain|6/0",
+      "res/plain|7/0",
+      "res/plain|8/0"
+     ]
+    },
+    "times": 2.5
+   },
+   {
+    "says": "0.2 ± 1.0",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/decisive-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {
+      "world": "price17"
+     },
+     "fields": [
+      "res/bench|6/0",
+      "res/bench|7/0",
+      "res/bench|8/0"
+     ]
+    },
+    "b": {
+     "where": {
+      "world": "price17"
+     },
+     "fields": [
+      "res/plain|6/0",
+      "res/plain|7/0",
+      "res/plain|8/0"
+     ]
+    },
+    "better": "up",
+    "level": 99.6667,
+    "times": 2.5
+   },
+   {
+    "says": "1.0 ± 0.8",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/decisive-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {
+      "world": "context"
+     },
+     "fields": [
+      "res/bench|6/0",
+      "res/bench|7/0",
+      "res/bench|8/0"
+     ]
+    },
+    "b": {
+     "where": {
+      "world": "context"
+     },
+     "fields": [
+      "res/ctx|6/0",
+      "res/ctx|7/0",
+      "res/ctx|8/0"
+     ]
+    },
+    "better": "up",
+    "level": 99.6667,
+    "times": 2.5
+   }
+  ],
+  "evidence": [
+   {
+    "file": "claims/evidence/decisive-test/raw/scored.jsonl.gz",
+    "sha256": "b36d3dd538c12fcedf5023d84e72436620e8456ce3c601c6303abda2420c5046"
+   }
+  ],
+  "repeated_by": []
+ },
+ {
+  "id": "ithaka-011",
+  "status": "broke",
+  "since": "2026-12-28",
+  "statement": "A pass-or-fail certificate adds something that counting results does not.",
+  "result": "It did not. We compared checked tools with the same kind of tests and no label, in three worlds. The certificate had to win by a full point in at least one. It tied in the world with cheap tests, 0.4 ± 0.8 points behind. It lost by 1.5 ± 0.8 where tools fail in one of four situations, and by 1.3 ± 0.7 where both held.",
+  "limits": "One family of toy worlds, written by us, where every AI counts real outcomes honestly. Checked tools did beat plain success rates, by 4.7 ± 1.0 points with cheap tests. The tests earned that lead: planned by plain rates, the same tests came within 0.2 ± 0.1 points. A model that misjudges its own confidence might still need a hard check. That is untested.",
+  "rival": "Test the tools, count the results and keep the record.",
+  "falsified_if": "Already failed as tested, by a pass mark written first. It comes back only if certificates beat plain counting by a full point in a new test.",
+  "checks": [
+   {
+    "says": "0.4 ± 0.8",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/decisive-test/raw/scored.jsonl.gz"
     ],
     "a": {
      "where": {
@@ -1182,20 +1328,113 @@
       "world": "cheap"
      },
      "fields": [
-      "res/rates|6/0",
-      "res/rates|7/0",
-      "res/rates|8/0"
+      "res/bench|6/0",
+      "res/bench|7/0",
+      "res/bench|8/0"
      ]
     },
     "better": "up",
-    "level": 99,
+    "level": 99.6667,
+    "times": 2.5,
+    "role": "main"
+   },
+   {
+    "says": "1.5 ± 0.8",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/decisive-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {
+      "world": "context"
+     },
+     "fields": [
+      "res/checked|6/0",
+      "res/checked|7/0",
+      "res/checked|8/0"
+     ]
+    },
+    "b": {
+     "where": {
+      "world": "context"
+     },
+     "fields": [
+      "res/bench|6/0",
+      "res/bench|7/0",
+      "res/bench|8/0"
+     ]
+    },
+    "better": "up",
+    "level": 99.6667,
+    "times": 2.5,
+    "role": "main"
+   },
+   {
+    "says": "1.3 ± 0.7",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/decisive-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {
+      "world": "both"
+     },
+     "fields": [
+      "res/checked|6/0",
+      "res/checked|7/0",
+      "res/checked|8/0"
+     ]
+    },
+    "b": {
+     "where": {
+      "world": "both"
+     },
+     "fields": [
+      "res/bench|6/0",
+      "res/bench|7/0",
+      "res/bench|8/0"
+     ]
+    },
+    "better": "up",
+    "level": 99.6667,
+    "times": 2.5,
+    "role": "main"
+   },
+   {
+    "says": "4.7 ± 1.0",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/decisive-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {
+      "world": "cheap"
+     },
+     "fields": [
+      "res/checked|6/0",
+      "res/checked|7/0",
+      "res/checked|8/0"
+     ]
+    },
+    "b": {
+     "where": {
+      "world": "cheap"
+     },
+     "fields": [
+      "res/plain|6/0",
+      "res/plain|7/0",
+      "res/plain|8/0"
+     ]
+    },
+    "better": "up",
+    "level": 99.6667,
     "times": 2.5
    },
    {
     "says": "0.2 ± 0.1",
     "calc": "paired",
     "files": [
-     "claims/evidence/reach-test/raw/scored.jsonl.gz"
+     "claims/evidence/decisive-test/raw/scored.jsonl.gz"
     ],
     "a": {
      "where": {
@@ -1218,14 +1457,376 @@
      ]
     },
     "better": "up",
-    "level": 99,
+    "level": 99.6667,
     "times": 2.5
    }
   ],
   "evidence": [
    {
-    "file": "claims/evidence/reach-test/raw/scored.jsonl.gz",
-    "sha256": "8608f6c502a314474a6f7e83b4a4c6323940d5af2661abbac2f875c3d81cc658"
+    "file": "claims/evidence/decisive-test/raw/scored.jsonl.gz",
+    "sha256": "b36d3dd538c12fcedf5023d84e72436620e8456ce3c601c6303abda2420c5046"
+   }
+  ],
+  "repeated_by": []
+ },
+ {
+  "id": "ithaka-012",
+  "status": "broke",
+  "since": "2026-12-28",
+  "statement": "In a world that never runs out of new tasks, straying where you learn most prepares you best.",
+  "result": "It did not. We built 2,000 random worlds where new kinds of tasks keep arriving, and counted how many an AI could solve on arrival. Following learning progress solved 16.3%, straying at random 17.3%, planning for expected needs 19.7%. It had to win by five points. It lost to random straying by 1.0 ± 0.3 points and to the planner by 3.4 ± 0.4.",
+  "limits": "Toy worlds, written by us, where learning follows formulas and not a trained network. This says nothing direct about language models. The random rival was strong: it stuck to recent skills it had not mastered. Against blind straying the learner led by 9.6 ± 0.9 points. We changed the test twice in practice, never the pass marks. After the run we repaired a handicap of the learner, and it still did not win.",
+  "rival": "Plan for what you expect to need, and stray at random when nothing is worth planning.",
+  "falsified_if": "Already failed as tested, by a pass mark written first. It comes back only if following learning progress beats both rivals in a new test, for example with a real language model.",
+  "checks": [
+   {
+    "says": "1.0 ± 0.3",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/open-ended-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {},
+     "fields": [
+      "agents/learn/arrive/6",
+      "agents/learn/arrive/7",
+      "agents/learn/arrive/8",
+      "agents/learn/arrive/9",
+      "agents/learn/arrive/10",
+      "agents/learn/arrive/11"
+     ]
+    },
+    "b": {
+     "where": {},
+     "fields": [
+      "agents/random/arrive/6",
+      "agents/random/arrive/7",
+      "agents/random/arrive/8",
+      "agents/random/arrive/9",
+      "agents/random/arrive/10",
+      "agents/random/arrive/11"
+     ]
+    },
+    "better": "up",
+    "level": 99,
+    "times": 100,
+    "role": "main"
+   },
+   {
+    "says": "3.4 ± 0.4",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/open-ended-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {},
+     "fields": [
+      "agents/learn/arrive/6",
+      "agents/learn/arrive/7",
+      "agents/learn/arrive/8",
+      "agents/learn/arrive/9",
+      "agents/learn/arrive/10",
+      "agents/learn/arrive/11"
+     ]
+    },
+    "b": {
+     "where": {},
+     "fields": [
+      "agents/plan/arrive/6",
+      "agents/plan/arrive/7",
+      "agents/plan/arrive/8",
+      "agents/plan/arrive/9",
+      "agents/plan/arrive/10",
+      "agents/plan/arrive/11"
+     ]
+    },
+    "better": "up",
+    "level": 99,
+    "times": 100,
+    "role": "main"
+   },
+   {
+    "says": "16.3%",
+    "calc": "mean",
+    "files": [
+     "claims/evidence/open-ended-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {},
+     "fields": [
+      "agents/learn/arrive/6",
+      "agents/learn/arrive/7",
+      "agents/learn/arrive/8",
+      "agents/learn/arrive/9",
+      "agents/learn/arrive/10",
+      "agents/learn/arrive/11"
+     ]
+    },
+    "times": 100
+   },
+   {
+    "says": "17.3%",
+    "calc": "mean",
+    "files": [
+     "claims/evidence/open-ended-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {},
+     "fields": [
+      "agents/random/arrive/6",
+      "agents/random/arrive/7",
+      "agents/random/arrive/8",
+      "agents/random/arrive/9",
+      "agents/random/arrive/10",
+      "agents/random/arrive/11"
+     ]
+    },
+    "times": 100
+   },
+   {
+    "says": "19.7%",
+    "calc": "mean",
+    "files": [
+     "claims/evidence/open-ended-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {},
+     "fields": [
+      "agents/plan/arrive/6",
+      "agents/plan/arrive/7",
+      "agents/plan/arrive/8",
+      "agents/plan/arrive/9",
+      "agents/plan/arrive/10",
+      "agents/plan/arrive/11"
+     ]
+    },
+    "times": 100
+   },
+   {
+    "says": "9.6 ± 0.9",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/open-ended-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {},
+     "fields": [
+      "agents/learn/arrive/6",
+      "agents/learn/arrive/7",
+      "agents/learn/arrive/8",
+      "agents/learn/arrive/9",
+      "agents/learn/arrive/10",
+      "agents/learn/arrive/11"
+     ]
+    },
+    "b": {
+     "where": {},
+     "fields": [
+      "agents/plain/arrive/6",
+      "agents/plain/arrive/7",
+      "agents/plain/arrive/8",
+      "agents/plain/arrive/9",
+      "agents/plain/arrive/10",
+      "agents/plain/arrive/11"
+     ]
+    },
+    "better": "up",
+    "level": 99,
+    "times": 100
+   }
+  ],
+  "evidence": [
+   {
+    "file": "claims/evidence/open-ended-test/raw/scored.jsonl.gz",
+    "sha256": "e4e64f60404a80a0aac34893a466a4fc48fee712f5d260b5c2ecc2ce321f921a"
+   }
+  ],
+  "repeated_by": []
+ },
+ {
+  "id": "ithaka-013",
+  "status": "broke",
+  "since": "2026-12-28",
+  "statement": "Signals modelled on dopamine, stress, noradrenaline and serotonin let an AI tune itself better than fixed settings do.",
+  "result": "Not in this version. In the same 2,000 worlds, the self-tuning AI solved 16.7% of new kinds of tasks on arrival. The same AI with the best fixed settings solved 16.8%, a tie at 0.1 ± 0.2 points. It had to win by two. It also lost to straying at random, by 0.7 ± 0.3 points.",
+  "limits": "One way to wire the signals, in toy worlds, with learning that follows formulas. The signals are design analogies, not biology. The self-tuning AI beat blind straying by 9.9 ± 0.9 points, but its base settings did that, not its signals. Whether such signals can help a language model stays open, and we keep working on it.",
+  "rival": "Try first what you have tried least. That simple rule won by 1.3 ± 0.3 points.",
+  "falsified_if": "This version already failed, by a pass mark written first. The idea returns when a new version beats its own best fixed settings in a new test.",
+  "checks": [
+   {
+    "says": "0.1 ± 0.2",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/open-ended-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {},
+     "fields": [
+      "agents/chem/arrive/6",
+      "agents/chem/arrive/7",
+      "agents/chem/arrive/8",
+      "agents/chem/arrive/9",
+      "agents/chem/arrive/10",
+      "agents/chem/arrive/11"
+     ]
+    },
+    "b": {
+     "where": {},
+     "fields": [
+      "agents/fixed/arrive/6",
+      "agents/fixed/arrive/7",
+      "agents/fixed/arrive/8",
+      "agents/fixed/arrive/9",
+      "agents/fixed/arrive/10",
+      "agents/fixed/arrive/11"
+     ]
+    },
+    "better": "up",
+    "level": 99,
+    "times": 100,
+    "role": "main"
+   },
+   {
+    "says": "0.7 ± 0.3",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/open-ended-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {},
+     "fields": [
+      "agents/chem/arrive/6",
+      "agents/chem/arrive/7",
+      "agents/chem/arrive/8",
+      "agents/chem/arrive/9",
+      "agents/chem/arrive/10",
+      "agents/chem/arrive/11"
+     ]
+    },
+    "b": {
+     "where": {},
+     "fields": [
+      "agents/random/arrive/6",
+      "agents/random/arrive/7",
+      "agents/random/arrive/8",
+      "agents/random/arrive/9",
+      "agents/random/arrive/10",
+      "agents/random/arrive/11"
+     ]
+    },
+    "better": "up",
+    "level": 99,
+    "times": 100,
+    "role": "main"
+   },
+   {
+    "says": "16.7%",
+    "calc": "mean",
+    "files": [
+     "claims/evidence/open-ended-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {},
+     "fields": [
+      "agents/chem/arrive/6",
+      "agents/chem/arrive/7",
+      "agents/chem/arrive/8",
+      "agents/chem/arrive/9",
+      "agents/chem/arrive/10",
+      "agents/chem/arrive/11"
+     ]
+    },
+    "times": 100
+   },
+   {
+    "says": "16.8%",
+    "calc": "mean",
+    "files": [
+     "claims/evidence/open-ended-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {},
+     "fields": [
+      "agents/fixed/arrive/6",
+      "agents/fixed/arrive/7",
+      "agents/fixed/arrive/8",
+      "agents/fixed/arrive/9",
+      "agents/fixed/arrive/10",
+      "agents/fixed/arrive/11"
+     ]
+    },
+    "times": 100
+   },
+   {
+    "says": "9.9 ± 0.9",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/open-ended-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {},
+     "fields": [
+      "agents/chem/arrive/6",
+      "agents/chem/arrive/7",
+      "agents/chem/arrive/8",
+      "agents/chem/arrive/9",
+      "agents/chem/arrive/10",
+      "agents/chem/arrive/11"
+     ]
+    },
+    "b": {
+     "where": {},
+     "fields": [
+      "agents/none/arrive/6",
+      "agents/none/arrive/7",
+      "agents/none/arrive/8",
+      "agents/none/arrive/9",
+      "agents/none/arrive/10",
+      "agents/none/arrive/11"
+     ]
+    },
+    "better": "up",
+    "level": 99,
+    "times": 100
+   },
+   {
+    "says": "1.3 ± 0.3",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/open-ended-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {},
+     "fields": [
+      "agents/chem/arrive/6",
+      "agents/chem/arrive/7",
+      "agents/chem/arrive/8",
+      "agents/chem/arrive/9",
+      "agents/chem/arrive/10",
+      "agents/chem/arrive/11"
+     ]
+    },
+    "b": {
+     "where": {},
+     "fields": [
+      "agents/count/arrive/6",
+      "agents/count/arrive/7",
+      "agents/count/arrive/8",
+      "agents/count/arrive/9",
+      "agents/count/arrive/10",
+      "agents/count/arrive/11"
+     ]
+    },
+    "better": "up",
+    "level": 99,
+    "times": 100,
+    "role": "main"
+   }
+  ],
+  "evidence": [
+   {
+    "file": "claims/evidence/open-ended-test/raw/scored.jsonl.gz",
+    "sha256": "e4e64f60404a80a0aac34893a466a4fc48fee712f5d260b5c2ecc2ce321f921a"
    }
   ],
   "repeated_by": []

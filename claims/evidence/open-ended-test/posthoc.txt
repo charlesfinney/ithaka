@@ -1,0 +1,8 @@
+learn {'kappa': 0.05, 'signal': 2, 'window': 16, 'eps': 0, 'first': 8, 'greedy': 0, 'recent': 2, 'skip': 0.7, 'rest': 0.1} 0.145
+ideal {'kappa': 0.5, 'greedy': 1, 'rest': 0.3, 'recent': 2, 'skip': 2} 0.194
+{'learn_plus': 17.99, 'ideal_plus': 23.28, 'random': 17.9, 'plan': 20.43, 'chem': 17.61, 'chem_off': 17.53}
+learn_plus minus random: +0.10 +- 0.23
+learn_plus minus plan: -2.44 +- 0.37
+ideal_plus minus random: +5.38 +- 0.55
+ideal_plus minus plan: +2.85 +- 0.44
+chem minus chem_off: +0.08 +- 0.12

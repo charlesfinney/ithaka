@@ -68,7 +68,7 @@ def page():
     now = editions[-1]
     n = len(claims)
     order = [c for s in LABEL for c in claims if c["status"] == s]
-    word = ("zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten")[n] if n < 11 else str(n)
+    word = ("zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen")[n] if n < 16 else str(n)
     level = lambda x: ", ".join(c["id"] for c in order if any(k.get("level") == x and "±" in k["says"] for k in c["checks"]))
     outside = sum(bool(c["repeated_by"]) for c in claims)
     tally = "".join(f'<li class="{s}"><b>{sum(c["status"] == s for c in claims)}</b>{COUNT[s]}</li>' for s in LABEL)
@@ -154,7 +154,7 @@ def page():
 
 <h2>The {word} bets</h2>
 {chr(10).join(claim(c) for c in order)}
-<p class="plain" style="margin-top:24px">Ranges are 95% confidence intervals in {level(95)} and 99% in {level(99)}. One small test is not on the list: a penalty on familiar ideas had no measurable effect. The <a href="{REPO}#the-second-test-a-budget-that-can-run-dry-and-doors-that-change">README</a> has the numbers.</p>
+<p class="plain" style="margin-top:24px">Ranges are 95% confidence intervals in {level(95)}, 99% in {level(99)} and 99.67% in {level(99.6667)}, where three worlds gave three chances to win. One small test is not on the list: a penalty on familiar ideas had no measurable effect. The <a href="{REPO}#the-second-test-a-budget-that-can-run-dry-and-doors-that-change">README</a> has the numbers.</p>
 
 <h2>Break one of these</h2>
 <p class="plain">Take a claim, run our code or write your own, and send us what you find in an <a href="{REPO}/issues">issue</a>. If your result holds, your name goes on the claim, whichever way it falls. Charles Finney, Nathanael J. Bocker and the AI that wrote much of the code don't count as outsiders.</p>
