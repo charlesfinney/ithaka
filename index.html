@@ -161,6 +161,13 @@
   .signal p { color: var(--gray); margin: 0 0 16px; }
   .signal .status { margin: auto auto 0 0; }
   .s-now { background: var(--red); }
+  .results { list-style: none; margin: 20px 0 0; padding: 0; border-top: 1px solid var(--line); }
+  .results li { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 9fr); gap: 4px 32px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+  .results p { margin: 0; max-width: 72ch; color: var(--gray); }
+  .results b { display: block; font-size: 16px; line-height: 1.4; margin-bottom: 6px; }
+  .results .status { margin-left: 0; }
+  .s-held { background: var(--forest); }
+  @media (max-width: 700px) { .results li { grid-template-columns: minmax(0, 1fr); } }
   .plain { margin: 0; padding-left: 18px; }
   .plain li { margin-bottom: 8px; }
   .more { margin-top: 20px; }
@@ -187,6 +194,7 @@
 <div class="sheet">
 <div class="lockup"><svg class="seal" viewBox="38 38 206 206" role="img" aria-label="Orbis Tertius seal"><g transform="translate(40.67 41.12)" fill="none" stroke="#232159"><circle cx="100" cy="100" r="93.37" stroke-width="5.5"/><circle cx="100" cy="100" r="86.27" stroke-width="3.37"/><ellipse cx="100" cy="64.3" rx="38.61" ry="37.24" stroke-width="5.94"/><ellipse cx="131.05" cy="115.96" rx="38.14" ry="38.92" stroke-width="5.94" transform="rotate(50.17 131.05 115.96)"/><ellipse cx="68.95" cy="115.96" rx="38.14" ry="38.92" stroke-width="5.94" transform="rotate(-50.17 68.95 115.96)"/><circle cx="100" cy="65.36" r="12.36" stroke-width="6.35"/><circle cx="131.04" cy="115.77" r="12.36" stroke-width="6.35"/><circle cx="68.96" cy="115.77" r="12.36" stroke-width="6.35"/></g></svg><div><b>Orbis Tertius Neolab</b><em><a href="https://en.wikipedia.org/wiki/Tl%C3%B6n,_Uqbar,_Orbis_Tertius" target="_blank" rel="noopener" title="About the Borges story behind the name: Tlön, Uqbar, Orbis Tertius">everything real was made up first</a></em></div><div class="lang" role="group" aria-label="Language"><span aria-current="true"><img src="img/flag-en.svg" width="21" height="14" alt=""><abbr title="English">EN</abbr></span><a href="de/" hreflang="de" lang="de" title="Deutsch" aria-label="Deutsch"><img src="img/flag-de.svg" width="21" height="14" alt="">DE</a><a href="uk/" hreflang="uk" lang="uk" title="Українська" aria-label="Українська"><img src="img/flag-uk.svg" width="21" height="14" alt="">УКР</a></div></div>
 <nav aria-label="On this page">
+  <a href="#latest">Latest results</a>
   <a href="#inspiration">The idea</a>
   <a href="#how">Four signals</a>
   <a href="#test">The first test</a>
@@ -240,6 +248,24 @@
 
 <main>
 
+<section id="latest">
+  <div class="wrap">
+    <div class="narrow">
+      <p class="kicker">Latest results</p>
+      <h2>What is running, and what is in.</h2>
+      <p>Updated 28 December 2026. We add every result here, failures too. Practice numbers show where a test is heading. They are not results.</p>
+    </div>
+    <ul class="results">
+      <li><div class="res-head"><b>The alarm (noradrenaline)</b><span class="status s-now">IN PRACTICE</span></div><p>Does it help a model recover when a tool breaks? The first practice round was invalid: our wording made the model leave tools that worked, so no rule could win. We changed the wording and practise again.</p></li>
+      <li><div class="res-head"><b>Dopamine</b><span class="status s-part">SCORED RUN UNDER WAY</span></div><p>Does learning from surprise help a model improve after release? In practice, dopamine with replay of old cases got 88% of made-up patients right, the best rival 81%. On bank messages, dopamine alone only tied with plain reward. <a href="https://github.com/charlesfinney/ithaka/pull/35">Rules and code</a></p></li>
+      <li><div class="res-head"><b>Serotonin</b><span class="status s-part">SCORED RUN UNDER WAY</span></div><p>Does patience that sets itself solve more coding jobs with the same number of tokens? <a href="https://github.com/charlesfinney/ithaka/pull/34">Rules and code</a></p></li>
+      <li><div class="res-head"><b>Late truth</b><span class="status s-held">PASSED, WITH A CATCH</span></div><p>A model stores its own guesses, and the world later confirms or deletes them. That beat waiting for confirmed cases by 3.4 points [1.6, 5.2] and trusting its own judgement by 4.0 [2.9, 5.2]. The catch: the lead over waiting reversed in the last quarter. One small model, 1,764 made-up patients. <a href="https://github.com/charlesfinney/ithaka/tree/main/language-model/late-truth">Files and raw data</a></p></li>
+      <li><div class="res-head"><b>Trust record</b><span class="status s-open">FAILED</span></div><p>Does a record of past results in each field tell you when to trust a model? No: it did 1.6 points worse than asking the model twice. Asking twice beat chance by 7.8 points. Even when both answers agreed at full strength, 17% were wrong. <a href="https://github.com/charlesfinney/ithaka/tree/main/language-model/trust-probe">Files and results</a></p></li>
+      <li><div class="res-head"><b>Stress, sleep and nine more brain mechanisms</b><span class="status s-open">PAUSED</span></div><p>Stress and sleep have no result yet. The nine mechanisms have been through a first screen, and those results follow with their files. We paused all of them to put our effort into the alarm.</p></li>
+    </ul>
+  </div>
+</section>
+
 <section id="inspiration">
   <div class="wrap narrow">
     <p class="kicker">The idea</p>
@@ -280,8 +306,8 @@
     <div class="narrow">
       <p class="kicker">The first test</p>
       <h2>The tool breaks. Does the model notice?</h2>
-      <p>A small language model can choose between five tools. One of them works best. Then, without notice, that changes, and another tool becomes the good one. All the model sees is a log of its last calls.</p>
-      <p>The alarm compares how often the model succeeds lately with how often it usually does. When the first number falls below the second, the alarm raises the model's temperature. That is the setting that decides how boldly it chooses.</p>
+      <p>A small language model can choose between a few tools. One of them works best. Then, without notice, that changes, and another tool becomes the good one. All the model sees is a log of its last calls.</p>
+      <p>The alarm rises when the model starts to fail at work it usually does well. It then raises the model's temperature, the setting that decides how boldly it chooses. We publish the exact formula with the rules.</p>
     </div>
     <div class="cards" style="margin-bottom:16px">
       <div class="card"><span class="tag">Win 1</span><h3>Recover faster</h3><p>After the break, the model needs fewer calls to get back on its feet than with the best fixed temperature.</p></div>
@@ -359,7 +385,7 @@
     <ol class="road">
       <li class="done"><span class="when">Done</span><b>Six tests in toy worlds</b><p>Three claims held. Ten broke, lost to a simpler rule or brought no gain.</p></li>
       <li class="now"><span class="when">Now</span><b>The alarm, alone</b><p>One small language model, one broken tool, two wins needed.</p></li>
-      <li><span class="when">Alongside</span><b>Dopamine, serotonin, stress and sleep</b><p>We try each one out on small, free models. None has a scored result yet. Sleep means replaying old lessons. A winner has to win again on fresh data before it counts.</p></li>
+      <li><span class="when">Alongside</span><b>Dopamine, serotonin, stress and sleep</b><p>Dopamine and serotonin are in their scored runs, on small, free models. Stress and sleep (replaying old lessons) are paused. A winner has to win again on fresh data before it counts.</p></li>
       <li><span class="when">If the alarm passes</span><b>All signals together</b><p>In a brain they work on each other. We publish the pass marks before that test runs, too.</p></li>
     </ol>
   </div>
@@ -385,6 +411,7 @@
         <tr><td>2026-12-28</td><td>Sixth test, pass marks written first, 2,000 new worlds that never run out of new tasks. Straying by learning progress failed. It lost to random straying among recent skills by 1.0 ± 0.3 points and to planning ahead by 3.4 ± 0.4. The first set of self-tuning signals (dopamine, stress, noradrenaline, serotonin) failed too: no better than fixed settings. Neither test used a language model, so that question stays open. <a href="https://github.com/charlesfinney/ithaka/tree/main/claims/evidence/open-ended-test">Raw data and code</a>.</td></tr>
         <tr><td>2026-12-28</td><td>The certificate has left the design, and with it the three trust tiers. Every tool now carries a plain trial record: how it was built, how often it was tried and how often it worked. The month-3 exam now asks for tested tools instead of certified ones.</td></tr>
         <tr><td>2026-12-28</td><td>New approach. The signals now work inside language models, one job each. Noradrenaline joins them on this page as “the alarm”. Dopamine used to reward learning; now it sets how strongly a lesson changes the model. If the alarm fails its first test, all four signals leave Ithaka. The mazes, the three hypotheses and the plan for the $100 week moved to <a href="first-design/">the first design</a>, unchanged.</td></tr>
+        <tr><td>2026-12-28</td><td>Two results from language models. Late truth passed: letting the world confirm or delete a model's own guesses beat waiting by 3.4 points [1.6, 5.2], but the lead reversed in the last quarter. A trust record for each field failed: it did 1.6 points worse than asking the model twice. Rules written first, not published first. <a href="https://github.com/charlesfinney/ithaka/tree/main/language-model/late-truth">Late truth</a>, <a href="https://github.com/charlesfinney/ithaka/tree/main/language-model/trust-probe">trust record</a>.</td></tr>
       </tbody>
     </table>
   </div>
