@@ -14,7 +14,7 @@ These are design analogies, not biological claims. The jobs follow Doya (2002, M
 
 ## Latest results (28 December 2026; practice numbers are not results)
 
-- The alarm (noradrenaline). Status: in practice. Does it help a model recover when a tool breaks? The first practice round was invalid: our wording made the model leave tools that worked, so no rule could win. We changed the wording and practise again.
+- The alarm (noradrenaline). Status: rules public, not run yet. Does it help a small model let go of a broken tool? The rules were public before the scored run. The limit: we chose a model that clings to a broken tool (Qwen3, 1.7 billion weights). In practice, a larger one searched well by itself and left no room to win. https://charlesfinney.github.io/ithaka/claims/#ithaka-014
 - Dopamine. Status: scored run under way. Does learning from surprise help a model improve after release? In practice, dopamine with replay of old cases got 88% of made-up patients right, the best rival 81%. On bank messages, dopamine alone only tied with plain reward. https://github.com/charlesfinney/ithaka/pull/35
 - Serotonin. Status: scored run under way. Does patience that sets itself solve more coding jobs with the same number of tokens? https://github.com/charlesfinney/ithaka/pull/34
 - Late truth. Status: passed, with a catch. A model stores its own guesses, and the world later confirms or deletes them. That beat waiting for confirmed cases by 3.4 points [1.6, 5.2] and trusting its own judgement by 4.0 [2.9, 5.2]. The catch: the lead over waiting reversed in the last quarter. One small model, 1,764 made-up patients. https://github.com/charlesfinney/ithaka/tree/main/language-model/late-truth
@@ -24,11 +24,12 @@ These are design analogies, not biological claims. The jobs follow Doya (2002, M
 
 ## The first test: a tool breaks
 
-- Setup: a small language model chooses between a few tools and sees a log of its last calls. Without notice, the best tool changes.
+- Setup: a small language model (Qwen3, 1.7 billion weights, chosen because it clings to a broken tool) chooses between four tools and sees a log of its last calls. Without notice, the best tool changes.
 - Pass marks: the alarm must beat the best fixed temperature on both calls to recover after the break and success for its cost, at equal compute and with the same random seeds.
 - Consequence: if it misses one, all four signals leave Ithaka, dopamine included. Only the test harness stays.
-- The alarm rises when the model starts to fail at work it usually does well. The exact formula is published with the rules.
-- The exact rules go on the claims page before the scored run.
+- The alarm rises when the model starts to fail at work it usually does well.
+- A pass would cover only small models that cling to a broken tool. A tie counts as a miss.
+- Rules, formula and pass marks: https://charlesfinney.github.io/ithaka/claims/#ithaka-014
 
 ## Essay and poem
 

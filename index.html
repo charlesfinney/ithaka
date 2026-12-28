@@ -259,7 +259,7 @@
       <p>Updated 28 December 2026. We add every result here, failures too. Practice numbers show where a test is heading. They are not results.</p>
     </div>
     <ul class="results">
-      <li><div class="res-head"><b>The alarm (noradrenaline)</b><span class="status s-now">IN PRACTICE</span></div><p>Does it help a model recover when a tool breaks? The first practice round was invalid: our wording made the model leave tools that worked, so no rule could win. We changed the wording and practise again.</p></li>
+      <li><div class="res-head"><b>The alarm (noradrenaline)</b><span class="status s-now">RULES PUBLIC, NOT RUN YET</span></div><p>Does it help a small model let go of a broken tool? The rules were public before the scored run. The limit: we chose a model that clings to a broken tool (Qwen3, 1.7 billion weights). In practice, a larger one searched well by itself and left no room to win. <a href="claims/#ithaka-014">Rules and pass marks</a></p></li>
       <li><div class="res-head"><b>Dopamine</b><span class="status s-part">SCORED RUN UNDER WAY</span></div><p>Does learning from surprise help a model improve after release? In practice, dopamine with replay of old cases got 88% of made-up patients right, the best rival 81%. On bank messages, dopamine alone only tied with plain reward. <a href="https://github.com/charlesfinney/ithaka/pull/35">Rules and code</a></p></li>
       <li><div class="res-head"><b>Serotonin</b><span class="status s-part">SCORED RUN UNDER WAY</span></div><p>Does patience that sets itself solve more coding jobs with the same number of tokens? <a href="https://github.com/charlesfinney/ithaka/pull/34">Rules and code</a></p></li>
       <li><div class="res-head"><b>Late truth</b><span class="status s-held">PASSED, WITH A CATCH</span></div><p>A model stores its own guesses, and the world later confirms or deletes them. That beat waiting for confirmed cases by 3.4 points [1.6, 5.2] and trusting its own judgement by 4.0 [2.9, 5.2]. The catch: the lead over waiting reversed in the last quarter. One small model, 1,764 made-up patients. <a href="https://github.com/charlesfinney/ithaka/tree/main/language-model/late-truth">Files and raw data</a></p></li>
@@ -310,15 +310,15 @@
     <div class="narrow">
       <p class="kicker">The first test</p>
       <h2>The tool breaks. Does the model notice?</h2>
-      <p>A small language model can choose between a few tools. One of them works best. Then, without notice, that changes, and another tool becomes the good one. All the model sees is a log of its last calls.</p>
-      <p>The alarm rises when the model starts to fail at work it usually does well. It then raises the model's temperature, the setting that decides how boldly it chooses. We publish the exact formula with the rules.</p>
+      <p>A small language model can choose between four tools. One of them works best. Then, without notice, that changes, and another tool becomes the good one. All the model sees is a log of its last calls.</p>
+      <p>The alarm rises when the model starts to fail at work it usually does well. It then raises the model's temperature, the setting that decides how boldly it chooses. The formula is in the <a href="claims/#ithaka-014">public rules</a>.</p>
     </div>
     <div class="cards" style="margin-bottom:16px">
       <div class="card"><span class="tag">Win 1</span><h3>Recover faster</h3><p>After the break, the model needs fewer calls to get back on its feet than with the best fixed temperature.</p></div>
       <div class="card"><span class="tag">Win 2</span><h3>Succeed for less</h3><p>The model succeeds more often for what it spends than with the best fixed temperature.</p></div>
     </div>
     <div class="score"><b>It has to win both.</b> If it misses one, all four signals leave Ithaka, dopamine included. Only the test harness stays.</div>
-    <p class="scope">The rival is tuned beforehand and gets the same compute and the same random seeds. The exact rules go on the <a href="claims/">claims page</a> before the scored run. There is no result yet.</p>
+    <p class="scope">The test covers only a small model that clings to a broken tool. A pass would not show that larger models need the signal. The rival is tuned beforehand and gets the same compute and the same luck, and the signal must also beat the fixed temperature that turns out best in the scored run. A tie counts as a miss. The exact rules are on the <a href="claims/#ithaka-014">claims page</a>. There is no result yet.</p>
   </div>
 </section>
 
@@ -417,6 +417,7 @@
         <tr><td>2026-12-28</td><td>New approach. The signals now work inside language models, one job each. Noradrenaline joins them on this page as “the alarm”. Dopamine used to reward learning; now it sets how strongly a lesson changes the model. If the alarm fails its first test, all four signals leave Ithaka. The mazes, the three hypotheses and the plan for the $100 week moved to <a href="first-design/">the first design</a>, unchanged.</td></tr>
         <tr><td>2026-12-28</td><td>Two results from language models. Late truth passed: letting the world confirm or delete a model's own guesses beat waiting by 3.4 points [1.6, 5.2], but the lead reversed in the last quarter. A trust record for each field failed: it did 1.6 points worse than asking the model twice. Rules written first, not published first. <a href="https://github.com/charlesfinney/ithaka/tree/main/language-model/late-truth">Late truth</a>, <a href="https://github.com/charlesfinney/ithaka/tree/main/language-model/trust-probe">trust record</a>.</td></tr>
         <tr><td>2026-12-28</td><td>Nine more brain mechanisms. We took nine mechanisms from a neurobiology textbook and gave each one change in the learner. Eight failed. One held on fresh data, lateral inhibition: when an answer proves right, its competitors get pushed down. It beat the plain dopamine learner by 3.2 points [2.6, 3.8] on made-up patients and 2.6 [2.2, 3.0] on bank messages. The catch: standard training already does this, and on patients it only tied with the strongest rival, a standard method called LinUCB. The bank comparison with LinUCB is unfinished. <a href="https://github.com/charlesfinney/ithaka/tree/main/language-model/mechanism-hunt">Files and raw data</a>.</td></tr>
+        <tr><td>2026-12-28</td><td>The rules of the alarm's test are public, before the scored run. Two earlier designs were dropped in practice, because they left no room to win. The test now covers only a small model that clings to a broken tool. <a href="claims/#ithaka-014">Rules and pass marks</a>.</td></tr>
       </tbody>
     </table>
   </div>
