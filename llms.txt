@@ -106,4 +106,4 @@ Mazes and toy worlds. Archived at https://charlesfinney.github.io/ithaka/first-d
 - [What we know, what broke](https://charlesfinney.github.io/ithaka/claims/): every claim with status, limits, best rival and falsification criterion. As data: [claims.json](https://charlesfinney.github.io/ithaka/claims/claims.json). No result has been repeated by anyone outside the project yet.
 - [The first design](https://charlesfinney.github.io/ithaka/first-design/): archive of the maze tests, the three hypotheses and the $100 week. Also in [German](https://charlesfinney.github.io/ithaka/first-design/de/) and [Ukrainian](https://charlesfinney.github.io/ithaka/first-design/uk/).
 - [README and log](https://github.com/charlesfinney/ithaka)
-- [Analogies: Approaching the Monad](https://charlesfinney.github.io/analogies/): sister project. Tests whether the way a person moves between ideas leaves a signature. No real person measured yet.
+- [Old Saws, New Proofs](https://charlesfinney.github.io/old-saws-new-proofs/): sister project. Tests whether the way a person moves between ideas leaves a signature. No real person measured yet.

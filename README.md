@@ -7,7 +7,7 @@
 **We are giving AI the chemistry of a mind: dopamine to learn, an alarm to try something new, serotonin for patience, stress to know when to stop. It's math, not biology.**  
 Charles Finney and Nathanael J. Bocker ([@TheRevEngineer1](https://x.com/TheRevEngineer1)), co-authors.
 
-Site: https://charlesfinney.github.io/ithaka/ · Sister project: [Analogies](https://charlesfinney.github.io/analogies/) · Ask agent Amelia Peel (AI, calls recorded): call +1 (332) 249-3276
+Site: https://charlesfinney.github.io/ithaka/ · Sister project: [Old Saws, New Proofs](https://charlesfinney.github.io/old-saws-new-proofs/) · Ask agent Amelia Peel (AI, calls recorded): call +1 (332) 249-3276
 
 ## Latest results
 
