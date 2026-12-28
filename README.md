@@ -43,13 +43,13 @@ Alongside, we try out dopamine, serotonin, stress and sleep (replaying old lesso
 
 ## What we know from the first design
 
-Thirteen claims, three held, all in toy worlds:
+Three claims have held up so far, all in toy worlds:
 
 - Straying paid when the world changed: 46 ± 18 episodes faster to recover than random exploration, from a cold start, in one maze.
 - Rewarding learning kept the agent away from noise.
 - Testing tools paid where tests were cheap: 5.1 ± 1.0 points ahead of plain success rates.
 
-The other ten broke, lost to a simpler rule or brought no gain. All of them, with raw data: [What we know, what broke](https://charlesfinney.github.io/ithaka/claims/). The mazes, the three hypotheses and the plan for the $100 week: [the first design](first-design/README.md).
+The others broke, lost to a simpler rule or brought no gain. All of them, with raw data: [What we know, what broke](https://charlesfinney.github.io/ithaka/claims/). The mazes, the three hypotheses and the plan for the $100 week: [the first design](first-design/README.md).
 
 We still build on five ideas: reward learning, not surprise (Schmidhuber); stepping stones, not objectives (Stanley and Lehman); one budget, regulated by prediction (Barrett allostasis); a record of how every tool was built, tried and worked (Leibniz–Bocker); and patience as a dial (Doya).
 
