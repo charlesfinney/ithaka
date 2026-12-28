@@ -34,5 +34,11 @@
   "date": "2026-12-28",
   "note": "Two more tests. Testing tools pays when tests are cheap: claim ten passed. Three new claims failed: the certificate, straying by learning progress and the self-tuning signals.",
   "sha256": "7cdc5759ca5eb4b119a9a616f6b4c597c5d1a23adbed987dc7e11ee8cc485e43"
+ },
+ {
+  "edition": 7,
+  "date": "2026-12-28",
+  "note": "The certificate has left the design; a plain trial record replaces it. Claims four and eleven say so. No result changed.",
+  "sha256": "017988ce64dfb9c5827666d8db423a292f6ef1ef2d541e340f4d745fe2ec367f"
  }
 ]

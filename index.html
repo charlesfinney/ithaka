@@ -222,7 +222,7 @@
       <p class="eyebrow">Open research // Rev 4.0</p>
       <h1>Ithaka Diffusivity</h1>
       <p class="sub">We are giving AI the chemistry of a mind: dopamine to explore, serotonin for patience, stress to know when to stop.</p>
-      <aside class="tldr" aria-label="Summary"><p class="kicker">TL;DR</p><p>Today's AI waits for a prompt. Ithaka is built to want to know. A dopamine signal rewards it for learning, not for being right. A serotonin signal sets how long a search may run before it has to pay off. A stress signal calls it home before it overspends. What it brings back must pass a test before it is trusted.</p><p>The goal is a machine that keeps discovering long after we stop telling it where to look. It's math, not biology.</p><p><strong>Where we stand:</strong> in a small maze, starting cold, Ithaka found a new route faster than random exploration, over 80 new random starts. The dopamine signal tied in its first live test. In a second test, the stress signal cut breakdowns from 30 to 16 in 300 days, but a plain fuel light did slightly better. Longer patience has not helped yet. We publish every result.</p></aside>
+      <aside class="tldr" aria-label="Summary"><p class="kicker">TL;DR</p><p>Today's AI waits for a prompt. Ithaka is built to want to know. A dopamine signal rewards it for learning, not for being right. A serotonin signal sets how long a search may run before it has to pay off. A stress signal calls it home before it overspends. It trusts each tool it brings back only as far as its record goes.</p><p>The goal is a machine that keeps discovering long after we stop telling it where to look. It's math, not biology.</p><p><strong>Where we stand:</strong> in a small maze, starting cold, Ithaka found a new route faster than random exploration, over 80 new random starts. The dopamine signal tied in its first live test. In a second test, the stress signal cut breakdowns from 30 to 16 in 300 days, but a plain fuel light did slightly better. Longer patience has not helped yet, and learning progress lost to simpler rules as a guide to where to stray. We publish every result.</p></aside>
       <div class="epigraph">
         <q>Pray that the road runs long.</q>
         <small>C. P. Cavafy, “Ithaka” (1911)</small>
@@ -234,21 +234,21 @@
         <a class="btn" href="https://github.com/charlesfinney/ithaka">Follow on GitHub</a>
       </div>
     </div>
-    <svg class="route" viewBox="0 0 520 340" role="img" aria-label="A route home with two strays. One stray returns with a checked tool; the other fails its check and is dropped.">
+    <svg class="route" viewBox="0 0 520 340" role="img" aria-label="A route home with two strays. One stray returns with a tool that worked in trials; the other's tool kept failing and is dropped.">
       <!-- failed stray -->
       <path d="M150 238 C 170 150, 250 120, 300 92" fill="none" stroke="#9CA3AF" stroke-width="2" stroke-dasharray="5 7"/>
       <g transform="translate(300 92)">
         <circle r="13" fill="#fff" stroke="#B81C1C" stroke-width="2"/>
         <path d="M-5 -5 L5 5 M5 -5 L-5 5" stroke="#B81C1C" stroke-width="2.4" stroke-linecap="round"/>
       </g>
-      <text x="318" y="80">failed check · dropped</text>
+      <text x="318" y="80">kept failing · dropped</text>
       <!-- successful stray loop -->
       <path d="M250 222 C 270 300, 370 318, 390 258 C 402 222, 380 206, 360 200" fill="none" stroke="#D87705" stroke-width="2" stroke-dasharray="5 7"/>
       <g transform="translate(390 258)">
         <circle r="13" fill="#fff" stroke="#111826" stroke-width="2"/>
         <path d="M-5 0 L-1 5 L6 -5" stroke="#111826" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
       </g>
-      <text x="300" y="312">passed check · brought home</text>
+      <text x="300" y="312">worked in trials · brought home</text>
       <!-- home route -->
       <path d="M20 270 C 110 270, 150 236, 220 222 S 360 196, 470 150" fill="none" stroke="#111826" stroke-width="3" stroke-linecap="round"/>
       <circle cx="470" cy="150" r="11" fill="#111826"/>
@@ -277,10 +277,10 @@
     </div>
     <div class="narrow" style="margin-top:32px">
       <h3>What grows on top</h3>
-      <p>Three higher functions. <strong>Self-knowledge:</strong> it knows how wide its own ignorance runs. <strong>Planning:</strong> it chooses which searches to fund, and in what order. <strong>Invention:</strong> it joins small checked tools into larger ones that nobody showed it. We have not tested these three yet.</p>
+      <p>Three higher functions. <strong>Self-knowledge:</strong> it knows how wide its own ignorance runs. <strong>Planning:</strong> it chooses which searches to fund, and in what order. <strong>Invention:</strong> it joins small tested tools into larger ones that nobody showed it. We have not tested these three yet.</p>
       <h3>Where this is going</h3>
       <p class="big-q" style="margin:12px 0 20px">One hundred days alone in a world it has never seen. It comes home with tools it invented, and they solve problems twice as deep as any we showed it.</p>
-      <p>That is the goal, not a result. The signals are analogies, not claims about how the brain works, and linking dopamine to machine learning is not new. Our bet is the combination: reward for learning, straying like salmon, and bringing home only tools that pass a check.</p>
+      <p>That is the goal, not a result. The signals are analogies, not claims about how the brain works, and linking dopamine to machine learning is not new. Our bet is the combination: reward for learning, straying like salmon, and trusting a tool only as far as its record goes.</p>
       <p>Closest work: <a href="https://arxiv.org/abs/2611.34416">CHASE</a> weighs a robot's curiosity against cost under a budget and keeps only validated skills. The <a href="https://arxiv.org/abs/2602.24100">Artificial Agency Program</a> proposes learning progress minus compute cost. Neither combines learning progress, a certified error bound and a test at unseen depth. We have not searched the whole field.</p>
     </div>
   </div>
@@ -303,7 +303,7 @@
     <p class="kicker">The question</p>
     <h2>Most salmon go home. A few stray.</h2>
     <p class="lede">In a normal year the strays look wasteful. When the home river fails, the strays already hold a foothold somewhere else.</p>
-    <p>Ithaka builds that trade into a learning system. Give a model a fixed budget it has to live on. Let it stray into distant fields hunting analogies. Let it come home only with tools that pass a check. Then stack those tools on problems deeper than any it has seen.</p>
+    <p>Ithaka builds that trade into a learning system. Give a model a fixed budget it has to live on. Let it stray into distant fields hunting analogies. Let it come home with tools that hold up in trials. Then stack those tools on problems deeper than any it has seen.</p>
     <p class="big-q">Does it still collapse with depth?</p>
   </div>
 </section>
@@ -320,7 +320,7 @@
       <div class="card">
         <span class="tag">Number 1</span>
         <h3>How often a step fails.</h3>
-        <p><strong>The lever: checked tools.</strong> A tool joins the library only after it passes a certificate, a coverage test on data it has not seen. Certified tools lower the error per step.</p>
+        <p><strong>The lever: tested tools.</strong> The system tries each tool on fresh tasks and counts how often it works. Testing lowers the error per step.</p>
       </div>
       <div class="card">
         <span class="tag">Number 2</span>
@@ -348,23 +348,23 @@
     </div>
 
     <div class="narrow" style="margin-top:32px">
-      <h3>Trust has three tiers</h3>
-      <p>A pattern counts as learned only when it moves up a tier.</p>
+      <h3>Trust is a track record</h3>
+      <p>Every tool carries a trial record: how it was built, how often it was tried and how often it worked. No tool gets a pass-or-fail label.</p>
     </div>
     <div class="tiers">
-      <div class="tier"><span class="lvl">TIER 1</span><b>Tag</b><span>A pattern exists and claims an interval.</span></div>
-      <div class="tier"><span class="lvl">TIER 2</span><b>Certificate</b><span>The interval held on independent data, within every group, depth and width included.</span></div>
-      <div class="tier"><span class="lvl">TIER 3</span><b>Native</b><span>The system built and certified the tool itself, and it kept its certificate after the world changed.</span></div>
+      <div class="tier"><span class="lvl">Built</span><b>How it was made</b><span>And which tools it grew from.</span></div>
+      <div class="tier"><span class="lvl">Tried</span><b>How often</b><span>Counted for each situation. A record from calm water says little about a storm.</span></div>
+      <div class="tier"><span class="lvl">Worked</span><b>How often it held up</b><span>The plan reads its odds from this. After the world changes, old counts lose weight.</span></div>
     </div>
 
     <div class="narrow" style="margin-top:32px">
       <h3>Five pillars, one job each</h3>
     </div>
     <div class="pillars">
-      <div class="pillar"><span class="role">Reward</span><b>Schmidhuber</b><span>Earn reward for learning progress, not surprise. Pure noise earns nothing.</span></div>
+      <div class="pillar"><span class="role">Reward</span><b>Schmidhuber</b><span>Earn reward for learning progress, not surprise. Pure noise earns nothing. As a guide to where to stray, it lost to simpler rules in toy worlds.</span></div>
       <div class="pillar"><span class="role">Strategy</span><b>Stanley &amp; Lehman</b><span>Objectives deceive. Stepping stones are found by straying.</span></div>
-      <div class="pillar"><span class="role">Cost</span><b>Barrett</b><span>One budget, regulated by prediction. Anticipate the cost, pause before overdraft.</span></div>
-      <div class="pillar"><span class="role">Trust</span><b>Leibniz–Bocker</b><span>Every pattern records how it was built and which checks it passed.</span></div>
+      <div class="pillar"><span class="role">Cost</span><b>Barrett allostasis</b><span>One budget, regulated by prediction. Anticipate the cost, pause before overdraft.</span></div>
+      <div class="pillar"><span class="role">Trust</span><b>Leibniz–Bocker</b><span>Every pattern records how it was built, how often it was tried and how often it worked.</span></div>
       <div class="pillar"><span class="role">Patience</span><b>Doya</b><span>How long to wait for a stray to pay off. A design parameter, inspired by biology.</span></div>
     </div>
   </div>
@@ -386,7 +386,7 @@
         <div class="id">H1</div>
         <div>
           <h3>Deeper reach. <span class="status s-part">PARTLY SUPPORTED</span></h3>
-          <p>Where a test costs much less than practice, a system that spends part of its budget on testing its tools solves deeper problems at equal compute. The first version claimed this at any price. It failed: checked tools only tied with plain success rates. The narrower version passed its first test, in one toy world. The tests earned the lead. The pass-or-fail certificate added nothing.</p>
+          <p>Where a test costs much less than practice, a system that spends part of its budget on testing its tools solves deeper problems at equal compute. The first version claimed this at any price. It failed: checked tools only tied with plain success rates. The narrower version passed its first test, in one toy world. The tests earned the lead. The pass-or-fail certificate added nothing and has left the design.</p>
           <p class="kill"><b>What kills it:</b> where a test costs a third of an average stray or less, the testing system does not beat plain success rates on tasks of six to eight steps.</p>
         </div>
       </div>
@@ -484,7 +484,7 @@
       <li class="done"><span class="when">Month 0 · done</span><b>Maze pilot and rerun</b><p>H2 supported in this one maze, from a cold start. Gate and operators falsified as built.</p></li>
       <li class="done"><span class="when">27 December · done</span><b>Second test: gate and operators</b><p>The gate beat no gate, and checked operators beat unchecked ones. Both lost to simpler rules.</p></li>
       <li class="now"><span class="when">Now</span><b>The $100 week</b><p>Three models compete to build checked tools that hold at unseen depth.</p></li>
-      <li><span class="when">Month 3 · mid-term exam</span><b>Version 2: key-door worlds</b><p>Pass only if certified-only composition beats all-fragment composition, a library-learning baseline and plain success rates at depth 6 and above, and the gate beats both no gate on budget overruns and a plain fuel light on reward. Fail either and that part leaves the design. We raised these marks after the second test. Both parts beat their absence there, and both lost to the simpler rule.</p></li>
+      <li><span class="when">Month 3 · mid-term exam</span><b>Version 2: key-door worlds</b><p>Pass only if composition from tested tools beats all-fragment composition, a library-learning baseline and plain success rates at depth 6 and above, and the gate beats both no gate on budget overruns and a plain fuel light on reward. Fail either and that part leaves the design. We raised these marks after the second test. Both parts beat their absence there, and both lost to the simpler rule.</p></li>
       <li><span class="when">Month 9 · final exam</span><b>The tasks where stitching was diagnosed</b><p>Faith and Fate's multiplication and dynamic-programming splits. Pass only if accuracy decays more slowly with depth than every compute-matched baseline.</p></li>
     </ol>
   </div>
@@ -508,6 +508,7 @@
         <tr><td>2026-12-28</td><td>Fourth test, pass marks written first, 800 new seeds. H1 failed. Checked tools beat unchecked ones and only tied with plain success rates, in a world that left room to win. The best checked agent hardly checked. H1 is now narrower and untested: testing pays where a test costs much less than practice. <a href="https://github.com/charlesfinney/ithaka/tree/main/claims/evidence/reach-test">Raw data and code</a>.</td></tr>
         <tr><td>2026-12-28</td><td>Fifth test, pass marks written first, 800 new seeds. Testing tools pays where tests are cheap: H1 passed in one toy world, 5.1 ± 1.0 points ahead of plain success rates. The pass-or-fail certificate failed. Counting the results of the same kind of tests did as well or better. <a href="https://github.com/charlesfinney/ithaka/tree/main/claims/evidence/decisive-test">Raw data and code</a>.</td></tr>
         <tr><td>2026-12-28</td><td>Sixth test, pass marks written first, 2,000 new worlds that never run out of new tasks. Straying by learning progress failed. It lost to random straying among recent skills by 1.0 ± 0.3 points and to planning ahead by 3.4 ± 0.4. The first set of self-tuning signals (dopamine, stress, noradrenaline, serotonin) failed too: no better than fixed settings. Neither test used a language model, so that question stays open. <a href="https://github.com/charlesfinney/ithaka/tree/main/claims/evidence/open-ended-test">Raw data and code</a>.</td></tr>
+        <tr><td>2026-12-28</td><td>The certificate has left the design, and with it the three trust tiers. Every tool now carries a plain trial record: how it was built, how often it was tried and how often it worked. The month-3 exam now asks for tested tools instead of certified ones.</td></tr>
       </tbody>
     </table>
   </div>
