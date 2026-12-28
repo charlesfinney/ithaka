@@ -15,7 +15,7 @@ Updated 28 December 2026. We add every result here, failures too. Practice numbe
 
 | Test | Status | What we see |
 |---|---|---|
-| **The alarm (noradrenaline)** | In practice | Does it help a model recover when a tool breaks? The first practice round was invalid: our wording made the model leave tools that worked, so no rule could win. We changed the wording and practise again. |
+| **The alarm (noradrenaline)** | Rules public, not run yet | Does it help a small model let go of a broken tool? The rules were public before the scored run. The limit: we chose a model that clings to a broken tool (Qwen3, 1.7 billion weights). In practice, a larger one searched well by itself and left no room to win. [Rules and pass marks](https://charlesfinney.github.io/ithaka/claims/#ithaka-014) |
 | **Dopamine** | Scored run under way | Does learning from surprise help a model improve after release? In practice, dopamine with replay of old cases got 88% of made-up patients right, the best rival 81%. On bank messages, dopamine alone only tied with plain reward. [Rules and code](https://github.com/charlesfinney/ithaka/pull/35) |
 | **Serotonin** | Scored run under way | Does patience that sets itself solve more coding jobs with the same number of tokens? [Rules and code](https://github.com/charlesfinney/ithaka/pull/34) |
 | **Late truth** | Passed, with a catch | A model stores its own guesses, and the world later confirms or deletes them. That beat waiting for confirmed cases by 3.4 points [1.6, 5.2] and trusting its own judgement by 4.0 [2.9, 5.2]. The catch: the lead over waiting reversed in the last quarter. One small model, 1,764 made-up patients. [Files and raw data](language-model/late-truth) |
@@ -46,14 +46,14 @@ How we came to this, as a conversation and an unfinished poem: [At Sardanapalus'
 
 ## The first test: a tool breaks
 
-A small language model can choose between a few tools. One of them works best. Then, without notice, that changes, and another tool becomes the good one. All the model sees is a log of its last calls.
+A small language model can choose between four tools. One of them works best. Then, without notice, that changes, and another tool becomes the good one. All the model sees is a log of its last calls.
 
-The alarm rises when the model starts to fail at work it usually does well. It then raises the model's temperature, the setting that decides how boldly it chooses. We publish the exact formula with the rules. It has to beat the best fixed temperature twice:
+The alarm rises when the model starts to fail at work it usually does well. It then raises the model's temperature, the setting that decides how boldly it chooses. The formula is in the [public rules](https://charlesfinney.github.io/ithaka/claims/#ithaka-014). It has to beat the best fixed temperature twice:
 
 1. **Recover faster.** After the break, the model needs fewer calls to get back on its feet.
 2. **Succeed for less.** The model succeeds more often for what it spends.
 
-**If it misses one, all four signals leave Ithaka, dopamine included. Only the test harness stays.** The rival is tuned beforehand and gets the same compute and the same random seeds. The exact rules go on the [claims page](https://charlesfinney.github.io/ithaka/claims/) before the scored run.
+**If it misses one, all four signals leave Ithaka, dopamine included. Only the test harness stays.** The test covers only a small model that clings to a broken tool. A pass would not show that larger models need the signal. The rival is tuned beforehand and gets the same compute and the same luck, and the signal must also beat the fixed temperature that turns out best in the scored run. A tie counts as a miss. The exact rules are on the [claims page](https://charlesfinney.github.io/ithaka/claims/#ithaka-014).
 
 Dopamine and serotonin are in their scored runs, on small, free models. Stress and sleep (replaying old lessons) are paused. A winner has to win again on fresh data before it counts. If the alarm passes, all signals get a test together.
 
@@ -90,6 +90,7 @@ We still build on five ideas: reward learning, not surprise (Schmidhuber); stepp
 | 2026-12-28 | New approach. The signals now work inside language models, one job each. Noradrenaline joins them here as "the alarm". Dopamine used to reward learning; now it sets how strongly a lesson changes the model. If the alarm fails its first test, all four signals leave Ithaka. The mazes, the three hypotheses and the plan for the $100 week moved to [the first design](first-design/README.md), unchanged. |
 | 2026-12-28 | Two results from language models. Late truth passed: letting the world confirm or delete a model's own guesses beat waiting by 3.4 points [1.6, 5.2], but the lead reversed in the last quarter. A trust record for each field failed: it did 1.6 points worse than asking the model twice. Rules written first, not published first. [Late truth](language-model/late-truth), [trust record](language-model/trust-probe). |
 | 2026-12-28 | Nine more brain mechanisms. We took nine mechanisms from a neurobiology textbook and gave each one change in the learner. Eight failed. One held on fresh data, lateral inhibition: when an answer proves right, its competitors get pushed down. It beat the plain dopamine learner by 3.2 points [2.6, 3.8] on made-up patients and 2.6 [2.2, 3.0] on bank messages. The catch: standard training already does this, and on patients it only tied with the strongest rival, a standard method called LinUCB. The bank comparison with LinUCB is unfinished. [Files and raw data](language-model/mechanism-hunt). |
+| 2026-12-28 | The rules of the alarm's test are public, before the scored run. Two earlier designs were dropped in practice, because they left no room to win. The test now covers only a small model that clings to a broken tool. [Rules and pass marks](https://charlesfinney.github.io/ithaka/claims/#ithaka-014). |
 
 Every result goes here, failures too.
 
