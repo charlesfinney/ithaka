@@ -41,10 +41,10 @@ Does it still collapse with depth?
 
 Transformers mostly solve multi-step problems by recalling and stitching together pieces of solutions they have already seen. Dziri et al. (2023, *Faith and Fate*) call this linearized subgraph matching. Accuracy falls off exponentially as problems get deeper.
 
-That proof rests on two assumptions: every step has a fixed chance of failing, and errors almost never get caught. Ithaka attacks both.
+Two numbers set how fast it falls: how often a step fails, and how often an error gets caught. Ithaka works on both. Neither change escapes the proof: while any error remains, accuracy still falls with depth, but more slowly.
 
-- **Checked tools** push per-step error toward zero. A tool joins the library only after it passes a certificate, a coverage test run on data it has not seen.
-- **Coming home early** raises the chance of catching an error. When the certified prediction interval gets wide, the system stops straying and returns before the error compounds.
+- **Checked tools** lower the error per step. A tool joins the library only after it passes a certificate, a coverage test run on data it has not seen.
+- **Coming home early** should raise the chance of catching an error. We have not shown this yet. When the certified prediction interval gets wide, the system stops straying and returns before the error compounds.
 
 The width of that interval is what we call *diffusivity*. It prices every input against one compute budget: narrow means use a tool you trust (Nostos, homing), moderate means fund a stray (Planetes), extreme means stop.
 
@@ -108,7 +108,7 @@ Funded by $100 of inference credit on [Lyber](https://lyber.ai), from Dr. J's gi
 | 2026-12-27 | Second test, pass marks written first, 200 new seeds per part. The gate beat no gate and lost to a fuel light. Certified operators beat unchecked ones and lost to plain success rates. A penalty on familiar ideas had no measurable effect. An agent that never strayed beat gated Planetes. |
 | 2026-12-28 | [What we know, what broke](https://charlesfinney.github.io/ithaka/claims/): eight claims, each with its limits, its best rival and what would prove it wrong. The raw data and code of both maze tests are now in [claims/evidence](claims/evidence). |
 | 2026-12-28 | Third test, pass marks written first, 200 new seeds. Ranking strays by expected reuse failed. It tied with learning progress alone and lost to a plain count of which tools appear in the plans at hand. With no early sight of future tasks it fell far behind. Raw data and code: [claims/evidence/interest-test](claims/evidence/interest-test). |
-| 2026-12-28 | Correction: H1 used to promise tools that combine without the exponential decay. That was wrong. Certification can slow the decay with depth, not end it. What kills H1 is unchanged. |
+| 2026-12-28 | Correction: H1 used to promise tools that combine without the exponential decay. That was wrong. Certification can slow the decay with depth, not end it. We also said the proof behind it assumes that errors never get caught. It allows for some that do. What kills H1 is unchanged. |
 
 Every result goes here, failures too.
 

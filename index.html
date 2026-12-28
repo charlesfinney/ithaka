@@ -314,18 +314,18 @@
       <p class="kicker">Why it should collapse</p>
       <h2>Transformers stitch. Stitching breaks with depth.</h2>
       <p>Transformers mostly solve multi-step problems by recalling and stitching together pieces of solutions they have already seen. Dziri et al. (2023, <a href="https://arxiv.org/abs/2305.18654"><em>Faith and Fate</em></a>) call this linearized subgraph matching. Accuracy falls off exponentially as problems get deeper.</p>
-      <p>Their proof rests on two assumptions. Ithaka attacks both.</p>
+      <p>Two numbers set how fast accuracy falls. Ithaka works on both. Neither change escapes the proof: while any error remains, accuracy still falls with depth, but more slowly.</p>
     </div>
     <div class="cards">
       <div class="card">
-        <span class="tag">Assumption 1</span>
-        <h3>Every step can fail.</h3>
-        <p><strong>The attack: checked tools.</strong> A tool joins the library only after it passes a certificate, a coverage test on data it has not seen. Certified tools push per-step error toward zero.</p>
+        <span class="tag">Number 1</span>
+        <h3>How often a step fails.</h3>
+        <p><strong>The lever: checked tools.</strong> A tool joins the library only after it passes a certificate, a coverage test on data it has not seen. Certified tools lower the error per step.</p>
       </div>
       <div class="card">
-        <span class="tag">Assumption 2</span>
-        <h3>Errors never get caught.</h3>
-        <p><strong>The attack: coming home early.</strong> When uncertainty spikes, the system stops straying and returns before an error compounds. That raises the chance of recovery.</p>
+        <span class="tag">Number 2</span>
+        <h3>How often an error gets caught.</h3>
+        <p><strong>The lever: coming home early.</strong> When uncertainty spikes, the system stops straying and returns before an error compounds. That should raise the chance of recovery. We have not shown this yet.</p>
       </div>
     </div>
   </div>
@@ -504,7 +504,7 @@
         <tr><td>2026-12-27</td><td>Limit found on the maze result: the 46-episode lead needs a cold start. After 30 free practice episodes for every agent, Planetes recovered more slowly than random exploration. Checked after the fact, on 200 new seeds.</td></tr>
         <tr><td>2026-12-27</td><td>Second test, pass marks written first, 200 new seeds per part. The gate beat no gate and lost to a fuel light. Certified operators beat unchecked ones and lost to plain success rates. A penalty on familiar ideas had no measurable effect. An agent that never strayed beat gated Planetes.</td></tr>
         <tr><td>2026-12-28</td><td>Third test, pass marks written first, 200 new seeds. Ranking strays by expected reuse failed. It tied with learning progress alone and lost to a plain count of which tools appear in the plans at hand. With no early sight of future tasks it fell far behind. <a href="https://github.com/charlesfinney/ithaka/tree/main/claims/evidence/interest-test">Raw data and code</a>.</td></tr>
-        <tr><td>2026-12-28</td><td>Correction: H1 used to promise tools that combine without the exponential decay. That was wrong. Certification can slow the decay with depth, not end it. What kills H1 is unchanged.</td></tr>
+        <tr><td>2026-12-28</td><td>Correction: H1 used to promise tools that combine without the exponential decay. That was wrong. Certification can slow the decay with depth, not end it. We also said the proof behind it assumes that errors never get caught. It allows for some that do. What kills H1 is unchanged.</td></tr>
       </tbody>
     </table>
   </div>
