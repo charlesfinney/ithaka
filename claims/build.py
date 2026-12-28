@@ -148,7 +148,7 @@ def page():
 <a class="back" href="../">← Ithaka</a>
 <main>
 <h1>What we know, what broke</h1>
-<p class="lede">We are building a machine that wants to know: dopamine to explore, serotonin for patience, stress to know when to stop. A dream that size has to survive its own tests. These are the {word} bets it rests on, and how each one stands today.</p>
+<p class="lede">We are building a machine that wants to know: dopamine to learn, an alarm to try something new, serotonin for patience, stress to know when to stop. A dream that size has to survive its own tests. These are the {word} bets it rests on, and how each one stands today.</p>
 <p class="plain">The signals are analogies in math, not claims about the brain. Nobody outside the project has repeated {'any of these results yet' if not outside else f'more than {outside} of these results yet'}, so read every result as “tested by us”.</p>
 <ul class="tally">{tally}</ul>
 
