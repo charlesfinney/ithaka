@@ -1,6 +1,6 @@
 # Ithaka: a machine that wants to know. AI with dopamine, serotonin and stress signals
 
-> Open research by Charles Finney and Nathanael J. Bocker (Orbis Tertius Neolab). Ithaka gives AI three signals modelled on the chemistry of a mind: dopamine to explore, serotonin for patience, stress to know when to stop. It is math, not biology. Ithaka tests whether a model that lives on a fixed compute budget, strays to find new tools, keeps only tools that pass a certification check, and composes them, can avoid the exponential accuracy decay with problem depth that Dziri et al. (2023, Faith and Fate) describe as linearized subgraph matching.
+> Open research by Charles Finney and Nathanael J. Bocker (Orbis Tertius Neolab). Ithaka gives AI three signals modelled on the chemistry of a mind: dopamine to explore, serotonin for patience, stress to know when to stop. It is math, not biology. Ithaka tests whether a model that lives on a fixed compute budget, strays to find new tools, keeps only tools that pass a certification check, and composes them, can solve deeper problems at equal compute. Dziri et al. (2023, Faith and Fate) show accuracy falling exponentially with problem depth. Ithaka aims to slow that decay, not to end it.
 
 ## The idea
 
@@ -28,7 +28,7 @@ These are design analogies, not biological claims. Status: from a cold start, st
 ## Hypotheses
 
 - H0: a measured compute budget priced by diffusivity is a sufficient stopping rule for exploration.
-- H1: budgeted straying plus certification lets a system compose tools on held-out depth without exponential decay. Refuted if accuracy decays at the same rate with and without certification.
+- H1: at equal compute, a system that builds with certified tools solves deeper problems than the same system without certificates. Certification slows the decay with depth; it does not end it. Refuted if accuracy decays at the same rate with and without certification.
 - H2: straying that costs performance before an environmental shift shortens recovery after it. Supported from a cold start in one small maze by a rerun on 80 new seeds; not supported there once every agent has practised first.
 
 ## Maze results (15x15 maze, wall added at episode 150 of 300; 20-seed pilot, then 80 new seeds)

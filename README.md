@@ -51,7 +51,7 @@ The width of that interval is what we call *diffusivity*. It prices every input 
 ## Hypotheses
 
 - **H0: the budget is a stopping rule.** A measured compute budget, priced by certified diffusivity, ends strays that stop paying and avoids noise traps without hand-tuned thresholds.
-- **H1: exit from subgraph matching.** Budgeted straying plus certification lets a system compose tools on held-out depth without the exponential decay.
+- **H1: deeper reach.** At equal compute, a system that builds with certified tools solves deeper problems than the same system without certificates. Certification slows the decay with depth. It does not end it.
 - **H2: bet-hedging.** Straying that looks wasteful before the world changes holds a foothold after it.
 
 ## What we already know: one small maze, run twice
@@ -108,6 +108,7 @@ Funded by $100 of inference credit on [Lyber](https://lyber.ai), from Dr. J's gi
 | 2026-12-27 | Second test, pass marks written first, 200 new seeds per part. The gate beat no gate and lost to a fuel light. Certified operators beat unchecked ones and lost to plain success rates. A penalty on familiar ideas had no measurable effect. An agent that never strayed beat gated Planetes. |
 | 2026-12-28 | [What we know, what broke](https://charlesfinney.github.io/ithaka/claims/): eight claims, each with its limits, its best rival and what would prove it wrong. The raw data and code of both maze tests are now in [claims/evidence](claims/evidence). |
 | 2026-12-28 | Third test, pass marks written first, 200 new seeds. Ranking strays by expected reuse failed. It tied with learning progress alone and lost to a plain count of which tools appear in the plans at hand. With no early sight of future tasks it fell far behind. Raw data and code: [claims/evidence/interest-test](claims/evidence/interest-test). |
+| 2026-12-28 | Correction: H1 used to promise tools that combine without the exponential decay. That was wrong. Certification can slow the decay with depth, not end it. What kills H1 is unchanged. |
 
 Every result goes here, failures too.
 
