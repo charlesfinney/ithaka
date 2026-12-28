@@ -17,3 +17,14 @@ average rate=1e-3 explore=.3 temp=3 | after100 0.553 quarters [0.509, 0.566, 0.5
 dopamine rate=1e-3 explore=.5 temp=3 | after100 0.507 quarters [0.486, 0.491, 0.531, 0.509] greedy 0.515 exp 0.5 conf 0.65 s 0.75
 average rate=3e-4 explore=.5 | after100 0.503 quarters [0.469, 0.503, 0.514, 0.491] greedy 0.51 exp 0.5 conf 0.86 s 0.94
 average rate=3e-3 explore=.3 temp=3 | after100 0.54 quarters [0.469, 0.526, 0.549, 0.549] greedy 0.548 exp 0.52 conf 0.67 s 0.94
+# second order (o=1), 700 cases
+dopamine rate=1e-3 explore=.3 temp=3 o=1 | after100 0.532 quarters [0.331, 0.509, 0.497, 0.68] greedy 0.535 exp 0.51 conf 0.74 s 0.81
+reward0.1 rate=3e-3 explore=.3 temp=3 | after100 0.472 quarters [0.457, 0.48, 0.474, 0.463] greedy 0.478 exp 0.47 conf 0.79 s 0.82
+dopamine rate=3e-4 explore=.5 o=1 | after100 0.507 quarters [0.4, 0.537, 0.451, 0.571] greedy 0.503 exp 0.49 conf 0.85 s 0.85
+average rate=3e-4 explore=.5 o=1 | after100 0.5 quarters [0.371, 0.52, 0.434, 0.611] greedy 0.513 exp 0.49 conf 0.84 s 0.75
+dopamine rate=3e-3 explore=.3 temp=3 o=1 | after100 0.515 quarters [0.366, 0.463, 0.514, 0.623] greedy 0.52 exp 0.49 conf 0.71 s 0.83
+average rate=1e-3 explore=.3 temp=3 o=1 | after100 0.527 quarters [0.423, 0.463, 0.486, 0.663] greedy 0.538 exp 0.51 conf 0.66 s 0.79
+reward0 rate=3e-4 explore=.5 o=1 | after100 0.51 quarters [0.377, 0.543, 0.463, 0.589] greedy 0.515 exp 0.5 conf 0.87 s 0.49
+average rate=3e-3 explore=.3 temp=3 o=1 | after100 0.505 quarters [0.303, 0.469, 0.491, 0.634] greedy 0.505 exp 0.48 conf 0.69 s 0.76
+reward0.1 rate=1e-3 explore=.3 temp=3 o=1 | after100 0.502 quarters [0.349, 0.497, 0.469, 0.606] greedy 0.508 exp 0.48 conf 0.72 s 0.75
+reward0.1 rate=3e-3 explore=.3 temp=3 o=1 | after100 0.537 quarters [0.394, 0.526, 0.531, 0.606] greedy 0.535 exp 0.52 conf 0.82 s 0.74

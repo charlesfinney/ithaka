@@ -61,3 +61,6 @@ One scored run. No setting changes after it. Every learner and every rule is rep
 - The test files were seen before by us in one way: the untouched model's score on the patients (42%).
 - The same patients served in our earlier late truth test, with another method.
 - Prediction errors in machine learning are not new: LinUCB and the policy gradients that train commercial models use relatives of it. New would only be the measured comparison inside a language model that keeps learning after release, and we have not searched the whole field.
+
+## Added before version A ran (version B was already scored)
+Version A settings, chosen by the mean of two practice orders of 700 cases, three settings per signal: dopamine 52.0% (rate 0.0003), reward 51.4% (rate 0.0003, no penalty), average 54.0% (rate 0.001, softened choice). Untouched model 41.7% on the first order. So we expect A1 to pass and A2 to fail. Nothing else changed.

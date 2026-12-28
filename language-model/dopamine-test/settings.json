@@ -159,5 +159,24 @@
    }
   }
  },
- "A": {}
+ "A": {
+  "dopamine": {
+   "signal": "dopamine",
+   "rate": 0.0003,
+   "explore": 0.5,
+   "temp": 1.0
+  },
+  "reward": {
+   "signal": "reward0",
+   "rate": 0.0003,
+   "explore": 0.5,
+   "temp": 1.0
+  },
+  "average": {
+   "signal": "average",
+   "rate": 0.001,
+   "explore": 0.3,
+   "temp": 3.0
+  }
+ }
 }
