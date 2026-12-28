@@ -1,9 +1,13 @@
 # Learning in a language model
 
-Three small tests of ideas from neurobiology inside or around an open language model. All free to run on four CPU cores. Failures stay here too.
+Free tests of ideas from neurobiology on an open language model. Most run on four CPU cores. Failures stay here too.
 
-| Test | Question | Status |
+| Test | Question | Outcome |
 |---|---|---|
-| [dopamine-test](dopamine-test) | Does reward minus expected reward make a model learn better from right-or-wrong feedback? | Rules fixed and published before the scored run |
+| [dopamine-test](dopamine-test) | Does reward minus expected reward teach a finished model from right-or-wrong feedback? | It learns, and replay of old cases ("sleep") lifts it further. Six of nine rules passed. A harder-tuned engineering rival still wins |
+| [late-truth](late-truth) | Does outside truth that arrives late improve what a model learns from its own answers? | Passed both marks, but the lead over simply waiting shrank and then reversed |
+| [trust-probe](trust-probe) | When should you trust a model's verdict? | Two of three marks failed. The model's own signal worked, a record of past results did not beat it |
+| [mechanism-hunt](mechanism-hunt) | Which untried brain mechanisms help? | Nine tried, one confirmed: lateral inhibition |
+| [serotonin-patience](../serotonin-patience) | Does a patience signal help? | Missed its pass mark |
 
-These are computational analogies, not claims about biology. This work is separate from the Ithaka claims list.
+These are computational analogies, not claims about biology.
