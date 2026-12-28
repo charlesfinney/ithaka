@@ -41,6 +41,8 @@ Today's AI waits for a prompt. Ithaka is built to want to know. We take four sig
 
 Charles had been working on the dopamine and stress idea in a private notebook for almost a year. In December 2026, [a video by "16 times the detail"](https://www.youtube.com/watch?v=bHYUdRmY5xk) laid out a closely related idea in public, and it prompted him to publish this work. We are glad to credit it.
 
+How we came to this, as a conversation and an unfinished poem: [At Sardanapalus's Table](https://charlesfinney.github.io/ithaka/salt/).
+
 ## The first test: a tool breaks
 
 A small language model can choose between a few tools. One of them works best. Then, without notice, that changes, and another tool becomes the good one. All the model sees is a log of its last calls.
