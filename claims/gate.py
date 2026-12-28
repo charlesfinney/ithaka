@@ -91,7 +91,8 @@ def compute(check):
         mean = statistics.fmean(d)
         half = student_t(check["level"] / 100, len(d) - 1) * statistics.stdev(d) / math.sqrt(len(d))
         good = mean if check["better"] == "up" else -mean
-        return [mean, half], "win" if good > half else "loss" if good < -half else "tie"
+        times = check.get("times", 1)
+        return [mean * times, half * times], "win" if good > half else "loss" if good < -half else "tie"
     if kind == "mean":
         return [statistics.fmean(side(rows(check["files"]), check["a"]).values()) * check.get("times", 1)], None
     if kind == "count":

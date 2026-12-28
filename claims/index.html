@@ -66,11 +66,11 @@
 <a class="back" href="../">← Ithaka</a>
 <main>
 <h1>What we know, what broke</h1>
-<p class="lede">We are building a machine that wants to know: dopamine to explore, serotonin for patience, stress to know when to stop. A dream that size has to survive its own tests. These are the eight bets it rests on, and how each one stands today.</p>
+<p class="lede">We are building a machine that wants to know: dopamine to explore, serotonin for patience, stress to know when to stop. A dream that size has to survive its own tests. These are the nine bets it rests on, and how each one stands today.</p>
 <p class="plain">The signals are analogies in math, not claims about the brain. Nobody outside the project has repeated any of these results yet, so read every result as “tested by us”.</p>
-<ul class="tally"><li class="held"><b>2</b>held up</li><li class="beaten"><b>2</b>work, but lose to a simpler rule</li><li class="no-gain"><b>2</b>showed no gain</li><li class="broke"><b>1</b>failed</li><li class="open"><b>1</b>still open</li></ul>
+<ul class="tally"><li class="held"><b>2</b>held up</li><li class="beaten"><b>2</b>work, but lose to a simpler rule</li><li class="no-gain"><b>2</b>showed no gain</li><li class="broke"><b>2</b>failed</li><li class="open"><b>1</b>still open</li></ul>
 
-<h2>The eight bets</h2>
+<h2>The nine bets</h2>
 <article class="claim" id="ithaka-001">
   <p class="mark held">Held up</p>
   <h3>When the world changes, an AI that strayed beforehand finds a new way sooner.</h3>
@@ -155,6 +155,18 @@
   <details><summary>Evidence: 2 files</summary><ul><li><a href="https://github.com/charlesfinney/ithaka/blob/main/claims/evidence/gate-operator-test/raw/gate-0.jsonl">gate-operator-test/raw/gate-0.jsonl</a></li><li><a href="https://github.com/charlesfinney/ithaka/blob/main/claims/evidence/gate-operator-test/raw/gate-1.jsonl">gate-operator-test/raw/gate-1.jsonl</a></li></ul></details>
   <p class="meta">Tested by us · since 27 December 2026 · <a href="#ithaka-007">ithaka-007</a></p>
 </article>
+<article class="claim" id="ithaka-009">
+  <p class="mark broke">Failed</p>
+  <h3>Exploring what you expect to use again beats exploring what teaches you most.</h3>
+  <p class="result">It did not. In a workshop world with 200 fresh runs, an agent that forecast which tools it would need again solved 81.8% of the tasks of six to eight steps. An agent that simply followed what taught it most solved 81.7%. The gap, 0.1 ± 1.2 points, is a tie.</p>
+  <dl>
+    <div><dt>Where it stops</dt><dd>One toy world, written by us, and one simple forecast. Practice runs already pointed to this failure. With no early sight of future tasks, the forecast fell 14.7 ± 2.0 points behind, even with part of its budget set aside for learning. A perfect forecast would have won by 4.8 ± 1.1 points, so the test left room to win.</dd></div>
+    <div><dt>Best rival</dt><dd>Counting how often each kind of tool appears in the plans at hand. That plain count beat the forecast by 2.1 ± 1.0 points.</dd></div>
+    <div><dt>What would prove it wrong</dt><dd>Already failed as tested. It comes back only if a forecast of reuse beats both learning alone and the plain count in a new world, with the pass mark written first.</dd></div>
+  </dl>
+  <details><summary>Evidence: 1 file</summary><ul><li><a href="https://github.com/charlesfinney/ithaka/blob/main/claims/evidence/interest-test/raw/scored.jsonl">interest-test/raw/scored.jsonl</a></li></ul></details>
+  <p class="meta">Tested by us · since 28 December 2026 · <a href="#ithaka-009">ithaka-009</a></p>
+</article>
 <article class="claim" id="ithaka-008">
   <p class="mark open">Not tested yet</p>
   <h3>An AI that joins its own checked tools can solve problems deeper than any it was shown.</h3>
@@ -167,7 +179,7 @@
   <details><summary>Evidence: 3 files</summary><ul><li><a href="https://github.com/charlesfinney/ithaka/blob/main/dopamine-hacking/code/runs/20261225-165652-ask-the-river.jsonl">runs/20261225-165652-ask-the-river.jsonl</a></li><li><a href="https://github.com/charlesfinney/ithaka/blob/main/claims/evidence/gate-operator-test/raw/ops-0.jsonl">gate-operator-test/raw/ops-0.jsonl</a></li><li><a href="https://github.com/charlesfinney/ithaka/blob/main/claims/evidence/gate-operator-test/raw/ops-1.jsonl">gate-operator-test/raw/ops-1.jsonl</a></li></ul></details>
   <p class="meta">Waiting for a test · since 20 December 2026 · <a href="#ithaka-008">ithaka-008</a></p>
 </article>
-<p class="plain" style="margin-top:24px">Ranges are 95% confidence intervals in ithaka-001, ithaka-006 and 99% in ithaka-003, ithaka-004, ithaka-007. One small test is not on the list: a penalty on familiar ideas had no measurable effect. The <a href="https://github.com/charlesfinney/ithaka#the-second-test-a-budget-that-can-run-dry-and-doors-that-change">README</a> has the numbers.</p>
+<p class="plain" style="margin-top:24px">Ranges are 95% confidence intervals in ithaka-001, ithaka-006 and 99% in ithaka-003, ithaka-004, ithaka-007, ithaka-009. One small test is not on the list: a penalty on familiar ideas had no measurable effect. The <a href="https://github.com/charlesfinney/ithaka#the-second-test-a-budget-that-can-run-dry-and-doors-that-change">README</a> has the numbers.</p>
 
 <h2>Break one of these</h2>
 <p class="plain">Take a claim, run our code or write your own, and send us what you find in an <a href="https://github.com/charlesfinney/ithaka/issues">issue</a>. If your result holds, your name goes on the claim, whichever way it falls. Charles Finney, Nathanael J. Bocker and the AI that wrote much of the code don't count as outsiders.</p>
@@ -179,8 +191,8 @@ python claims/gate.py</pre>
 
 <h2>Editions</h2>
 <p class="plain">A change to any claim makes a new numbered edition. Old editions never change, so you can cite one and it will still say the same thing next year.</p>
-<p class="plain"><b>Cite this one:</b> Finney, C. and Bocker, N. J. (2026). Ithaka: what we know, what broke. Edition 2, 28 December 2026. <span style="overflow-wrap:anywhere">https://charlesfinney.github.io/ithaka/claims/editions/2.json</span></p>
-<ul class="editions"><li><b><a href="editions/2.json">Edition 2</a>, 28 December 2026</b><p>Two stricter exits: the stress gate and the certificate leave the design if a simpler rule beats them again in the next test. No result changed.</p><ul><li>ithaka-003 reworded or given new evidence, same standing.</li><li>ithaka-004 reworded or given new evidence, same standing.</li></ul></li><li><b><a href="editions/1.json">Edition 1</a>, 28 December 2026</b><p>The first edition: eight bets from the white paper and the live runs, losses included.</p></li></ul>
+<p class="plain"><b>Cite this one:</b> Finney, C. and Bocker, N. J. (2026). Ithaka: what we know, what broke. Edition 3, 28 December 2026. <span style="overflow-wrap:anywhere">https://charlesfinney.github.io/ithaka/claims/editions/3.json</span></p>
+<ul class="editions"><li><b><a href="editions/3.json">Edition 3</a>, 28 December 2026</b><p>Claim nine added, and it failed: exploring what you expect to use again did not beat exploring what teaches you most. No earlier result changed.</p><ul><li>ithaka-009 added: failed.</li></ul></li><li><b><a href="editions/2.json">Edition 2</a>, 28 December 2026</b><p>Two stricter exits: the stress gate and the certificate leave the design if a simpler rule beats them again in the next test. No result changed.</p><ul><li>ithaka-003 reworded or given new evidence, same standing.</li><li>ithaka-004 reworded or given new evidence, same standing.</li></ul></li><li><b><a href="editions/1.json">Edition 1</a>, 28 December 2026</b><p>The first edition: eight bets from the white paper and the live runs, losses included.</p></li></ul>
 </main>
 <footer><span>Ithaka · Charles Finney &amp; Nathanael J. Bocker · Orbis Tertius Neolab</span><span><a href="https://github.com/charlesfinney/ithaka">GitHub</a> · <a href="../legal.html">Impressum &amp; privacy</a></span></footer>
 </div>

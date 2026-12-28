@@ -10,5 +10,11 @@
   "date": "2026-12-28",
   "note": "Two stricter exits: the stress gate and the certificate leave the design if a simpler rule beats them again in the next test. No result changed.",
   "sha256": "c18bd8159a4a42e1475f4f8189d64555663433f9ed42673e44f5e3e269924ab8"
+ },
+ {
+  "edition": 3,
+  "date": "2026-12-28",
+  "note": "Claim nine added, and it failed: exploring what you expect to use again did not beat exploring what teaches you most. No earlier result changed.",
+  "sha256": "a0fbca6cf853d5bd623abca8a1ec097304b11204b0727ad101055b204cfaffc7"
  }
 ]
