@@ -1,12 +1,12 @@
 # How to help
 
-We are building a machine that wants to know: dopamine to explore, serotonin for patience, stress to know when to stop. It's math, not biology, and much of it is still unproven. That is where you come in. You don't need to join anything. Pick one job, or tell us why a job is wrong.
+We are building a machine that wants to know: dopamine to learn, an alarm to try something new, serotonin for patience, stress to know when to stop. It's math, not biology, and much of it is still unproven. That is where you come in. You don't need to join anything. Pick one job, or tell us why a job is wrong.
 
 ## Three small jobs
 
 ### 1. Find a home for our failures
 
-Our failed experiments sit in a table in the [README](README.md#what-we-already-know-one-small-maze-run-twice). They deserve better. We want each one to live in the repo, with its claim, its result and the argument about it, so they travel with every clone.
+Our failed experiments sit in a table in the [first design](first-design/README.md#what-we-already-know-one-small-maze-run-twice). They deserve better. We want each one to live in the repo, with its claim, its result and the argument about it, so they travel with every clone.
 
 **Do this:** take one row marked "Falsified as built" and show us how you would store it. Plain files, git notes, and a forge that keeps discussions in the repo, such as [Haxy](https://github.com/xit-vcs/haxy), are all fair game.
 

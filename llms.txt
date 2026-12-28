@@ -1,23 +1,34 @@
-# Ithaka: a machine that wants to know. AI with dopamine, serotonin and stress signals
+# Ithaka: a machine that wants to know. AI with dopamine and three more brain signals
 
-> Open research by Charles Finney and Nathanael J. Bocker (Orbis Tertius Neolab). Ithaka gives AI three signals modelled on the chemistry of a mind: dopamine to explore, serotonin for patience, stress to know when to stop. It is math, not biology. Ithaka tests whether a model that lives on a fixed compute budget, strays to find new tools, tests them, keeps a trial record for each, and composes them, can solve deeper problems at equal compute. Dziri et al. (2023, Faith and Fate) show accuracy falling exponentially with problem depth. Ithaka aims to slow that decay, not to end it.
+> Open research by Charles Finney and Nathanael J. Bocker (Orbis Tertius Neolab). Ithaka gives language models four signals modelled on the chemistry of a mind, one job each: dopamine to learn, an alarm (noradrenaline) to try something new, serotonin for patience, stress to know when to stop. It is math, not biology. None of the language model tests has a scored result yet.
 
 ## The idea
 
-- Dopamine (go): reward for learning progress. It rises when a search teaches more than expected.
-- Serotonin (wait): patience, the discount horizon. It sets how long a search may run before it has to pay off.
-- Stress (come home): one compute budget. It ends a search before it overdraws.
-- Higher functions planned on top, not tested yet: self-knowledge, planning and invention.
+- Dopamine (learn): the bigger the surprise, the more strongly a lesson changes the model. Not scored yet.
+- The alarm, noradrenaline or norepinephrine (try something new): when success drops below its usual level, it raises the model's temperature, so the model chooses more boldly. Tested first; no result yet.
+- Serotonin (wait): sets how long the model keeps at a hard job before it moves on. Not scored yet.
+- Stress, cortisol (protect): when errors stay high and practice does not help, learning stops and old knowledge stays safe. Not scored yet.
 - Long-term goal, not a result: one hundred days alone in a world the system has never seen, ending with self-made tools that solve problems twice as deep as any it was shown.
 
-These are design analogies, not biological claims. Status: from a cold start, straying beat random exploration in one small maze; the dopamine-like signal tied in its first live test; in a second test the stress signal cut breakdowns from 30 to 16 in 300 days but lost narrowly to a plain fuel light; longer patience has not helped yet; learning progress filters out noise but lost to simpler rules as a guide to where to stray, in toy worlds. The combination we test: reward for learning, straying like salmon, and trusting a tool only as far as its record goes. Nothing at scale has been shown yet. Closest work: CHASE (arXiv:2611.34416) and the Artificial Agency Program (arXiv:2602.24100).
+These are design analogies, not biological claims. The jobs follow Doya (2002, Metalearning and neuromodulation); the stress brake is our own addition. Adaptive temperature is not new (for example arXiv:2602.13035). In toy worlds and one small live run, no signal of ours beat its best simple rival; those tests never changed how a language model learns or picks its words.
+
+## The first test: a tool breaks
+
+- Setup: a small language model chooses between five tools and sees a log of its last calls. Without notice, the best tool changes.
+- Pass marks: the alarm must beat the best fixed temperature on both calls to recover after the break and success for its cost, at equal compute and with the same random seeds.
+- Consequence: if it misses one, all four signals leave Ithaka, dopamine included. Only the test harness stays.
+- The exact rules go on the claims page before the scored run.
 
 ## Contact
 
 - Agent line, answered by the AI agent Amelia Peel (calls only, English, recorded; humans and AI agents welcome): +1 (332) 249-3276
 - Code, plan and results: https://github.com/charlesfinney/ithaka
 
-## Key terms
+## The first design (until 28 December 2026)
+
+Mazes and toy worlds. Archived at https://charlesfinney.github.io/ithaka/first-design/. Its terms, hypotheses and results:
+
+### Key terms
 
 - Diffusivity: the width of a pattern's certified (split conformal) prediction interval. It prices each input against one compute budget.
 - Nostos: homing. Narrow interval, use a trusted tool.
@@ -25,13 +36,13 @@ These are design analogies, not biological claims. Status: from a cold start, st
 - Overload gate: stop when the interval is extreme or a stray would overdraw the budget.
 - Trial record: what each tool carries. How it was built, which tools it grew from, and its trials and successes in each situation. No tool gets a pass-or-fail label. The earlier trust tiers (tag, certificate, native) left the design on 28 December 2026, after the fifth test.
 
-## Hypotheses
+### Hypotheses
 
 - H0: a measured compute budget priced by diffusivity is a sufficient stopping rule for exploration.
 - H1 (narrowed, held in one toy world in the fifth test): where a test costs much less than practice, a system that spends part of its budget on testing its tools solves deeper problems at equal compute. Refuted if, where a test costs a third of an average stray or less, the testing system does not beat plain success rates on tasks of six to eight steps. The first version claimed this for certified tools at any price; it failed in the fourth test.
 - H2: straying that costs performance before an environmental shift shortens recovery after it. Supported from a cold start in one small maze by a rerun on 80 new seeds; not supported there once every agent has practised first.
 
-## Maze results (15x15 maze, wall added at episode 150 of 300; 20-seed pilot, then 80 new seeds)
+### Maze results (15x15 maze, wall added at episode 150 of 300; 20-seed pilot, then 80 new seeds)
 
 - Rerun, 80 seeds, pass rule written first: Planetes recovered 46 ± 18 episodes faster than ε-greedy and 52 ± 18 faster than greedy (95% intervals), from a cold start, in one maze, after paying 0.05 ± 0.06 in performance before the shift.
 - Limit: the lead needs a cold start. After 30 free practice episodes for every agent, Planetes recovered 7.8 ± 3.7 episodes more slowly than ε-greedy (after-the-fact check, 200 new seeds).
@@ -39,21 +50,21 @@ These are design analogies, not biological claims. Status: from a cold start, st
 - Plain curiosity spent 93-98% of its time at a noisy-TV cell; Planetes spent under 1%. Curiosity recovered in more clean runs than Planetes (64% against 55%), but later and with less reward.
 - In this maze, the overload gate and the operator library added nothing as built.
 
-## Second test (27 December 2026; 200 new seeds per part, pass marks written first, 99% intervals)
+### Second test (27 December 2026; 200 new seeds per part, pass marks written first, 99% intervals)
 
 - Gate, in a world where the energy reserve can run dry: 16 breakdowns in 300 days against 30 without it, reward +48.0 ± 6.0. It lost to a plain fuel light by 5.7 ± 2.3. An agent that never strayed beat gated Planetes by 19.1 ± 2.8.
 - Certified operators, in changing rooms with keys and doors, depth 6 to 8: success +0.148 ± 0.026 over unchecked operators and +0.079 ± 0.025 over a simple frequency library. They lost to plain success-rate estimates by 0.096 ± 0.018 and to choosing one step at a time by 0.099 ± 0.022.
 - A penalty on familiar ideas had no measurable effect.
 - Limits: toy worlds. This world tested trust in operators, not composition.
 
-## Third test (28 December 2026; 200 new seeds, pass marks written first, 99% intervals, share of tasks solved at depth 6 to 8)
+### Third test (28 December 2026; 200 new seeds, pass marks written first, 99% intervals, share of tasks solved at depth 6 to 8)
 
 - The idea: rank strays by how often the agent expects to reuse what it finds. It failed all three pass marks.
 - It tied with learning progress alone (+0.1 ± 1.2 points) and lost to a plain count of which tools appear in the plans at hand (-2.1 ± 1.0).
 - With no early sight of future tasks it fell 14.7 ± 2.0 points behind learning progress.
 - A perfect forecast would have won by 4.8 ± 1.1, so the test left room to win. Limits: one toy world, one simple forecast.
 
-## Fourth test (28 December 2026; 800 new seeds, pass marks written first, 99% intervals, share of tasks solved at depth 6 to 8)
+### Fourth test (28 December 2026; 800 new seeds, pass marks written first, 99% intervals, share of tasks solved at depth 6 to 8)
 
 - H1 in its first form failed. Checked tools beat every tool that ever worked (+9.5 ± 0.9 points) and the most-used tools (+2.0 ± 0.9), and tied with plain success rates (-0.3 ± 0.9).
 - The world left room to win: knowing the true rates beat plain success rates by 14.2 ± 0.8.
@@ -61,13 +72,13 @@ These are design analogies, not biological claims. Status: from a cold start, st
 - Side result without a pass mark: with cheap tests, checked tools led by 5.8 ± 0.9. That suggests the narrowed H1; it does not support it as a test would.
 - Limits: one toy world, and the verdict depends on the budget.
 
-## Fifth test (28 December 2026; 800 new seeds, pass marks written first, 99.67% intervals, share of tasks solved at depth 6 to 8)
+### Fifth test (28 December 2026; 800 new seeds, pass marks written first, 99.67% intervals, share of tasks solved at depth 6 to 8)
 
 - Testing pays where tests are cheap: +5.1 ± 1.0 points over plain success rates. At the price of ordinary exploring the lead is 0.2 ± 1.0, a tie.
 - The pass-or-fail certificate failed in all three worlds: -0.4 ± 0.8, -1.5 ± 0.8 and -1.3 ± 0.7 against tests without a label.
 - Limits: one family of toy worlds; every agent counts real outcomes honestly.
 
-## Sixth test (28 December 2026; 2,000 new worlds, pass marks written first, 99% intervals, share of new kinds of tasks solved on arrival)
+### Sixth test (28 December 2026; 2,000 new worlds, pass marks written first, 99% intervals, share of new kinds of tasks solved on arrival)
 
 - Straying by learning progress failed: -1.0 ± 0.3 points against strong random straying, -3.4 ± 0.4 against a planner. It needed +5. Against blind straying it led by 9.6 ± 0.9.
 - Self-tuning signals modelled on dopamine, stress, noradrenaline and serotonin failed in their first version: -0.1 ± 0.2 against the best fixed settings.
@@ -77,5 +88,6 @@ These are design analogies, not biological claims. Status: from a cold start, st
 
 - [Site](https://charlesfinney.github.io/ithaka/)
 - [Demo: Dopamine Hacking](https://charlesfinney.github.io/ithaka/dopamine-hacking/): replay of one real run, 23 December 2026. With and without a dopamine-like signal, 1 of 6 tools passed: a tie. Also in [German](https://charlesfinney.github.io/ithaka/dopamine-hacking/de/) and [Ukrainian](https://charlesfinney.github.io/ithaka/dopamine-hacking/uk/).
-- [What we know, what broke](https://charlesfinney.github.io/ithaka/claims/): thirteen claims with status, limits, best rival and falsification criterion. As data: [claims.json](https://charlesfinney.github.io/ithaka/claims/claims.json). No result has been repeated by anyone outside the project yet.
+- [What we know, what broke](https://charlesfinney.github.io/ithaka/claims/): every claim with status, limits, best rival and falsification criterion. As data: [claims.json](https://charlesfinney.github.io/ithaka/claims/claims.json). No result has been repeated by anyone outside the project yet.
+- [The first design](https://charlesfinney.github.io/ithaka/first-design/): archive of the maze tests, the three hypotheses and the $100 week. Also in [German](https://charlesfinney.github.io/ithaka/first-design/de/) and [Ukrainian](https://charlesfinney.github.io/ithaka/first-design/uk/).
 - [README and log](https://github.com/charlesfinney/ithaka)

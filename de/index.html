@@ -4,14 +4,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ithaka: eine Maschine, die wissen will. KI mit Signalen für Dopamin, Serotonin und Stress</title>
-<meta name="description" content="Wir geben der KI die Chemie eines Geistes: Dopamin zum Erkunden, Serotonin für Geduld, Stress, um rechtzeitig aufzuhören. Das ist Mathematik, keine Biologie. Offene Forschung, auch die Fehlschläge.">
+<title>Ithaka: eine Maschine, die wissen will. KI mit Dopamin und drei weiteren Signalen des Gehirns</title>
+<meta name="description" content="Wir geben der KI die Chemie eines Geistes: Dopamin zum Lernen, einen Alarm, um Neues zu versuchen, Serotonin für Geduld, Stress, um rechtzeitig aufzuhören. Das ist Mathematik, keine Biologie. Offene Forschung, auch die Fehlschläge.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Ithaka: eine Maschine, die wissen will. KI mit Signalen für Dopamin, Serotonin und Stress">
+<meta property="og:title" content="Ithaka: eine Maschine, die wissen will. KI mit Dopamin und drei weiteren Signalen des Gehirns">
 <meta property="og:locale" content="de_DE">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:locale:alternate" content="uk_UA">
-<meta property="og:description" content="Wir geben der KI die Chemie eines Geistes: Dopamin zum Erkunden, Serotonin für Geduld, Stress, um rechtzeitig aufzuhören. Das ist Mathematik, keine Biologie. Offene Forschung, auch die Fehlschläge.">
+<meta property="og:description" content="Wir geben der KI die Chemie eines Geistes: Dopamin zum Lernen, einen Alarm, um Neues zu versuchen, Serotonin für Geduld, Stress, um rechtzeitig aufzuhören. Das ist Mathematik, keine Biologie. Offene Forschung, auch die Fehlschläge.">
 <meta property="og:url" content="https://charlesfinney.github.io/ithaka/de/">
 <meta property="og:image" content="https://charlesfinney.github.io/ithaka/img/ithaka-card-de.jpg">
 <meta property="og:image:alt" content="Schwarz-Weiß-Porträt einer Frau mit Stirnband, leichtem Lächeln und blaugrünen Augen. Text: Ithaka: eine Maschine, die wissen will. KI, die erkundet, lernt und heimbringt, was funktioniert. Orbis Tertius Neolab. Das Porträt ist KI-generiert.">
@@ -27,9 +27,9 @@
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "Ithaka: eine Maschine, die wissen will. KI mit Signalen für Dopamin, Serotonin und Stress",
+  "name": "Ithaka: eine Maschine, die wissen will. KI mit Dopamin und drei weiteren Signalen des Gehirns",
   "url": "https://charlesfinney.github.io/ithaka/de/",
-  "description": "Wir geben der KI die Chemie eines Geistes: Dopamin zum Erkunden, Serotonin für Geduld, Stress, um rechtzeitig aufzuhören. Das ist Mathematik, keine Biologie. Offene Forschung, auch die Fehlschläge.",
+  "description": "Wir geben der KI die Chemie eines Geistes: Dopamin zum Lernen, einen Alarm, um Neues zu versuchen, Serotonin für Geduld, Stress, um rechtzeitig aufzuhören. Das ist Mathematik, keine Biologie. Offene Forschung, auch die Fehlschläge.",
   "inLanguage": "de",
   "datePublished": "2026-12-23",
   "author": [
@@ -104,42 +104,20 @@
   .demo .btns { margin-top: 16px; }
 
   .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 20px; }
-  .card, .tier, .hyp, .stat, .model { background: #fff; border: 1px solid var(--line); padding: 20px; }
+  .card { background: #fff; border: 1px solid var(--line); padding: 20px; }
   .card p:last-child { margin-bottom: 0; }
 
-  .band { margin: 24px 0 8px; }
-  .band-bar { display: grid; grid-template-columns: 38fr 40fr 22fr; }
-  .band-bar div { padding: 16px; color: #fff; }
-  .band-bar .n { background: var(--ink); }
-  .band-bar .p { background: var(--prep); color: var(--ink); }
-  .band-bar .g { background: var(--red); }
-  .band-bar b { display: block; font-size: 16px; line-height: 1.3; margin-bottom: 4px; }
-  .band-bar span { display: block; line-height: 1.5; }
-  .band-axis { display: flex; justify-content: space-between; font-size: 12px; color: var(--gray); margin-top: 8px; }
 
-  .tiers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 16px; }
-  .tier + .tier { border-left: 0; }
-  .tier b { display: block; font-size: 16px; }
-  .tier span:last-child, .pillar span:last-child { display: block; color: var(--gray); line-height: 1.5; }
+  .pillar span:last-child { display: block; color: var(--gray); line-height: 1.5; }
 
   .pillars { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; margin-top: 16px; }
   .pillar { border-top: 2px solid var(--ink); padding-top: 12px; }
   .pillar b { display: block; margin: 0 0 4px; }
 
-  .hyps { display: grid; gap: 12px; margin-top: 20px; }
-  .hyp { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 16px; }
-  .hyp .id { font-size: 28px; line-height: 1.2; font-weight: bold; color: var(--red); }
-  .hyp p { margin: 0; max-width: 72ch; }
-  .hyp .kill { color: var(--gray); margin-top: 8px; }
-  .hyp .kill b { color: var(--red); }
   .status { display: inline-block; font-size: 10px; line-height: 1.4; letter-spacing: .08em; padding: 3px 10px; margin-left: 8px; vertical-align: 2px; color: #fff; }
   .s-open { background: var(--gray); }
   .s-part { background: var(--prep); color: var(--ink); }
 
-  .stats, .week { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 20px 0; }
-  .stat .num { font-size: 28px; line-height: 1.2; font-weight: bold; }
-  .stat .num small { font-size: 16px; }
-  .stat p { color: var(--gray); margin: 8px 0 0; }
   table { width: 100%; border-collapse: collapse; }
   th, td { text-align: left; padding: 8px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
   th { font-size: 11px; letter-spacing: .05em; text-transform: uppercase; color: #fff; background: var(--ink); }
@@ -150,8 +128,6 @@
   .failed { border-left: 4px solid var(--red); }
   .failed .tag { color: var(--red); }
 
-  .model b { display: block; font-size: 16px; }
-  .model span { color: var(--gray); }
   .score { border: 2px solid var(--ink); padding: 16px 20px; font-size: 16px; }
 
   .road { list-style: none; padding: 0; margin: 20px 0 0; }
@@ -172,18 +148,29 @@
   @media (max-width: 860px) {
     body { padding: 0; }
     .sheet { padding: 28px 16px; }
-    .hero .grid, .cards, .stats, .week, .tiers, .band-bar { grid-template-columns: minmax(0, 1fr); }
+    .hero .grid, .cards { grid-template-columns: minmax(0, 1fr); }
     .pillars { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .tier + .tier { border-left: 1px solid var(--line); border-top: 0; }
-    .band-axis { display: none; }
     .route { max-width: 480px; }
   }
   @media (max-width: 520px) {
     .lang > * { flex-direction: column; gap: 3px; padding: 0; }
     .pillars { grid-template-columns: minmax(0, 1fr); }
-    .hyp { grid-template-columns: minmax(0, 1fr); gap: 4px; }
     th, td { padding: 8px 6px; }
   }
+  /* Four signals */
+  .signals { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin: 20px 0 32px; }
+  .signal { border: 1px solid var(--line); border-top: 4px solid var(--ink); padding: 18px 20px 20px; display: flex; flex-direction: column; }
+  .signal.first { border-top-color: var(--red); }
+  .signal b { display: block; font-size: 20px; line-height: 1.3; margin-bottom: 8px; }
+  .signal p { color: var(--gray); margin: 0 0 16px; }
+  .signal .status { margin: auto auto 0 0; }
+  .s-now { background: var(--red); }
+  .plain { margin: 0; padding-left: 18px; }
+  .plain li { margin-bottom: 8px; }
+  .more { margin-top: 20px; }
+  .note { font-size: 13px; }
+  @media (max-width: 1000px) { .signals { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 520px) { .signals { grid-template-columns: minmax(0, 1fr); } }
   @font-face{font-family:Newsreader;font-display:swap;src:url(../dopamine-hacking/fonts/newsreader-latin-400-normal.woff2) format("woff2")}
   @font-face{font-family:Newsreader;font-style:italic;font-display:swap;src:url(../dopamine-hacking/fonts/newsreader-latin-400-italic.woff2) format("woff2")}
   @font-face{font-family:"JetBrains Mono";font-display:swap;src:url(../dopamine-hacking/fonts/jetbrains-mono-latin-400-normal.woff2) format("woff2")}
@@ -205,11 +192,11 @@
 <div class="lockup"><svg class="seal" viewBox="38 38 206 206" role="img" aria-label="Siegel von Orbis Tertius"><g transform="translate(40.67 41.12)" fill="none" stroke="#232159"><circle cx="100" cy="100" r="93.37" stroke-width="5.5"/><circle cx="100" cy="100" r="86.27" stroke-width="3.37"/><ellipse cx="100" cy="64.3" rx="38.61" ry="37.24" stroke-width="5.94"/><ellipse cx="131.05" cy="115.96" rx="38.14" ry="38.92" stroke-width="5.94" transform="rotate(50.17 131.05 115.96)"/><ellipse cx="68.95" cy="115.96" rx="38.14" ry="38.92" stroke-width="5.94" transform="rotate(-50.17 68.95 115.96)"/><circle cx="100" cy="65.36" r="12.36" stroke-width="6.35"/><circle cx="131.04" cy="115.77" r="12.36" stroke-width="6.35"/><circle cx="68.96" cy="115.77" r="12.36" stroke-width="6.35"/></g></svg><div><b>Orbis Tertius Neolab</b><em lang="en"><a href="https://en.wikipedia.org/wiki/Tl%C3%B6n,_Uqbar,_Orbis_Tertius" target="_blank" rel="noopener" title="About the Borges story behind the name: Tlön, Uqbar, Orbis Tertius">everything real was made up first</a></em></div><div class="lang" role="group" aria-label="Sprache"><a href="../" hreflang="en" lang="en" title="English" aria-label="English"><img src="../img/flag-en.svg" width="21" height="14" alt="">EN</a><span aria-current="true"><img src="../img/flag-de.svg" width="21" height="14" alt=""><abbr title="Deutsch">DE</abbr></span><a href="../uk/" hreflang="uk" lang="uk" title="Українська" aria-label="Українська"><img src="../img/flag-uk.svg" width="21" height="14" alt="">УКР</a></div></div>
 <nav aria-label="Auf dieser Seite">
   <a href="#inspiration">Die Idee</a>
+  <a href="#how">Vier Signale</a>
+  <a href="#test">Der erste Test</a>
   <a href="../dopamine-hacking/de/">Demo: Dopamine Hacking</a>
-  <a href="#how">So funktioniert es</a>
-  <a href="#pilot">Pilotversuch</a>
   <a href="../claims/" hreflang="en">Was wir wissen, was scheiterte (Englisch)</a>
-  <a href="#week">Die 100-Dollar-Woche</a>
+  <a href="#log">Protokoll</a>
   <a href="https://github.com/charlesfinney/ithaka">GitHub</a>
 </nav>
 <section class="latent" aria-label="Eine Karte aus 207 Ideen" data-words='{"stray": "Streifzug", "of": "von", "right": "von 1.000 richtig", "home": "kam heim, 1.000 von 1.000 richtig", "pause": "Pause", "play": "Abspielen", "regions": {"sandpiles": "Sandhaufen", "gears": "Zahnräder", "locks": "Schlösser", "odometers": "Kilometerzähler", "neurons": "Neuronen", "ciphers": "Chiffren", "rings": "Ringe", "feedback": "Rückkopplung"}}'>
@@ -223,10 +210,10 @@
 <header class="hero">
   <div class="wrap grid">
     <div>
-      <p class="eyebrow">Offene Forschung // Rev 4.0</p>
-      <h1>Ithaka Diffusivity</h1>
-      <p class="sub">Wir geben der KI die Chemie eines Geistes: Dopamin zum Erkunden, Serotonin für Geduld, Stress, um rechtzeitig aufzuhören.</p>
-      <aside class="tldr" aria-label="Zusammenfassung"><p class="kicker">Kurz gesagt</p><p>Heutige KI wartet auf eine Eingabe. Ithaka ist darauf angelegt, wissen zu wollen. Ein Dopamin-Signal belohnt das Lernen, nicht das Rechthaben. Ein Serotonin-Signal legt fest, wie lange eine Suche dauern darf, bis sie sich lohnen muss. Ein Stress-Signal ruft das System heim, bevor es sein Budget überzieht. Es vertraut jedem mitgebrachten Werkzeug nur so weit, wie dessen Bilanz reicht.</p><p>Das Ziel ist eine Maschine, die weiter entdeckt, lange nachdem wir aufgehört haben, ihr zu sagen, wo sie suchen soll. Das ist Mathematik, keine Biologie.</p><p><strong>Wo wir stehen:</strong> In einem kleinen Labyrinth fand Ithaka aus dem Kaltstart schneller einen neuen Weg als zufälliges Erkunden, über 80 neue Zufallsstarts. Das Dopamin-Signal kam im ersten Live-Test nur auf ein Unentschieden. In einem zweiten Test senkte das Stress-Signal die Zusammenbrüche von 30 auf 16 in 300 Tagen, doch eine einfache Tankleuchte schnitt etwas besser ab. Längere Geduld hat bisher nicht geholfen, und als Wegweiser beim Streunen verlor der Lernfortschritt gegen einfachere Regeln. Wir veröffentlichen jedes Ergebnis.</p></aside>
+      <p class="eyebrow">Offene Forschung // Ithaka Diffusivity</p>
+      <h1>Wir geben der KI die Chemie eines Geistes.</h1>
+      <p class="sub">Dopamin zum Lernen. Ein Alarm, um Neues zu versuchen. Serotonin für Geduld. Stress, um rechtzeitig aufzuhören.</p>
+      <aside class="tldr" aria-label="Zusammenfassung"><p class="kicker">Kurz gesagt</p><p>Heutige KI wartet auf eine Eingabe. Ithaka ist darauf angelegt, wissen zu wollen. Wir nehmen vier Signale aus dem Gehirn und geben jedem eine Aufgabe in einem Sprachmodell: wie stark es lernt, wie mutig es probiert, wie lange es dranbleibt und wann es aufhört zu lernen, um sein Wissen zu schützen.</p><p>Das Ziel ist eine Maschine, die weiter entdeckt, lange nachdem wir aufgehört haben, ihr zu sagen, wo sie suchen soll. Das ist Mathematik, keine Biologie.</p><p><strong>Wo wir stehen:</strong> In Spielzeugwelten und einem kleinen Live-Lauf schlug keines unserer Signale seinen besten einfachen Rivalen. Diese Tests änderten nie, wie ein Sprachmodell lernt oder seine Wörter wählt. Die neuen tun es. Der Alarm macht den Anfang. Er hat noch kein Ergebnis, und wenn er scheitert, verlassen alle vier Signale Ithaka.</p></aside>
       <div class="epigraph">
         <q>Bete, dass der Weg lang werde.</q>
         <small>Konstantinos Kavafis, „Ithaka“ (1911), nach Charles Finneys englischer Fassung: <span lang="en">“Pray that the road runs long.”</span></small>
@@ -234,32 +221,23 @@
       <p class="byline"><strong>Charles Finney</strong> und <strong>Nathanael J. Bocker</strong> (<a href="https://x.com/TheRevEngineer1">@TheRevEngineer1</a>)</p>
       <div class="btns">
         <a class="btn btn-primary" href="../dopamine-hacking/de/">Demo ansehen</a>
-        <a class="btn" href="#question">Den Plan lesen</a>
+        <a class="btn" href="#test">Zum ersten Test</a>
         <a class="btn" href="https://github.com/charlesfinney/ithaka">Auf GitHub verfolgen</a>
       </div>
     </div>
-    <svg class="route" viewBox="0 0 520 340" role="img" aria-label="Ein Heimweg mit zwei Streifzügen. Einer bringt ein Werkzeug zurück, das sich in Versuchen bewährt hat. Das Werkzeug des anderen versagte immer wieder und wird verworfen.">
-      <!-- failed stray -->
-      <path d="M150 238 C 170 150, 250 120, 300 92" fill="none" stroke="#9CA3AF" stroke-width="2" stroke-dasharray="5 7"/>
-      <g transform="translate(300 92)">
-        <circle r="13" fill="#fff" stroke="#B81C1C" stroke-width="2"/>
-        <path d="M-5 -5 L5 5 M5 -5 L-5 5" stroke="#B81C1C" stroke-width="2.4" stroke-linecap="round"/>
-      </g>
-      <text x="318" y="80">versagte oft · verworfen</text>
-      <!-- successful stray loop -->
-      <path d="M250 222 C 270 300, 370 318, 390 258 C 402 222, 380 206, 360 200" fill="none" stroke="#D87705" stroke-width="2" stroke-dasharray="5 7"/>
-      <g transform="translate(390 258)">
-        <circle r="13" fill="#fff" stroke="#111826" stroke-width="2"/>
-        <path d="M-5 0 L-1 5 L6 -5" stroke="#111826" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-      </g>
-      <text x="300" y="312">bewährt · heimgebracht</text>
-      <!-- home route -->
-      <path d="M20 270 C 110 270, 150 236, 220 222 S 360 196, 470 150" fill="none" stroke="#111826" stroke-width="3" stroke-linecap="round"/>
-      <circle cx="470" cy="150" r="11" fill="#111826"/>
-      <circle cx="470" cy="150" r="20" fill="none" stroke="#111826" stroke-width="1.5" opacity=".6"/>
-      <text x="436" y="120">Zuhause</text>
-      <circle cx="20" cy="270" r="5" fill="#111826"/>
-      <text x="8" y="296">Start</text>
+    <svg class="route" viewBox="0 0 520 340" role="img" aria-label="Eine Zeichnung der Idee. Ein Werkzeug geht kaputt, und der Erfolg sinkt. Der Alarm steigt, das Modell versucht etwas Neues, und der Erfolg kehrt zurück.">
+      <line x1="190" y1="44" x2="190" y2="282" stroke="#9CA3AF" stroke-width="1.5" stroke-dasharray="4 6"/>
+      <text x="190" y="30" text-anchor="middle">Werkzeug kaputt</text>
+      <!-- success -->
+      <text x="10" y="62">Erfolg</text>
+      <path d="M10 82 H190 C 200 82, 200 150, 214 150 H318 C 350 150, 344 82, 378 82 H510" fill="none" stroke="#111826" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="378" cy="82" r="11" fill="#fff" stroke="#111826" stroke-width="2"/>
+      <path d="M373 82 L377 87 L384 77" stroke="#111826" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="378" y="58" text-anchor="middle">findet ein anderes</text>
+      <!-- alarm -->
+      <text x="10" y="248">Alarm</text>
+      <path d="M10 268 H200 C 236 268, 240 196, 280 196 H318 C 352 196, 356 268, 400 268 H510" fill="none" stroke="#B81C1C" stroke-width="3" stroke-linecap="round"/>
+      <text x="10" y="320" style="font-size:12px">Zeichnung der Idee, keine Messdaten</text>
     </svg>
   </div>
 </header>
@@ -267,71 +245,15 @@
 <main>
 
 <section id="inspiration">
-  <div class="wrap">
-    <div class="narrow">
-      <p class="kicker">Die Idee</p>
-      <h2>Die Chemie eines Geistes, in Mathematik übersetzt.</h2>
-      <p class="lede">Heutige KI enthält vieles von dem, was Menschen geschrieben haben, und sie will nichts. Uns scheint, es fehlt der Appetit, und die Zurückhaltung, die ihn nützlich macht.</p>
-      <p>Gehirne arbeiten nicht mit Vorhersage allein. Dopamin hilft ihnen zu lernen, wenn etwas besser ausgeht als erwartet. Serotonin hilft ihnen anscheinend zu warten. Stress warnt sie, wenn die Kosten zu hoch werden. Ithaka macht aus allen dreien Signale, die sich berechnen lassen.</p>
-    </div>
-    <div class="tiers">
-      <div class="tier"><span class="lvl">Dopamin</span><b>Los</b><span>Steigt, wenn eine Suche mehr lehrt als erwartet, und zieht das System weiter in diese Richtung.</span></div>
-      <div class="tier"><span class="lvl">Serotonin</span><b>Warten</b><span>Bestimmt die Geduld: wie lange eine Suche dauern darf, bis sie sich lohnen muss.</span></div>
-      <div class="tier"><span class="lvl">Stress</span><b>Heimkehren</b><span>Überwacht ein einziges Rechenbudget und beendet die Suche, bevor es überzogen ist.</span></div>
-    </div>
-    <div class="narrow" style="margin-top:32px">
-      <h3>Was darauf aufbaut</h3>
-      <p>Drei höhere Funktionen. <strong>Selbstkenntnis:</strong> Das System weiß, wie weit sein eigenes Unwissen reicht. <strong>Planung:</strong> Es wählt, welche Suchen es bezahlt und in welcher Reihenfolge. <strong>Erfindung:</strong> Es fügt kleine getestete Werkzeuge zu größeren zusammen, die ihm niemand gezeigt hat. Diese drei haben wir noch nicht getestet.</p>
-      <h3>Wohin die Reise geht</h3>
-      <p class="big-q" style="margin:12px 0 20px">Hundert Tage allein in einer Welt, die es nie gesehen hat. Es kehrt mit selbst erfundenen Werkzeugen heim, und sie lösen Probleme, die doppelt so tief sind wie alle, die wir ihm gezeigt haben.</p>
-      <p>Das ist das Ziel, kein Ergebnis. Die Signale sind Analogien, keine Aussagen darüber, wie das Gehirn arbeitet, und die Verbindung von Dopamin und maschinellem Lernen ist nicht neu. Wir setzen auf die Kombination: Belohnung für Lernen, Streunen wie die Lachse und jedem Werkzeug nur so weit vertrauen, wie seine Bilanz reicht.</p>
-      <p>Die nächstverwandten Arbeiten: <a href="https://arxiv.org/abs/2611.34416">CHASE</a> wägt die Neugier eines Roboters unter einem Budget gegen die Kosten ab und behält nur validierte Fähigkeiten. Das <a href="https://arxiv.org/abs/2602.24100">Artificial Agency Program</a> schlägt Lernfortschritt minus Rechenkosten vor. Keine der beiden Arbeiten verbindet Lernfortschritt, eine zertifizierte Fehlerschranke und einen Test in ungesehener Tiefe. Wir haben nicht das ganze Feld durchsucht.</p>
-    </div>
-  </div>
-</section>
-
-<section id="demo">
-  <div class="wrap">
-    <p class="kicker">Neuestes Ergebnis</p>
-    <h2>Demo: Dopamine Hacking</h2>
-    <div class="demo">
-      <p>Wir versteckten sechs Regeln und ließen eine KI sie erschließen, indem sie Ideen aus fernen Gebieten entlieh. Eine davon löste sie, indem sie an einen Kilometerzähler dachte. Die Regel war tatsächlich dem Kilometerzähler eines Autos nachgebaut, und niemand hatte das der KI verraten.</p>
-      <p>Das Dopamin-ähnliche Signal hat nicht gewonnen: Mit und ohne Signal bestand 1 von 6 Werkzeugen die Prüfung. Das ist eine kleine Demo, nicht das Hauptexperiment.</p>
-      <div class="btns"><a class="btn btn-primary" href="../dopamine-hacking/de/">Den echten Lauf ansehen</a><a class="btn" href="https://github.com/charlesfinney/ithaka/tree/main/dopamine-hacking/code">Code und Protokolle</a></div>
-    </div>
-  </div>
-</section>
-
-<section id="question">
   <div class="wrap narrow">
-    <p class="kicker">Die Frage</p>
+    <p class="kicker">Die Idee</p>
     <h2>Die meisten Lachse kehren heim. Einige streunen.</h2>
     <p class="lede">In einem normalen Jahr wirken die Streuner wie Verschwendung. Versagt der Heimatfluss, haben sie anderswo längst Fuß gefasst.</p>
-    <p>Ithaka baut diese Abwägung in ein lernendes System ein. Ein Modell bekommt ein festes Budget, von dem es leben muss. Es darf auf der Jagd nach Analogien in ferne Gebiete streunen. Heimkehren soll es mit Werkzeugen, die sich in Versuchen bewähren. Dann werden diese Werkzeuge gestapelt und auf Probleme angesetzt, die tiefer sind als alle, die es gesehen hat.</p>
-    <p class="big-q">Bricht es mit der Tiefe immer noch ein?</p>
-  </div>
-</section>
-
-<section id="why">
-  <div class="wrap">
-    <div class="narrow">
-      <p class="kicker">Warum es einbrechen müsste</p>
-      <h2>Transformer stückeln. Mit der Tiefe reißt die Naht.</h2>
-      <p>Transformer lösen mehrschrittige Probleme meist, indem sie Teile bereits gesehener Lösungen abrufen und zusammenstückeln. Dziri et al. (2023, <a href="https://arxiv.org/abs/2305.18654" hreflang="en"><em lang="en">Faith and Fate</em></a>) nennen das <span lang="en">linearized subgraph matching</span>, linearisierten Teilgraphen-Abgleich. Die Genauigkeit fällt exponentiell, je tiefer die Probleme werden.</p>
-      <p>Zwei Zahlen bestimmen, wie schnell die Genauigkeit fällt. Ithaka setzt bei beiden an. Dem Beweis entkommt es damit nicht: Solange ein Fehler bleibt, fällt die Genauigkeit mit der Tiefe weiter, nur langsamer.</p>
-    </div>
-    <div class="cards">
-      <div class="card">
-        <span class="tag">Zahl 1</span>
-        <h3>Wie oft ein Schritt scheitert.</h3>
-        <p><strong>Der Hebel: getestete Werkzeuge.</strong> Das System probiert jedes Werkzeug an neuen Aufgaben aus und zählt, wie oft es funktioniert. Das Testen senkt den Fehler pro Schritt.</p>
-      </div>
-      <div class="card">
-        <span class="tag">Zahl 2</span>
-        <h3>Wie oft ein Fehler abgefangen wird.</h3>
-        <p><strong>Der Hebel: frühe Heimkehr.</strong> Schnellt die Unsicherheit hoch, hört das System auf zu streunen und kehrt um, bevor sich ein Fehler fortpflanzt. Das soll die Chance erhöhen, sich davon zu erholen. Gezeigt haben wir das noch nicht.</p>
-      </div>
-    </div>
+    <p>Heutige KI enthält vieles von dem, was Menschen geschrieben haben, und sie will nichts. Uns scheint, sie braucht Appetit, und die Zurückhaltung, die ihn nützlich macht. Und sie braucht etwas, das ihr sagt, wann ihr Fluss versagt hat.</p>
+    <p>Gehirne haben dafür Signale. Dopamin hilft ihnen zu lernen, wenn etwas besser oder schlechter ausgeht als erwartet. Noradrenalin schickt sie anscheinend anderswo suchen, <a href="https://collaborate.princeton.edu/en/publications/an-integrative-theory-of-locus-coeruleus-norepinephrine-function-" hreflang="en">wenn sich eine Aufgabe nicht mehr lohnt</a>. Serotonin hilft ihnen anscheinend zu warten. Stress warnt sie, wenn die Kosten zu hoch werden.</p>
+    <h3 style="margin-top:28px">Wohin die Reise geht</h3>
+    <p class="big-q" style="margin:12px 0 20px">Hundert Tage allein in einer Welt, die es nie gesehen hat. Es kehrt mit selbst erfundenen Werkzeugen heim, und sie lösen Probleme, die doppelt so tief sind wie alle, die wir ihm gezeigt haben.</p>
+    <p>Das ist das Ziel, kein Ergebnis.</p>
   </div>
 </section>
 
@@ -339,69 +261,49 @@
   <div class="wrap">
     <div class="narrow">
       <p class="kicker">So funktioniert es</p>
-      <h2>Ein Preis für jede Eingabe.</h2>
-      <p>Jedes Muster trägt ein zertifiziertes Prognoseintervall. Dessen Breite nennen wir <strong>Diffusivität</strong>. Die Diffusivität gibt jeder Eingabe einen Preis, gemessen an einem einzigen Rechenbudget, und der Preis entscheidet, was als Nächstes geschieht.</p>
+      <h2>Vier Signale, je eine Aufgabe.</h2>
+      <p>Jedes Signal ist eine Zahl, berechnet, während das Modell läuft. Jede Zahl dreht an einem Regler.</p>
     </div>
-    <div class="band" role="group" aria-label="Die Diffusivität bestimmt die Handlung">
-      <div class="band-bar">
-        <div class="n"><b>Nostos · Heimkehr</b><span>Schmales Intervall. Ein bereits bewährtes Werkzeug nutzen. Billig.</span></div>
-        <div class="p"><b>Planetes · Streunen</b><span>Mittleres Intervall. Einen Streifzug bezahlen, wenn das erwartete Lernen die Rechenkosten übersteigt.</span></div>
-        <div class="g"><b>Die Schranke</b><span>Extremes Intervall oder ein Streifzug, der das Budget überziehen würde. Halt.</span></div>
-      </div>
-      <div class="band-axis"><span>schmal</span><span>zertifizierte Intervallbreite →</span><span>extrem</span></div>
+    <div class="signals">
+      <div class="signal"><span class="lvl">Dopamin</span><b>Lernen</b><p>„Damit habe ich nicht gerechnet.“ Je größer die Überraschung, desto stärker verändert die Lektion das Modell.</p><span class="status s-open">NOCH NICHT GEWERTET</span></div>
+      <div class="signal first"><span class="lvl">Der Alarm</span><b>Neues versuchen</b><p>„Das hat doch immer funktioniert.“ Sinkt der Erfolg unter das Übliche, wird das Modell mutiger und versucht etwas anderes.</p><span class="status s-now">ZUERST IM TEST</span></div>
+      <div class="signal"><span class="lvl">Serotonin</span><b>Warten</b><p>„Das kann sich noch lohnen.“ Es bestimmt, wie lange das Modell an einer schweren Aufgabe bleibt, bevor es weiterzieht.</p><span class="status s-open">NOCH NICHT GEWERTET</span></div>
+      <div class="signal"><span class="lvl">Stress</span><b>Schützen</b><p>„Hier lerne ich nichts.“ Bleiben die Fehler hoch und hilft Üben nicht, stoppt das Lernen, und altes Wissen bleibt sicher.</p><span class="status s-open">NOCH NICHT GEWERTET</span></div>
     </div>
-
-    <div class="narrow" style="margin-top:32px">
-      <h3>Vertrauen ist eine Bilanz</h3>
-      <p>Jedes Werkzeug trägt eine Versuchsbilanz: wie es gebaut wurde, wie oft es versucht wurde und wie oft es funktionierte. Kein Werkzeug bekommt den Stempel „bestanden“ oder „durchgefallen“.</p>
-    </div>
-    <div class="tiers">
-      <div class="tier"><span class="lvl">Gebaut</span><b>Wie es entstand</b><span>Und aus welchen Werkzeugen es hervorging.</span></div>
-      <div class="tier"><span class="lvl">Versucht</span><b>Wie oft</b><span>Gezählt für jede Situation. Eine Bilanz bei ruhiger See sagt wenig über einen Sturm.</span></div>
-      <div class="tier"><span class="lvl">Bewährt</span><b>Wie oft es funktionierte</b><span>Daraus liest der Plan die Chancen ab. Ändert sich die Welt, verlieren alte Zählungen an Gewicht.</span></div>
-    </div>
-
-    <div class="narrow" style="margin-top:32px">
-      <h3>Fünf Säulen, je eine Aufgabe</h3>
-    </div>
-    <div class="pillars">
-      <div class="pillar"><span class="role">Belohnung</span><b>Schmidhuber</b><span>Belohnt wird Lernfortschritt, nicht Überraschung. Reines Rauschen bringt nichts ein. Als Wegweiser beim Streunen verlor er in Spielzeugwelten gegen einfachere Regeln.</span></div>
-      <div class="pillar"><span class="role">Strategie</span><b>Stanley &amp; Lehman</b><span>Ziele täuschen. Trittsteine findet man beim Streunen.</span></div>
-      <div class="pillar"><span class="role">Kosten</span><b>Barrett allostasis</b><span>Ein Budget, durch Vorhersage geregelt. Die Kosten vorwegnehmen und innehalten, bevor das Konto überzogen ist.</span></div>
-      <div class="pillar"><span class="role">Vertrauen</span><b>Leibniz–Bocker</b><span>Jedes Muster hält fest, wie es gebaut wurde, wie oft es versucht wurde und wie oft es funktionierte.</span></div>
-      <div class="pillar"><span class="role">Geduld</span><b>Doya</b><span>Wie lange man wartet, bis sich ein Streifzug auszahlt. Ein Entwurfsparameter, von der Biologie inspiriert.</span></div>
+    <div class="narrow">
+      <h3>Warum „der Alarm“?</h3>
+      <p>Der wissenschaftliche Name ist Noradrenalin, in den USA Norepinephrin. „Der Alarm“ sagt, was es tut.</p>
+      <h3>Was hier neu ist und was nicht</h3>
+      <p>Kenji Doya <a href="https://doi.org/10.1016/S0893-6080(02)00044-8" hreflang="en">schlug 2002 vor</a>, dass jeder dieser Botenstoffe an einem Regler eines lernenden Systems dreht. Die Stressbremse haben wir selbst hinzugefügt. Die Verbindung von Dopamin und maschinellem Lernen ist nicht neu, und andere <a href="https://arxiv.org/abs/2602.13035" hreflang="en">lassen ein Modell bereits selbst bestimmen, wie mutig es wählt</a>. Wir testen, ob vier einfache Signale einfache Regeln schlagen können. Sie sind Analogien, keine Aussagen darüber, wie das Gehirn arbeitet, und wir haben nicht das ganze Feld durchsucht.</p>
     </div>
   </div>
 </section>
 
-<section id="hypotheses">
-  <div class="wrap narrow">
-    <p class="kicker">Hypothesen</p>
-    <h2>Drei Wetten, und jede lässt sich verlieren.</h2>
-    <div class="hyps">
-      <div class="hyp">
-        <div class="id">H0</div>
-        <div>
-          <h3>Das Budget ist eine Stoppregel. <span class="status s-open">OFFEN</span></h3>
-          <p>Ein gemessenes Rechenbudget, bepreist durch Diffusivität, beendet Streifzüge, die sich nicht mehr lohnen, und meidet Rauschfallen, ohne von Hand eingestellte Schwellenwerte.</p>
-        </div>
-      </div>
-      <div class="hyp">
-        <div class="id">H1</div>
-        <div>
-          <h3>Größere Tiefe. <span class="status s-part">TEILWEISE GESTÜTZT</span></h3>
-          <p>Wo ein Test viel weniger kostet als Übung, löst ein System, das einen Teil seines Budgets für das Testen seiner Werkzeuge ausgibt, bei gleicher Rechenleistung tiefere Probleme. Die erste Fassung behauptete das für jeden Preis. Sie ist gescheitert: Geprüfte Werkzeuge erreichten nur einen Gleichstand mit einfachen Erfolgsquoten. Die engere Fassung hat ihren ersten Test bestanden, in einer einzigen Spielzeugwelt. Den Vorsprung brachten die Tests. Das Zertifikat mit Bestanden oder Durchgefallen brachte nichts und ist aus dem Entwurf verschwunden.</p>
-          <p class="kill"><b>Was sie widerlegt:</b> Ein Test kostet höchstens ein Drittel eines durchschnittlichen Streifzugs, und das testende System schlägt einfache Erfolgsquoten bei Aufgaben mit sechs bis acht Schritten trotzdem nicht.</p>
-        </div>
-      </div>
-      <div class="hyp">
-        <div class="id">H2</div>
-        <div>
-          <h3>Risikostreuung (Bet-Hedging). <span class="status s-part">TEILWEISE GESTÜTZT</span></h3>
-          <p>Streunen, das vor einem Wandel der Welt wie Verschwendung wirkt, sichert danach einen Stützpunkt.</p>
-          <p class="kill"><b>Was sie widerlegt:</b> Streifzüge kosten vor dem Wandel Leistung und bringen danach keine schnellere Erholung.</p>
-        </div>
-      </div>
+<section id="test">
+  <div class="wrap">
+    <div class="narrow">
+      <p class="kicker">Der erste Test</p>
+      <h2>Das Werkzeug geht kaputt. Merkt es das Modell?</h2>
+      <p>Ein kleines Sprachmodell kann zwischen fünf Werkzeugen wählen. Eines davon funktioniert am besten. Dann ändert sich das ohne Vorwarnung, und ein anderes Werkzeug wird das gute. Das Modell sieht nur ein Protokoll seiner letzten Aufrufe.</p>
+      <p>Der Alarm vergleicht, wie oft das Modell zuletzt Erfolg hatte und wie oft es sonst Erfolg hat. Fällt die erste Zahl unter die zweite, erhöht der Alarm die Temperatur des Modells. Diese Einstellung bestimmt, wie mutig es wählt.</p>
+    </div>
+    <div class="cards" style="margin-bottom:16px">
+      <div class="card"><span class="tag">Sieg 1</span><h3>Schneller erholen</h3><p>Nach dem Bruch braucht das Modell weniger Aufrufe, um wieder auf die Beine zu kommen, als mit der besten festen Temperatur.</p></div>
+      <div class="card"><span class="tag">Sieg 2</span><h3>Mehr Erfolg fürs Geld</h3><p>Das Modell hat für das, was es verbraucht, öfter Erfolg als mit der besten festen Temperatur.</p></div>
+    </div>
+    <div class="score"><b>Der Alarm muss beides gewinnen.</b> Verfehlt er eines, verlassen alle vier Signale Ithaka, auch Dopamin. Nur der Prüfstand bleibt.</div>
+    <p class="scope">Der Rivale wird vorher eingestellt und bekommt gleich viel Rechenleistung und dieselben Zufallsstarts. Die genauen Regeln stehen vor dem gewerteten Lauf auf der <a href="../claims/" hreflang="en">Seite mit unseren Behauptungen (Englisch)</a>. Ein Ergebnis gibt es noch nicht.</p>
+  </div>
+</section>
+
+<section id="demo">
+  <div class="wrap">
+    <p class="kicker">Wo Dopamin anfing</p>
+    <h2>Demo: Dopamine Hacking</h2>
+    <div class="demo">
+      <p>Wir versteckten sechs Regeln und ließen eine KI sie erschließen, indem sie Ideen aus fernen Gebieten entlieh. Eine davon löste sie, indem sie an einen Kilometerzähler dachte. Die Regel war tatsächlich dem Kilometerzähler eines Autos nachgebaut, und niemand hatte das der KI verraten.</p>
+      <p>Das Dopamin-Signal wählte, welches Rätsel als Nächstes drankommt. Es hat nicht gewonnen: Mit und ohne Signal bestand 1 von 6 Werkzeugen die Prüfung. In den neuen Tests verändert Dopamin das Modell selbst.</p>
+      <div class="btns"><a class="btn btn-primary" href="../dopamine-hacking/de/">Den echten Lauf ansehen</a><a class="btn" href="https://github.com/charlesfinney/ithaka/tree/main/dopamine-hacking/code">Code und Protokolle</a></div>
     </div>
   </div>
 </section>
@@ -409,87 +311,60 @@
 <section id="pilot">
   <div class="wrap">
     <div class="narrow">
-      <p class="kicker">Was wir schon wissen</p>
-      <h2>In einem kleinen Labyrinth zahlte sich Streunen aus. Zwei Teile unseres eigenen Entwurfs versagten dort. In einem zweiten Test halfen sie, aber einfachere Regeln schlagen sie noch.</h2>
-      <p>Ein Raster von 15 mal 15 Feldern. Zur Halbzeit, in Episode 150 von 300, versperrt eine Wand den gewohnten Heimweg. Eine zweite Bedingung ergänzt eine Nische mit einem Rauschfernseher (<span lang="en">noisy TV</span>): reiner Zufall, die klassische Falle für neugierige Agenten.</p>
-      <p>Ein Pilotversuch mit 20 Zufallsstarts (Seeds) konnte Planetes nicht von einfacher Zufallserkundung unterscheiden. Wir schrieben eine Bestehensregel auf und ließen denselben Code noch einmal mit 80 neuen Seeds laufen. Er bestand.</p>
-    </div>
-    <div class="stats">
-      <div class="stat"><div class="num">46 <small>± 18</small></div><p>Episoden schneller erholte sich Planetes nach dem Bau der Wand als die Zufallserkundung (ε-greedy), aus dem Kaltstart, in einem einzigen Labyrinth. Der Preis vor dem Wandel: 0,05 ± 0,06 an Leistung.</p></div>
-      <div class="stat"><div class="num">98<small>&nbsp;%</small></div><p>ihrer Zeit verbrachte die reine Neugier am Rauschfernseher. Nach dem Bau der Wand verdiente sie dort keine Aufgabenbelohnung.</p></div>
-      <div class="stat"><div class="num">~1<small>&nbsp;%</small></div><p>seiner Zeit verbrachte Planetes am Fernseher. Den Ausschlag gab, dass Lernfortschritt belohnt wird, nicht Überraschung.</p></div>
-    </div>
-    <table>
-      <thead><tr><th>Agent</th><th>Episoden bis zur Erholung nach der Wand</th><th>Zeit am Rausch&shy;fernseher</th></tr></thead>
-      <tbody>
-        <tr><td>Greedy</td><td class="num">136 ± 9</td><td class="num">1,5&nbsp;%</td></tr>
-        <tr><td>ε-greedy</td><td class="num">130 ± 10</td><td class="num">1,4&nbsp;%</td></tr>
-        <tr><td>Neugier (Vorhersage&shy;fehler)</td><td class="num">120 ± 9</td><td class="num">98&nbsp;%</td></tr>
-        <tr class="us"><td>Planetes (Streunen mit Budget)</td><td class="num">84 ± 15</td><td class="num">0,9&nbsp;%</td></tr>
-      </tbody>
-    </table>
-    <p class="table-note">Erholung im Labyrinth ohne Fernseher, gedeckelt bei 150 Episoden. Fernsehanteil nach dem Bau der Wand, im Labyrinth mit Rauschfernseher. Mittelwert und 95-%-Konfidenzintervall über 80 Seeds. Im Labyrinth ohne Fernseher erholte sich die Neugier in mehr Läufen als Planetes, 64&nbsp;% gegenüber 55&nbsp;%, aber später und mit weniger Belohnung. Im Pilotversuch mit 20 Seeds betrug der Abstand zu ε-greedy 31 ± 44 Episoden, nicht signifikant.</p>
-
-    <div class="cards">
-      <div class="card failed">
-        <span class="tag">In dieser Bauform widerlegt</span>
-        <h3>Im Labyrinth leistete die Überlastschranke nichts Nützliches.</h3>
-        <p>Auch mit abgeschalteter Schranke mied Planetes den Fernseher. Dieser Befund stammt aus dem Pilotversuch; wir haben ihn nicht wiederholt. Die Schranke braucht eine Welt, in der sich das Budget tatsächlich überziehen lässt. Der zweite Test unten hat eine.</p>
-      </div>
-      <div class="card failed">
-        <span class="tag">In dieser Bauform widerlegt</span>
-        <h3>Im Labyrinth brachten Operatoren nichts.</h3>
-        <p>In Tiefe 8 erreichte die Komposition nur aus zertifizierten Teilen 0,09, die aus allen Fragmenten 0,15 und die eigene Karte des Agenten 0,21, über 80 Seeds. Die Probe maß vor allem, wie viel die Karte abdeckt. Der zweite Test unten ändert den Grundriss mit jeder Aufgabe.</p>
-      </div>
-    </div>
-    <p class="scope">Geltungsbereich: eine deterministische tabellarische Welt, eine Implementierung, ein Pilotversuch mit 20 Seeds und eine Wiederholung desselben Labyrinths mit 80 Seeds. Die Bestehensregel stand vor der Wiederholung fest, wurde aber nicht vorab veröffentlicht. Der Vorsprung setzt einen Kaltstart voraus: In einer späteren Prüfung mit 200 neuen Seeds durften alle Agenten zuerst 30 Episoden kostenlos üben. Danach erholte sich Planetes 7,8 ± 3,7 Episoden langsamer als die Zufallserkundung.</p>
-    <div class="narrow" style="margin-top:32px">
-      <h3>Zweiter Test: ein Budget, das leer werden kann, und Türen, die wechseln</h3>
-      <p>Für die Schranke kostet nun jeder Schritt Energie, und mancher Boden kostet weit mehr, als man ihm ansieht. Ist die Reserve leer, endet der Tag, und drei weitere gehen verloren. Für die Operatoren hat jede Aufgabe einen neuen Grundriss aus Räumen, Schlüsseln und Türen. Die Agenten üben an kurzen Ketten und werden an Ketten von bis zu acht Schritten geprüft.</p>
-      <p>Wir legten die Bestehensregeln vorher fest und ließen jeden Teil einmal laufen, mit 200 neuen Seeds.</p>
+      <p class="kicker">Was wir wissen, was scheiterte</p>
+      <h2>Drei Behauptungen halten bisher stand.</h2>
+      <p>Unser erster Entwurf schickte einfache Agenten durch Labyrinthe und Spielzeugwelten und ein Sprachmodell durch einen kleinen Live-Lauf. Was scheiterte, veröffentlichen wir neben dem, was standhielt.</p>
     </div>
     <div class="cards">
       <div class="card">
-        <span class="tag">Wirkt, aber eine einfachere Regel gewinnt</span>
-        <h3>Die Schranke lohnt sich jetzt. Eine Tankleuchte ist etwas besser.</h3>
-        <p>Die Zusammenbrüche sanken von 30 auf 16 in 300 Tagen, und die Belohnung stieg um 48,0 ± 6,0. Aber die schlichte Regel „nicht streunen, wenn weniger als 90&nbsp;% der vollen Reserve übrig sind“ brachte 5,7 ± 2,3 mehr als die Schranke.</p>
+        <span class="tag">Hielt stand, in Spielzeugwelten</span>
+        <h3>Drei Dinge, auf die wir bauen können</h3>
+        <ul class="plain">
+          <li>Streunen zahlte sich aus, als die Welt sich änderte: 46 ± 18 Episoden schneller erholt als die Zufallserkundung, aus dem Kaltstart, in einem einzigen Labyrinth.</li>
+          <li>Belohnung fürs Lernen hielt den Agenten vom Rauschen fern. Er verbrachte rund 1&nbsp;% seiner Zeit an einem Rauschfernseher, die reine Neugier 98&nbsp;%.</li>
+          <li>Werkzeuge zu testen lohnte sich, wo Tests billig waren: 5,1 ± 1,0 Punkte Vorsprung vor einfachen Erfolgsquoten, in einer einzigen Spielzeugwelt.</li>
+        </ul>
       </div>
-      <div class="card">
-        <span class="tag">Wirkt, aber eine einfachere Regel gewinnt</span>
-        <h3>Geprüfte Operatoren kommen jetzt tiefer. Einfache Erfolgsquoten noch tiefer.</h3>
-        <p>In Tiefe 8 lösten zertifizierte Operatoren 79&nbsp;% der Aufgaben, ungeprüfte 61&nbsp;%. Ein Agent, der nur zählte, wie oft jeder Operator funktioniert hatte, löste 89&nbsp;%. Ebenso einer, der immer nur den nächsten Schritt wählte.</p>
+      <div class="card failed">
+        <span class="tag">Scheiterte oder brachte nichts</span>
+        <h3>Was unsere Signale noch nicht geschafft haben</h3>
+        <ul class="plain">
+          <li>Stress senkte die Zusammenbrüche von 30 auf 16 in 300 Tagen. Eine einfache Tankleuchte war etwas besser.</li>
+          <li>Dopamin kam im Live-Lauf nur auf ein Unentschieden. Längere Geduld half nicht.</li>
+          <li>Streunen, wo man am meisten lernt, verlor gegen zufälliges Streunen unter neueren Fähigkeiten und gegen Vorausplanen.</li>
+          <li>Ein erster Satz selbstregelnder Signale war nicht besser als feste Einstellungen.</li>
+        </ul>
       </div>
     </div>
-    <p class="scope">Geltungsbereich: Spielzeugwelten, eine Implementierung. Die Bestehensregeln standen vor dem Lauf fest, wurden aber nicht vorab veröffentlicht. Die Bereiche sind 99-%-Konfidenzintervalle. In der Energiewelt zahlte sich Streunen nicht aus: Ein Agent, der nie streunte, verdiente 19,1 ± 2,8 mehr als Planetes mit Schranke. Die Welt aus Schlüsseln und Türen verlangte keine langen Pläne. Sie prüfte also das Vertrauen in Operatoren, nicht die Komposition.</p>
+    <div class="btns more"><a class="btn" href="../claims/" hreflang="en">Alle Behauptungen mit Rohdaten (Englisch)</a><a class="btn" href="../first-design/de/">Der erste Entwurf</a></div>
   </div>
 </section>
 
-<section id="week">
+<section id="keep">
   <div class="wrap">
     <div class="narrow">
-      <p class="kicker">Die 100-Dollar-Woche</p>
-      <h2>Drei Modelle. Gleich viele Dollar. Nur geprüfte Werkzeuge.</h2>
-      <p>Finanziert mit 100 Dollar Inferenzguthaben bei <a href="https://lyber.ai">Lyber</a>, aus dem Giveaway von Dr. J. Jedes Modell schlägt Werkzeuge als kurze Programme vor. Die Ausführung prüft sie. Nur geprüfte Werkzeuge kommen in die Bibliothek. Dann trifft die Bibliothek auf Probleme, die tiefer sind als alles, womit sie gebaut wurde.</p>
+      <p class="kicker">Was bleibt</p>
+      <h2>Fünf Ideen, auf denen wir weiter aufbauen.</h2>
     </div>
-    <div class="week">
-      <div class="model"><b>DeepSeek V4.1 Flash</b><span>⅓ des Budgets</span></div>
-      <div class="model"><b>Kimi K3.1 Pro</b><span>⅓ des Budgets</span></div>
-      <div class="model"><b>Qwen4 35B A3B</b><span>⅓ des Budgets</span></div>
+    <div class="pillars">
+      <div class="pillar"><span class="role">Belohnung</span><b>Schmidhuber</b><span>Belohnt wird Lernen, nicht Überraschung. Reines Rauschen bringt nichts ein. Als Wegweiser beim Streunen verlor diese Regel in Spielzeugwelten gegen einfachere.</span></div>
+      <div class="pillar"><span class="role">Strategie</span><b>Stanley &amp; Lehman</b><span>Ziele täuschen. Trittsteine findet man beim Streunen.</span></div>
+      <div class="pillar"><span class="role">Kosten</span><b>Barrett allostasis</b><span>Ein Budget, durch Vorhersage geregelt. Die Kosten vorwegnehmen und innehalten, bevor das Konto überzogen ist.</span></div>
+      <div class="pillar"><span class="role">Vertrauen</span><b>Leibniz–Bocker</b><span>Jedes Werkzeug hält fest, wie es gebaut wurde, wie oft es versucht wurde und wie oft es funktionierte.</span></div>
+      <div class="pillar"><span class="role">Geduld</span><b>Doya</b><span>Wie weit im Voraus eine Belohnung noch zählt. Auch die Idee, jedem Signal einen Regler zu geben, stammt von Doya.</span></div>
     </div>
-    <div class="score">Punktzahl = <b>gewonnene geprüfte Werkzeuge pro Dollar</b> plus <b>Genauigkeit in Tiefen, die kein Modell zu sehen bekam</b>.</div>
   </div>
 </section>
 
 <section id="roadmap">
   <div class="wrap narrow">
-    <p class="kicker">Fahrplan</p>
+    <p class="kicker">Wie es weitergeht</p>
     <h2>Prüfungen statt Meilensteine.</h2>
     <ol class="road">
-      <li class="done"><span class="when">Monat 0 · erledigt</span><b>Labyrinth: Pilotversuch und Wiederholung</b><p>H2 in diesem einen Labyrinth gestützt, aus dem Kaltstart. Schranke und Operatoren in dieser Bauform widerlegt.</p></li>
-      <li class="done"><span class="when">27. Dezember · erledigt</span><b>Zweiter Test: Schranke und Operatoren</b><p>Die Schranke schlug den Betrieb ohne Schranke, geprüfte Operatoren schlugen ungeprüfte. Beide verloren gegen einfachere Regeln.</p></li>
-      <li class="now"><span class="when">Jetzt</span><b>Die 100-Dollar-Woche</b><p>Drei Modelle wetteifern darum, geprüfte Werkzeuge zu bauen, die in ungesehener Tiefe standhalten.</p></li>
-      <li><span class="when">Monat 3 · Zwischenprüfung</span><b>Version 2: Schlüssel-Tür-Welten</b><p>Bestanden nur, wenn die Komposition aus getesteten Werkzeugen ab Tiefe 6 die Komposition aus allen Fragmenten, eine Vergleichsmethode mit Bibliothekslernen und einfache Erfolgsquoten schlägt und wenn die Schranke bei Budgetüberschreitungen besser abschneidet als keine Schranke und bei der Belohnung besser als eine einfache Tankleuchte. Was durchfällt, fliegt aus dem Entwurf. Nach dem zweiten Test haben wir diese Hürden erhöht: Dort halfen beide Teile, aber beide verloren gegen die einfachere Regel.</p></li>
-      <li><span class="when">Monat 9 · Abschlussprüfung</span><b>Die Aufgaben, an denen das Stückeln diagnostiziert wurde</b><p>Die Testaufteilungen zu Multiplikation und dynamischer Programmierung aus <span lang="en">Faith and Fate</span>. Bestanden nur, wenn die Genauigkeit mit der Tiefe langsamer fällt als bei jeder Vergleichsmethode mit gleichem Rechenaufwand.</p></li>
+      <li class="done"><span class="when">Erledigt</span><b>Sechs Tests in Spielzeugwelten</b><p>Drei Behauptungen hielten stand. Zehn scheiterten, verloren gegen eine einfachere Regel oder brachten nichts.</p></li>
+      <li class="now"><span class="when">Jetzt</span><b>Der Alarm, allein</b><p>Ein kleines Sprachmodell, ein kaputtes Werkzeug, zwei nötige Siege.</p></li>
+      <li><span class="when">Daneben</span><b>Dopamin, Serotonin, Stress und Schlaf</b><p>Wir proben jedes an kleinen, kostenlosen Modellen. Keines hat ein gewertetes Ergebnis. Schlaf heißt: alte Lektionen wiederholen. Ein Gewinner muss mit frischen Daten noch einmal gewinnen, bevor er zählt.</p></li>
+      <li><span class="when">Wenn der Alarm besteht</span><b>Alle Signale zusammen</b><p>Im Gehirn wirken sie aufeinander. Auch für diesen Test veröffentlichen wir die Bestehensregeln, bevor er läuft.</p></li>
     </ol>
   </div>
 </section>
@@ -513,6 +388,7 @@
         <tr><td>28.12.2026</td><td>Fünfter Test, Bestehensregeln vorher festgelegt, 800 neue Seeds. Werkzeuge zu testen lohnt sich, wo Tests billig sind: H1 bestand in einer Spielzeugwelt, 5,1 ± 1,0 Punkte vor einfachen Erfolgsquoten. Das Zertifikat mit Bestanden oder Durchgefallen ist gescheitert. Die Ergebnisse gleichartiger Tests nur zu zählen, war genauso gut oder besser. <a href="https://github.com/charlesfinney/ithaka/tree/main/claims/evidence/decisive-test">Rohdaten und Code</a>.</td></tr>
         <tr><td>28.12.2026</td><td>Sechster Test, Bestehensregeln vorher festgelegt, 2.000 neue Welten, denen die neuen Aufgaben nie ausgehen. Streunen nach Lernfortschritt ist gescheitert. Es verlor gegen zufälliges Streunen unter jüngst gebrauchten Fertigkeiten um 1,0 ± 0,3 Punkte und gegen Vorausplanen um 3,4 ± 0,4. Auch die erste Fassung der selbstregelnden Signale (Dopamin, Stress, Noradrenalin, Serotonin) ist gescheitert: nicht besser als feste Einstellungen. Kein Test nutzte ein Sprachmodell, diese Frage bleibt also offen. <a href="https://github.com/charlesfinney/ithaka/tree/main/claims/evidence/open-ended-test">Rohdaten und Code</a>.</td></tr>
         <tr><td>28.12.2026</td><td>Das Zertifikat hat den Entwurf verlassen, und mit ihm die drei Vertrauensstufen. Jedes Werkzeug trägt jetzt eine einfache Versuchsbilanz: wie es gebaut wurde, wie oft es versucht wurde und wie oft es funktionierte. Die Zwischenprüfung in Monat 3 verlangt nun getestete statt zertifizierte Werkzeuge.</td></tr>
+        <tr><td>28.12.2026</td><td>Neuer Ansatz. Die Signale wirken jetzt in Sprachmodellen, jedes mit einer Aufgabe. Noradrenalin kommt auf dieser Seite als „der Alarm“ dazu. Dopamin belohnte bisher das Lernen; jetzt bestimmt es, wie stark eine Lektion das Modell verändert. Scheitert der Alarm in seinem ersten Test, verlassen alle vier Signale Ithaka. Die Labyrinthe, die drei Hypothesen und der Plan für die 100-Dollar-Woche stehen jetzt unverändert unter <a href="../first-design/de/">Der erste Entwurf</a>.</td></tr>
       </tbody>
     </table>
   </div>
