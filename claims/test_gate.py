@@ -35,8 +35,8 @@ LIES = {
     "a file from outside the evidence folders": ("held", lambda c, r: c["evidence"][0].update(file="README.md"), "outside"),
     "our own file sold as an outside repeat": ("held", outsider, "copy of our own"),
     "a co-author sold as an outsider": ("held", lambda c, r: outsider(c, r, "Nathanael J. Bocker"), "cannot count"),
-    "no way to prove it wrong": ("open", lambda c, r: c.update(falsified_if=" "), "is empty"),
-    "two claims with one id": ("open", lambda c, r: c.update(id="ithaka-001"), "used twice"),
+    "no way to prove it wrong": ("broke", lambda c, r: c.update(falsified_if=" "), "is empty"),
+    "two claims with one id": ("broke", lambda c, r: c.update(id="ithaka-001"), "used twice"),
 }
 
 

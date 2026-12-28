@@ -28,5 +28,11 @@
   "date": "2026-12-28",
   "note": "The main bet failed. Checked tools only tied with plain success rates in a world that left room to win. Claim eight moves to failed, the certificate in claim four reaches its exit, and a narrower, untested bet joins as claim ten.",
   "sha256": "b30e68058d47fb0c193d9e306a254108ad82f95f47ddb647d17e54b094d51b6e"
+ },
+ {
+  "edition": 6,
+  "date": "2026-12-28",
+  "note": "Two more tests. Testing tools pays when tests are cheap: claim ten passed. Three new claims failed: the certificate, straying by learning progress and the self-tuning signals.",
+  "sha256": "7cdc5759ca5eb4b119a9a616f6b4c597c5d1a23adbed987dc7e11ee8cc485e43"
  }
 ]

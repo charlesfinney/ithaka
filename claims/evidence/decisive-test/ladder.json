@@ -1,0 +1,277 @@
+[
+ {
+  "units": 40000,
+  "checks_affordable": true,
+  "plain": {
+   "train": {
+    "kappa": 0.3,
+    "q": 0.25,
+    "window": 30,
+    "p0": 0.15,
+    "s0": 2.0
+   },
+   "solved": [
+    74.53,
+    1.41
+   ],
+   "room": [
+    11.82,
+    1.21
+   ],
+   "tried_prize": [
+    11.82,
+    1.21
+   ]
+  },
+  "ctx": {
+   "train": {
+    "kappa": 0.5,
+    "q": 0.5,
+    "window": 30,
+    "m": 2.0,
+    "p0": 0.3
+   },
+   "solved": [
+    84.12,
+    1.05
+   ],
+   "room": [
+    2.23,
+    0.77
+   ],
+   "tried_prize": [
+    2.23,
+    0.77
+   ]
+  },
+  "planning": [
+   16.18,
+   1.45
+  ],
+  "truth": [
+   86.36,
+   0.78
+  ],
+  "passes": false
+ },
+ {
+  "units": 28000,
+  "checks_affordable": true,
+  "plain": {
+   "train": {
+    "kappa": 0.7,
+    "q": 0.5,
+    "window": 30,
+    "p0": 0.3,
+    "s0": 2.0
+   },
+   "solved": [
+    74.04,
+    1.38
+   ],
+   "room": [
+    12.32,
+    1.23
+   ],
+   "tried_prize": [
+    12.32,
+    1.23
+   ]
+  },
+  "ctx": {
+   "train": {
+    "kappa": 0.3,
+    "q": 0.5,
+    "window": 30,
+    "m": 2.0,
+    "p0": 0.3
+   },
+   "solved": [
+    82.44,
+    1.1
+   ],
+   "room": [
+    3.92,
+    0.84
+   ],
+   "tried_prize": [
+    3.92,
+    0.84
+   ]
+  },
+  "planning": [
+   16.18,
+   1.45
+  ],
+  "truth": [
+   86.36,
+   0.78
+  ],
+  "passes": false
+ },
+ {
+  "units": 20000,
+  "checks_affordable": true,
+  "plain": {
+   "train": {
+    "kappa": 0.5,
+    "q": 0.25,
+    "window": 30,
+    "p0": 0.3,
+    "s0": 2.0
+   },
+   "solved": [
+    72.2,
+    1.63
+   ],
+   "room": [
+    14.16,
+    1.47
+   ],
+   "tried_prize": [
+    14.16,
+    1.47
+   ]
+  },
+  "ctx": {
+   "train": {
+    "kappa": 0.3,
+    "q": 0.5,
+    "window": 30,
+    "m": 1.0,
+    "p0": 0.15
+   },
+   "solved": [
+    80.88,
+    1.33
+   ],
+   "room": [
+    5.48,
+    1.16
+   ],
+   "tried_prize": [
+    5.48,
+    1.16
+   ]
+  },
+  "planning": [
+   16.18,
+   1.45
+  ],
+  "truth": [
+   86.36,
+   0.78
+  ],
+  "passes": false
+ },
+ {
+  "units": 14000,
+  "checks_affordable": true,
+  "plain": {
+   "train": {
+    "kappa": 0.3,
+    "q": 0.5,
+    "window": 30,
+    "p0": 0.3,
+    "s0": 2.0
+   },
+   "solved": [
+    70.96,
+    1.58
+   ],
+   "room": [
+    15.4,
+    1.48
+   ],
+   "tried_prize": [
+    15.35,
+    1.48
+   ]
+  },
+  "ctx": {
+   "train": {
+    "kappa": 0.7,
+    "q": 0.25,
+    "window": 10,
+    "m": 2.0,
+    "p0": 0.15
+   },
+   "solved": [
+    77.94,
+    1.44
+   ],
+   "room": [
+    8.42,
+    1.21
+   ],
+   "tried_prize": [
+    7.92,
+    1.2
+   ]
+  },
+  "planning": [
+   16.18,
+   1.45
+  ],
+  "truth": [
+   86.36,
+   0.78
+  ],
+  "passes": false
+ },
+ {
+  "units": 10000,
+  "checks_affordable": true,
+  "plain": {
+   "train": {
+    "kappa": 0.3,
+    "q": 0.5,
+    "window": 10,
+    "p0": 0.3,
+    "s0": 2.0
+   },
+   "solved": [
+    67.54,
+    1.68
+   ],
+   "room": [
+    18.82,
+    1.61
+   ],
+   "tried_prize": [
+    18.52,
+    1.64
+   ]
+  },
+  "ctx": {
+   "train": {
+    "kappa": 0.7,
+    "q": 0.5,
+    "window": 10,
+    "m": 1.0,
+    "p0": 0.3
+   },
+   "solved": [
+    73.82,
+    1.82
+   ],
+   "room": [
+    12.54,
+    1.78
+   ],
+   "tried_prize": [
+    11.77,
+    1.69
+   ]
+  },
+  "planning": [
+   16.18,
+   1.45
+  ],
+  "truth": [
+   86.36,
+   0.78
+  ],
+  "passes": true
+ }
+]
