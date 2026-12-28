@@ -6,7 +6,7 @@
 
 Python 3.10 or newer, no packages to install.
 """
-import argparse, csv, hashlib, json, math, os, re, statistics, subprocess, sys
+import argparse, csv, gzip, hashlib, json, math, os, re, statistics, subprocess, sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -34,8 +34,9 @@ def canonical(claims):
 def rows(paths):
     out = []
     for p in paths:
-        text = (ROOT / p).read_text("utf-8")
-        if p.endswith(".jsonl"):
+        data = (ROOT / p).read_bytes()
+        text = (gzip.decompress(data) if p.endswith(".gz") else data).decode("utf-8")
+        if p.endswith((".jsonl", ".jsonl.gz")):
             out += [json.loads(line) for line in text.splitlines() if line.strip()]
         elif p.endswith(".csv"):
             out += csv.DictReader(text.splitlines())

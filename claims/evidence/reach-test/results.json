@@ -1,0 +1,4413 @@
+{
+ "seeds": [
+  6000,
+  6799,
+  800
+ ],
+ "rules": {
+  "main": {
+   "room": {
+    "diff": 14.24,
+    "half": 0.78,
+    "low": 13.46,
+    "high": 15.02
+   },
+   "planning": {
+    "diff": 16.92,
+    "half": 0.56,
+    "low": 16.36,
+    "high": 17.48
+   },
+   "prize_for_perfect_checks": {
+    "diff": 10.95,
+    "half": 0.75,
+    "low": 10.2,
+    "high": 11.7
+   },
+   "P1 checked": {
+    "all": {
+     "diff": 9.47,
+     "half": 0.9,
+     "low": 8.57,
+     "high": 10.37
+    },
+    "library": {
+     "diff": 1.95,
+     "half": 0.89,
+     "low": 1.06,
+     "high": 2.84
+    },
+    "rates": {
+     "diff": -0.33,
+     "half": 0.86,
+     "low": -1.19,
+     "high": 0.53
+    }
+   },
+   "P2 checked": {
+    "a": -0.0579,
+    "b": -0.0849,
+    "diff": 0.0269,
+    "low": 0.0243,
+    "high": 0.0297
+   },
+   "P3 checked": {
+    "checked_rates": {
+     "diff": -0.22,
+     "half": 0.19,
+     "low": -0.41,
+     "high": -0.03
+    },
+    "bench": {
+     "diff": 0.07,
+     "half": 0.83,
+     "low": -0.76,
+     "high": 0.9
+    }
+   },
+   "P1 first": {
+    "all": {
+     "diff": 9.54,
+     "half": 0.88,
+     "low": 8.66,
+     "high": 10.42
+    },
+    "library": {
+     "diff": 2.02,
+     "half": 0.86,
+     "low": 1.16,
+     "high": 2.88
+    },
+    "rates": {
+     "diff": -0.26,
+     "half": 0.81,
+     "low": -1.07,
+     "high": 0.55
+    }
+   },
+   "P2 first": {
+    "a": -0.0576,
+    "b": -0.0849,
+    "diff": 0.0272,
+    "low": 0.0246,
+    "high": 0.0299
+   },
+   "P3 first": {
+    "first_rates": {
+     "diff": 0.0,
+     "half": 0.06,
+     "low": -0.06,
+     "high": 0.06
+    },
+    "bench": {
+     "diff": 0.14,
+     "half": 0.82,
+     "low": -0.68,
+     "high": 0.96
+    }
+   },
+   "P1 strict": {
+    "all": {
+     "diff": -50.05,
+     "half": 1.09,
+     "low": -51.14,
+     "high": -48.96
+    },
+    "library": {
+     "diff": -57.57,
+     "half": 1.09,
+     "low": -58.66,
+     "high": -56.48
+    },
+    "rates": {
+     "diff": -59.85,
+     "half": 1.07,
+     "low": -60.92,
+     "high": -58.78
+    }
+   },
+   "P2 strict": {
+    "a": -0.3977,
+    "b": -0.0849,
+    "diff": -0.3128,
+    "low": -0.3254,
+    "high": -0.3
+   },
+   "pass": {
+    "P1 checked": false,
+    "P2 checked": true,
+    "P3 checked": false,
+    "P1 first": false,
+    "P2 first": true,
+    "P3 first": false,
+    "P1 strict": false,
+    "P2 strict": false
+   },
+   "other": {
+    "checked - flat": {
+     "diff": 17.85,
+     "half": 1.42,
+     "low": 16.43,
+     "high": 19.27
+    },
+    "checked - raw": {
+     "diff": 6.33,
+     "half": 0.97,
+     "low": 5.36,
+     "high": 7.3
+    },
+    "first - flat": {
+     "diff": 17.92,
+     "half": 1.39,
+     "low": 16.53,
+     "high": 19.31
+    },
+    "first - raw": {
+     "diff": 6.39,
+     "half": 0.94,
+     "low": 5.45,
+     "high": 7.33
+    },
+    "rates - flat": {
+     "diff": 18.18,
+     "half": 1.24,
+     "low": 16.94,
+     "high": 19.42
+    },
+    "rates - raw": {
+     "diff": 6.65,
+     "half": 0.53,
+     "low": 6.12,
+     "high": 7.18
+    },
+    "informed - rates": {
+     "diff": -0.87,
+     "half": 0.31,
+     "low": -1.18,
+     "high": -0.56
+    },
+    "bench - rates": {
+     "diff": -0.4,
+     "half": 0.86,
+     "low": -1.26,
+     "high": 0.46
+    },
+    "rates - library": {
+     "diff": 2.28,
+     "half": 0.83,
+     "low": 1.45,
+     "high": 3.11
+    },
+    "rates - react": {
+     "diff": 23.16,
+     "half": 0.95,
+     "low": 22.21,
+     "high": 24.11
+    },
+    "checked - checked_nogap": {
+     "diff": -0.04,
+     "half": 0.24,
+     "low": -0.28,
+     "high": 0.2
+    },
+    "first - first_nogap": {
+     "diff": 0.0,
+     "half": 0.0,
+     "low": 0.0,
+     "high": 0.0
+    }
+   }
+  },
+  "u30": {
+   "room": {
+    "diff": 1.2,
+    "half": 0.21,
+    "low": 0.99,
+    "high": 1.41
+   },
+   "planning": {
+    "diff": 16.92,
+    "half": 0.56,
+    "low": 16.36,
+    "high": 17.48
+   },
+   "prize_for_perfect_checks": {
+    "diff": 1.2,
+    "half": 0.21,
+    "low": 0.99,
+    "high": 1.41
+   },
+   "P1 checked": {
+    "all": {
+     "diff": 9.63,
+     "half": 0.44,
+     "low": 9.19,
+     "high": 10.07
+    },
+    "library": {
+     "diff": 4.97,
+     "half": 0.55,
+     "low": 4.42,
+     "high": 5.52
+    },
+    "rates": {
+     "diff": 0.43,
+     "half": 0.24,
+     "low": 0.19,
+     "high": 0.67
+    }
+   },
+   "P2 checked": {
+    "a": -0.0227,
+    "b": -0.0458,
+    "diff": 0.0231,
+    "low": 0.0219,
+    "high": 0.0242
+   },
+   "P3 checked": {
+    "checked_rates": {
+     "diff": 0.21,
+     "half": 0.11,
+     "low": 0.1,
+     "high": 0.32
+    },
+    "bench": {
+     "diff": 0.15,
+     "half": 0.22,
+     "low": -0.07,
+     "high": 0.37
+    }
+   },
+   "P1 first": {
+    "all": {
+     "diff": 9.47,
+     "half": 0.44,
+     "low": 9.03,
+     "high": 9.91
+    },
+    "library": {
+     "diff": 4.81,
+     "half": 0.55,
+     "low": 4.26,
+     "high": 5.36
+    },
+    "rates": {
+     "diff": 0.27,
+     "half": 0.24,
+     "low": 0.03,
+     "high": 0.51
+    }
+   },
+   "P2 first": {
+    "a": -0.023,
+    "b": -0.0458,
+    "diff": 0.0227,
+    "low": 0.0216,
+    "high": 0.0239
+   },
+   "P3 first": {
+    "first_rates": {
+     "diff": 0.05,
+     "half": 0.12,
+     "low": -0.07,
+     "high": 0.17
+    },
+    "bench": {
+     "diff": -0.01,
+     "half": 0.23,
+     "low": -0.24,
+     "high": 0.22
+    }
+   },
+   "P1 strict": {
+    "all": {
+     "diff": 2.62,
+     "half": 1.05,
+     "low": 1.57,
+     "high": 3.67
+    },
+    "library": {
+     "diff": -2.04,
+     "half": 1.11,
+     "low": -3.15,
+     "high": -0.93
+    },
+    "rates": {
+     "diff": -6.58,
+     "half": 0.99,
+     "low": -7.57,
+     "high": -5.59
+    }
+   },
+   "P2 strict": {
+    "a": -0.039,
+    "b": -0.0458,
+    "diff": 0.0068,
+    "low": 0.0042,
+    "high": 0.0093
+   },
+   "pass": {
+    "P1 checked": true,
+    "P2 checked": true,
+    "P3 checked": false,
+    "P1 first": true,
+    "P2 first": true,
+    "P3 first": false,
+    "P1 strict": false,
+    "P2 strict": true
+   },
+   "other": {
+    "checked - flat": {
+     "diff": 0.45,
+     "half": 0.23,
+     "low": 0.22,
+     "high": 0.68
+    },
+    "checked - raw": {
+     "diff": 1.42,
+     "half": 0.29,
+     "low": 1.13,
+     "high": 1.71
+    },
+    "first - flat": {
+     "diff": 0.29,
+     "half": 0.23,
+     "low": 0.06,
+     "high": 0.52
+    },
+    "first - raw": {
+     "diff": 1.26,
+     "half": 0.29,
+     "low": 0.97,
+     "high": 1.55
+    },
+    "rates - flat": {
+     "diff": 0.02,
+     "half": 0.06,
+     "low": -0.04,
+     "high": 0.08
+    },
+    "rates - raw": {
+     "diff": 0.99,
+     "half": 0.17,
+     "low": 0.82,
+     "high": 1.16
+    },
+    "informed - rates": {
+     "diff": -0.27,
+     "half": 0.11,
+     "low": -0.38,
+     "high": -0.16
+    },
+    "bench - rates": {
+     "diff": 0.28,
+     "half": 0.26,
+     "low": 0.02,
+     "high": 0.54
+    },
+    "rates - library": {
+     "diff": 4.54,
+     "half": 0.53,
+     "low": 4.01,
+     "high": 5.07
+    },
+    "rates - react": {
+     "diff": 19.88,
+     "half": 0.69,
+     "low": 19.19,
+     "high": 20.57
+    },
+    "checked - checked_nogap": {
+     "diff": 0.11,
+     "half": 0.2,
+     "low": -0.09,
+     "high": 0.31
+    },
+    "first - first_nogap": {
+     "diff": 0.06,
+     "half": 0.21,
+     "low": -0.15,
+     "high": 0.27
+    }
+   }
+  },
+  "u14": {
+   "room": {
+    "diff": 3.7,
+    "half": 0.37,
+    "low": 3.33,
+    "high": 4.07
+   },
+   "planning": {
+    "diff": 16.92,
+    "half": 0.56,
+    "low": 16.36,
+    "high": 17.48
+   },
+   "prize_for_perfect_checks": {
+    "diff": 3.67,
+    "half": 0.37,
+    "low": 3.3,
+    "high": 4.04
+   },
+   "P1 checked": {
+    "all": {
+     "diff": 13.37,
+     "half": 0.62,
+     "low": 12.75,
+     "high": 13.99
+    },
+    "library": {
+     "diff": 4.87,
+     "half": 0.55,
+     "low": 4.32,
+     "high": 5.42
+    },
+    "rates": {
+     "diff": 1.56,
+     "half": 0.44,
+     "low": 1.12,
+     "high": 2.0
+    }
+   },
+   "P2 checked": {
+    "a": -0.026,
+    "b": -0.0594,
+    "diff": 0.0334,
+    "low": 0.0317,
+    "high": 0.0351
+   },
+   "P3 checked": {
+    "checked_rates": {
+     "diff": 0.4,
+     "half": 0.11,
+     "low": 0.29,
+     "high": 0.51
+    },
+    "bench": {
+     "diff": 1.13,
+     "half": 0.45,
+     "low": 0.68,
+     "high": 1.58
+    }
+   },
+   "P1 first": {
+    "all": {
+     "diff": 12.96,
+     "half": 0.62,
+     "low": 12.34,
+     "high": 13.58
+    },
+    "library": {
+     "diff": 4.46,
+     "half": 0.56,
+     "low": 3.9,
+     "high": 5.02
+    },
+    "rates": {
+     "diff": 1.15,
+     "half": 0.45,
+     "low": 0.7,
+     "high": 1.6
+    }
+   },
+   "P2 first": {
+    "a": -0.027,
+    "b": -0.0594,
+    "diff": 0.0324,
+    "low": 0.0307,
+    "high": 0.0342
+   },
+   "P3 first": {
+    "first_rates": {
+     "diff": -0.01,
+     "half": 0.16,
+     "low": -0.17,
+     "high": 0.15
+    },
+    "bench": {
+     "diff": 0.72,
+     "half": 0.46,
+     "low": 0.26,
+     "high": 1.18
+    }
+   },
+   "P1 strict": {
+    "all": {
+     "diff": -1.29,
+     "half": 1.4,
+     "low": -2.69,
+     "high": 0.11
+    },
+    "library": {
+     "diff": -9.79,
+     "half": 1.39,
+     "low": -11.18,
+     "high": -8.4
+    },
+    "rates": {
+     "diff": -13.1,
+     "half": 1.35,
+     "low": -14.45,
+     "high": -11.75
+    }
+   },
+   "P2 strict": {
+    "a": -0.0623,
+    "b": -0.0594,
+    "diff": -0.0029,
+    "low": -0.0066,
+    "high": 0.0009
+   },
+   "pass": {
+    "P1 checked": true,
+    "P2 checked": true,
+    "P3 checked": true,
+    "P1 first": true,
+    "P2 first": true,
+    "P3 first": false,
+    "P1 strict": false,
+    "P2 strict": false
+   },
+   "other": {
+    "checked - flat": {
+     "diff": 1.45,
+     "half": 0.46,
+     "low": 0.99,
+     "high": 1.91
+    },
+    "checked - raw": {
+     "diff": 2.68,
+     "half": 0.49,
+     "low": 2.19,
+     "high": 3.17
+    },
+    "first - flat": {
+     "diff": 1.04,
+     "half": 0.47,
+     "low": 0.57,
+     "high": 1.51
+    },
+    "first - raw": {
+     "diff": 2.28,
+     "half": 0.5,
+     "low": 1.78,
+     "high": 2.78
+    },
+    "rates - flat": {
+     "diff": -0.11,
+     "half": 0.2,
+     "low": -0.31,
+     "high": 0.09
+    },
+    "rates - raw": {
+     "diff": 1.13,
+     "half": 0.24,
+     "low": 0.89,
+     "high": 1.37
+    },
+    "informed - rates": {
+     "diff": -0.21,
+     "half": 0.18,
+     "low": -0.39,
+     "high": -0.03
+    },
+    "bench - rates": {
+     "diff": 0.43,
+     "half": 0.43,
+     "low": 0.0,
+     "high": 0.86
+    },
+    "rates - library": {
+     "diff": 3.31,
+     "half": 0.44,
+     "low": 2.87,
+     "high": 3.75
+    },
+    "rates - react": {
+     "diff": 21.91,
+     "half": 0.65,
+     "low": 21.26,
+     "high": 22.56
+    },
+    "checked - checked_nogap": {
+     "diff": -0.11,
+     "half": 0.35,
+     "low": -0.46,
+     "high": 0.24
+    },
+    "first - first_nogap": {
+     "diff": -0.09,
+     "half": 0.36,
+     "low": -0.45,
+     "high": 0.27
+    }
+   }
+  },
+  "u7": {
+   "room": {
+    "diff": 10.29,
+    "half": 0.65,
+    "low": 9.64,
+    "high": 10.94
+   },
+   "planning": {
+    "diff": 16.92,
+    "half": 0.56,
+    "low": 16.36,
+    "high": 17.48
+   },
+   "prize_for_perfect_checks": {
+    "diff": 8.95,
+    "half": 0.64,
+    "low": 8.31,
+    "high": 9.59
+   },
+   "P1 checked": {
+    "all": {
+     "diff": 12.13,
+     "half": 0.9,
+     "low": 11.23,
+     "high": 13.03
+    },
+    "library": {
+     "diff": 2.93,
+     "half": 0.89,
+     "low": 2.04,
+     "high": 3.82
+    },
+    "rates": {
+     "diff": 1.01,
+     "half": 0.83,
+     "low": 0.18,
+     "high": 1.84
+    }
+   },
+   "P2 checked": {
+    "a": -0.0439,
+    "b": -0.0762,
+    "diff": 0.0323,
+    "low": 0.0296,
+    "high": 0.0349
+   },
+   "P3 checked": {
+    "checked_rates": {
+     "diff": 0.28,
+     "half": 0.1,
+     "low": 0.18,
+     "high": 0.38
+    },
+    "bench": {
+     "diff": 0.05,
+     "half": 0.81,
+     "low": -0.76,
+     "high": 0.86
+    }
+   },
+   "P1 first": {
+    "all": {
+     "diff": 10.91,
+     "half": 0.89,
+     "low": 10.02,
+     "high": 11.8
+    },
+    "library": {
+     "diff": 1.71,
+     "half": 0.89,
+     "low": 0.82,
+     "high": 2.6
+    },
+    "rates": {
+     "diff": -0.21,
+     "half": 0.84,
+     "low": -1.05,
+     "high": 0.63
+    }
+   },
+   "P2 first": {
+    "a": -0.0472,
+    "b": -0.0762,
+    "diff": 0.029,
+    "low": 0.0264,
+    "high": 0.0317
+   },
+   "P3 first": {
+    "first_rates": {
+     "diff": -0.94,
+     "half": 0.24,
+     "low": -1.18,
+     "high": -0.7
+    },
+    "bench": {
+     "diff": -1.17,
+     "half": 0.83,
+     "low": -2.0,
+     "high": -0.34
+    }
+   },
+   "P1 strict": {
+    "all": {
+     "diff": -34.27,
+     "half": 1.49,
+     "low": -35.76,
+     "high": -32.78
+    },
+    "library": {
+     "diff": -43.47,
+     "half": 1.54,
+     "low": -45.01,
+     "high": -41.93
+    },
+    "rates": {
+     "diff": -45.4,
+     "half": 1.5,
+     "low": -46.9,
+     "high": -43.9
+    }
+   },
+   "P2 strict": {
+    "a": -0.2195,
+    "b": -0.0762,
+    "diff": -0.1433,
+    "low": -0.1517,
+    "high": -0.1344
+   },
+   "pass": {
+    "P1 checked": true,
+    "P2 checked": true,
+    "P3 checked": false,
+    "P1 first": false,
+    "P2 first": true,
+    "P3 first": false,
+    "P1 strict": false,
+    "P2 strict": false
+   },
+   "other": {
+    "checked - flat": {
+     "diff": 8.46,
+     "half": 1.22,
+     "low": 7.24,
+     "high": 9.68
+    },
+    "checked - raw": {
+     "diff": 4.44,
+     "half": 0.93,
+     "low": 3.51,
+     "high": 5.37
+    },
+    "first - flat": {
+     "diff": 7.24,
+     "half": 1.26,
+     "low": 5.98,
+     "high": 8.5
+    },
+    "first - raw": {
+     "diff": 3.22,
+     "half": 0.95,
+     "low": 2.27,
+     "high": 4.17
+    },
+    "rates - flat": {
+     "diff": 7.45,
+     "half": 0.97,
+     "low": 6.48,
+     "high": 8.42
+    },
+    "rates - raw": {
+     "diff": 3.44,
+     "half": 0.45,
+     "low": 2.99,
+     "high": 3.89
+    },
+    "informed - rates": {
+     "diff": -0.74,
+     "half": 0.29,
+     "low": -1.03,
+     "high": -0.45
+    },
+    "bench - rates": {
+     "diff": 0.96,
+     "half": 0.75,
+     "low": 0.21,
+     "high": 1.71
+    },
+    "rates - library": {
+     "diff": 1.92,
+     "half": 0.5,
+     "low": 1.42,
+     "high": 2.42
+    },
+    "rates - react": {
+     "diff": 23.27,
+     "half": 0.75,
+     "low": 22.52,
+     "high": 24.02
+    },
+    "checked - checked_nogap": {
+     "diff": 0.08,
+     "half": 0.25,
+     "low": -0.17,
+     "high": 0.33
+    },
+    "first - first_nogap": {
+     "diff": 0.25,
+     "half": 0.67,
+     "low": -0.42,
+     "high": 0.92
+    }
+   }
+  },
+  "weak4": {
+   "room": {
+    "diff": 20.9,
+    "half": 0.88,
+    "low": 20.02,
+    "high": 21.78
+   },
+   "planning": {
+    "diff": 14.61,
+    "half": 0.51,
+    "low": 14.1,
+    "high": 15.12
+   },
+   "prize_for_perfect_checks": {
+    "diff": 12.82,
+    "half": 0.83,
+    "low": 11.99,
+    "high": 13.65
+   },
+   "P1 checked": {
+    "all": {
+     "diff": 17.19,
+     "half": 0.93,
+     "low": 16.26,
+     "high": 18.12
+    },
+    "library": {
+     "diff": -0.95,
+     "half": 1.01,
+     "low": -1.96,
+     "high": 0.06
+    },
+    "rates": {
+     "diff": 0.23,
+     "half": 0.93,
+     "low": -0.7,
+     "high": 1.16
+    }
+   },
+   "P2 checked": {
+    "a": -0.0758,
+    "b": -0.132,
+    "diff": 0.0561,
+    "low": 0.0528,
+    "high": 0.0593
+   },
+   "P3 checked": {
+    "checked_rates": {
+     "diff": 0.02,
+     "half": 0.07,
+     "low": -0.05,
+     "high": 0.09
+    },
+    "bench": {
+     "diff": -0.37,
+     "half": 0.94,
+     "low": -1.31,
+     "high": 0.57
+    }
+   },
+   "P1 first": {
+    "all": {
+     "diff": 17.19,
+     "half": 0.93,
+     "low": 16.26,
+     "high": 18.12
+    },
+    "library": {
+     "diff": -0.95,
+     "half": 1.01,
+     "low": -1.96,
+     "high": 0.06
+    },
+    "rates": {
+     "diff": 0.23,
+     "half": 0.93,
+     "low": -0.7,
+     "high": 1.16
+    }
+   },
+   "P2 first": {
+    "a": -0.0758,
+    "b": -0.132,
+    "diff": 0.0561,
+    "low": 0.0528,
+    "high": 0.0593
+   },
+   "P3 first": {
+    "first_rates": {
+     "diff": 0.02,
+     "half": 0.07,
+     "low": -0.05,
+     "high": 0.09
+    },
+    "bench": {
+     "diff": -0.37,
+     "half": 0.94,
+     "low": -1.31,
+     "high": 0.57
+    }
+   },
+   "P1 strict": {
+    "all": {
+     "diff": -41.22,
+     "half": 0.9,
+     "low": -42.12,
+     "high": -40.32
+    },
+    "library": {
+     "diff": -59.36,
+     "half": 0.98,
+     "low": -60.34,
+     "high": -58.38
+    },
+    "rates": {
+     "diff": -58.18,
+     "half": 1.01,
+     "low": -59.19,
+     "high": -57.17
+    }
+   },
+   "P2 strict": {
+    "a": -0.5002,
+    "b": -0.132,
+    "diff": -0.3682,
+    "low": -0.3837,
+    "high": -0.3536
+   },
+   "pass": {
+    "P1 checked": false,
+    "P2 checked": true,
+    "P3 checked": false,
+    "P1 first": false,
+    "P2 first": true,
+    "P3 first": false,
+    "P1 strict": false,
+    "P2 strict": false
+   },
+   "other": {
+    "checked - flat": {
+     "diff": 14.28,
+     "half": 1.34,
+     "low": 12.94,
+     "high": 15.62
+    },
+    "checked - raw": {
+     "diff": 7.76,
+     "half": 1.03,
+     "low": 6.73,
+     "high": 8.79
+    },
+    "first - flat": {
+     "diff": 14.28,
+     "half": 1.34,
+     "low": 12.94,
+     "high": 15.62
+    },
+    "first - raw": {
+     "diff": 7.76,
+     "half": 1.03,
+     "low": 6.73,
+     "high": 8.79
+    },
+    "rates - flat": {
+     "diff": 14.05,
+     "half": 1.01,
+     "low": 13.04,
+     "high": 15.06
+    },
+    "rates - raw": {
+     "diff": 7.53,
+     "half": 0.53,
+     "low": 7.0,
+     "high": 8.06
+    },
+    "informed - rates": {
+     "diff": -1.65,
+     "half": 0.33,
+     "low": -1.98,
+     "high": -1.32
+    },
+    "bench - rates": {
+     "diff": 0.59,
+     "half": 0.97,
+     "low": -0.38,
+     "high": 1.56
+    },
+    "rates - library": {
+     "diff": -1.17,
+     "half": 0.97,
+     "low": -2.14,
+     "high": -0.2
+    },
+    "rates - react": {
+     "diff": 17.77,
+     "half": 0.95,
+     "low": 16.82,
+     "high": 18.72
+    },
+    "checked - checked_nogap": {
+     "diff": 0.0,
+     "half": 0.0,
+     "low": 0.0,
+     "high": 0.0
+    },
+    "first - first_nogap": {
+     "diff": 0.0,
+     "half": 0.0,
+     "low": 0.0,
+     "high": 0.0
+    }
+   }
+  },
+  "trivia": {
+   "room": {
+    "diff": 24.79,
+    "half": 0.84,
+    "low": 23.95,
+    "high": 25.63
+   },
+   "planning": {
+    "diff": 16.94,
+    "half": 0.55,
+    "low": 16.39,
+    "high": 17.49
+   },
+   "prize_for_perfect_checks": {
+    "diff": 11.35,
+    "half": 0.76,
+    "low": 10.59,
+    "high": 12.11
+   },
+   "P1 checked": {
+    "all": {
+     "diff": 6.69,
+     "half": 0.97,
+     "low": 5.72,
+     "high": 7.66
+    },
+    "library": {
+     "diff": 1.47,
+     "half": 0.99,
+     "low": 0.48,
+     "high": 2.46
+    },
+    "rates": {
+     "diff": -0.17,
+     "half": 0.95,
+     "low": -1.12,
+     "high": 0.78
+    }
+   },
+   "P2 checked": {
+    "a": -0.0904,
+    "b": -0.1116,
+    "diff": 0.0211,
+    "low": 0.0177,
+    "high": 0.0246
+   },
+   "P3 checked": {
+    "checked_rates": {
+     "diff": -0.19,
+     "half": 0.17,
+     "low": -0.36,
+     "high": -0.02
+    },
+    "bench": {
+     "diff": 0.87,
+     "half": 0.99,
+     "low": -0.12,
+     "high": 1.86
+    }
+   },
+   "P1 first": {
+    "all": {
+     "diff": 5.93,
+     "half": 1.01,
+     "low": 4.92,
+     "high": 6.94
+    },
+    "library": {
+     "diff": 0.71,
+     "half": 1.03,
+     "low": -0.32,
+     "high": 1.74
+    },
+    "rates": {
+     "diff": -0.93,
+     "half": 1.0,
+     "low": -1.93,
+     "high": 0.07
+    }
+   },
+   "P2 first": {
+    "a": -0.0926,
+    "b": -0.1116,
+    "diff": 0.019,
+    "low": 0.0155,
+    "high": 0.0225
+   },
+   "P3 first": {
+    "first_rates": {
+     "diff": -0.05,
+     "half": 0.1,
+     "low": -0.15,
+     "high": 0.05
+    },
+    "bench": {
+     "diff": 0.11,
+     "half": 1.0,
+     "low": -0.89,
+     "high": 1.11
+    }
+   },
+   "P1 strict": {
+    "all": {
+     "diff": -50.94,
+     "half": 0.92,
+     "low": -51.86,
+     "high": -50.02
+    },
+    "library": {
+     "diff": -56.17,
+     "half": 0.94,
+     "low": -57.11,
+     "high": -55.23
+    },
+    "rates": {
+     "diff": -57.81,
+     "half": 0.91,
+     "low": -58.72,
+     "high": -56.9
+    }
+   },
+   "P2 strict": {
+    "a": -0.64,
+    "b": -0.1116,
+    "diff": -0.5284,
+    "low": -0.5488,
+    "high": -0.5086
+   },
+   "pass": {
+    "P1 checked": false,
+    "P2 checked": true,
+    "P3 checked": false,
+    "P1 first": false,
+    "P2 first": true,
+    "P3 first": false,
+    "P1 strict": false,
+    "P2 strict": false
+   },
+   "other": {
+    "checked - flat": {
+     "diff": 36.39,
+     "half": 1.23,
+     "low": 35.16,
+     "high": 37.62
+    },
+    "checked - raw": {
+     "diff": 11.71,
+     "half": 1.03,
+     "low": 10.68,
+     "high": 12.74
+    },
+    "first - flat": {
+     "diff": 35.63,
+     "half": 1.25,
+     "low": 34.38,
+     "high": 36.88
+    },
+    "first - raw": {
+     "diff": 10.95,
+     "half": 1.06,
+     "low": 9.89,
+     "high": 12.01
+    },
+    "rates - flat": {
+     "diff": 36.57,
+     "half": 1.02,
+     "low": 35.55,
+     "high": 37.59
+    },
+    "rates - raw": {
+     "diff": 11.88,
+     "half": 0.6,
+     "low": 11.28,
+     "high": 12.48
+    },
+    "informed - rates": {
+     "diff": -0.83,
+     "half": 0.32,
+     "low": -1.15,
+     "high": -0.51
+    },
+    "bench - rates": {
+     "diff": -1.04,
+     "half": 1.04,
+     "low": -2.08,
+     "high": 0.0
+    },
+    "rates - library": {
+     "diff": 1.64,
+     "half": 0.47,
+     "low": 1.17,
+     "high": 2.11
+    },
+    "rates - react": {
+     "diff": 20.72,
+     "half": 0.77,
+     "low": 19.95,
+     "high": 21.49
+    },
+    "checked - checked_nogap": {
+     "diff": -0.02,
+     "half": 0.18,
+     "low": -0.2,
+     "high": 0.16
+    },
+    "first - first_nogap": {
+     "diff": 0.0,
+     "half": 0.0,
+     "low": 0.0,
+     "high": 0.0
+    }
+   }
+  },
+  "spare": {
+   "room": {
+    "diff": 30.22,
+    "half": 0.97,
+    "low": 29.25,
+    "high": 31.19
+   },
+   "planning": {
+    "diff": 3.72,
+    "half": 0.35,
+    "low": 3.37,
+    "high": 4.07
+   },
+   "prize_for_perfect_checks": {
+    "diff": 25.16,
+    "half": 0.96,
+    "low": 24.2,
+    "high": 26.12
+   },
+   "P1 checked": {
+    "all": {
+     "diff": 18.81,
+     "half": 1.01,
+     "low": 17.8,
+     "high": 19.82
+    },
+    "library": {
+     "diff": 5.47,
+     "half": 1.19,
+     "low": 4.28,
+     "high": 6.66
+    },
+    "rates": {
+     "diff": 4.57,
+     "half": 1.15,
+     "low": 3.42,
+     "high": 5.72
+    }
+   },
+   "P2 checked": {
+    "a": -0.0752,
+    "b": -0.129,
+    "diff": 0.0538,
+    "low": 0.0502,
+    "high": 0.0573
+   },
+   "P3 checked": {
+    "checked_rates": {
+     "diff": -0.71,
+     "half": 0.21,
+     "low": -0.92,
+     "high": -0.5
+    },
+    "bench": {
+     "diff": 4.3,
+     "half": 1.05,
+     "low": 3.25,
+     "high": 5.35
+    }
+   },
+   "P1 first": {
+    "all": {
+     "diff": 11.88,
+     "half": 0.98,
+     "low": 10.9,
+     "high": 12.86
+    },
+    "library": {
+     "diff": -1.46,
+     "half": 1.11,
+     "low": -2.57,
+     "high": -0.35
+    },
+    "rates": {
+     "diff": -2.36,
+     "half": 1.09,
+     "low": -3.45,
+     "high": -1.27
+    }
+   },
+   "P2 first": {
+    "a": -0.094,
+    "b": -0.129,
+    "diff": 0.0349,
+    "low": 0.0315,
+    "high": 0.0384
+   },
+   "P3 first": {
+    "first_rates": {
+     "diff": -2.56,
+     "half": 0.31,
+     "low": -2.87,
+     "high": -2.25
+    },
+    "bench": {
+     "diff": -2.62,
+     "half": 1.07,
+     "low": -3.69,
+     "high": -1.55
+    }
+   },
+   "P1 strict": {
+    "all": {
+     "diff": -24.56,
+     "half": 1.28,
+     "low": -25.84,
+     "high": -23.28
+    },
+    "library": {
+     "diff": -37.9,
+     "half": 1.46,
+     "low": -39.36,
+     "high": -36.44
+    },
+    "rates": {
+     "diff": -38.8,
+     "half": 1.38,
+     "low": -40.18,
+     "high": -37.42
+    }
+   },
+   "P2 strict": {
+    "a": -0.2802,
+    "b": -0.129,
+    "diff": -0.1512,
+    "low": -0.1609,
+    "high": -0.1412
+   },
+   "pass": {
+    "P1 checked": true,
+    "P2 checked": true,
+    "P3 checked": false,
+    "P1 first": false,
+    "P2 first": true,
+    "P3 first": false,
+    "P1 strict": false,
+    "P2 strict": false
+   },
+   "other": {
+    "checked - flat": {
+     "diff": 10.14,
+     "half": 1.24,
+     "low": 8.9,
+     "high": 11.38
+    },
+    "checked - raw": {
+     "diff": 10.96,
+     "half": 1.14,
+     "low": 9.82,
+     "high": 12.1
+    },
+    "first - flat": {
+     "diff": 3.22,
+     "half": 1.19,
+     "low": 2.03,
+     "high": 4.41
+    },
+    "first - raw": {
+     "diff": 4.03,
+     "half": 1.1,
+     "low": 2.93,
+     "high": 5.13
+    },
+    "rates - flat": {
+     "diff": 5.57,
+     "half": 0.64,
+     "low": 4.93,
+     "high": 6.21
+    },
+    "rates - raw": {
+     "diff": 6.39,
+     "half": 0.61,
+     "low": 5.78,
+     "high": 7.0
+    },
+    "informed - rates": {
+     "diff": -0.84,
+     "half": 0.4,
+     "low": -1.24,
+     "high": -0.44
+    },
+    "bench - rates": {
+     "diff": 0.26,
+     "half": 1.05,
+     "low": -0.79,
+     "high": 1.31
+    },
+    "rates - library": {
+     "diff": 0.9,
+     "half": 1.06,
+     "low": -0.16,
+     "high": 1.96
+    },
+    "rates - react": {
+     "diff": 4.9,
+     "half": 1.09,
+     "low": 3.81,
+     "high": 5.99
+    },
+    "checked - checked_nogap": {
+     "diff": 0.63,
+     "half": 0.84,
+     "low": -0.21,
+     "high": 1.47
+    },
+    "first - first_nogap": {
+     "diff": -0.2,
+     "half": 0.45,
+     "low": -0.65,
+     "high": 0.25
+    }
+   }
+  },
+  "cheap": {
+   "room": {
+    "diff": 14.24,
+    "half": 0.78,
+    "low": 13.46,
+    "high": 15.02
+   },
+   "planning": {
+    "diff": 16.92,
+    "half": 0.56,
+    "low": 16.36,
+    "high": 17.48
+   },
+   "prize_for_perfect_checks": {
+    "diff": 10.95,
+    "half": 0.75,
+    "low": 10.2,
+    "high": 11.7
+   },
+   "P1 checked": {
+    "all": {
+     "diff": 15.63,
+     "half": 0.92,
+     "low": 14.71,
+     "high": 16.55
+    },
+    "library": {
+     "diff": 8.11,
+     "half": 0.89,
+     "low": 7.22,
+     "high": 9.0
+    },
+    "rates": {
+     "diff": 5.83,
+     "half": 0.85,
+     "low": 4.98,
+     "high": 6.68
+    }
+   },
+   "P2 checked": {
+    "a": -0.0417,
+    "b": -0.0849,
+    "diff": 0.0432,
+    "low": 0.0403,
+    "high": 0.046
+   },
+   "P3 checked": {
+    "checked_rates": {
+     "diff": 0.23,
+     "half": 0.1,
+     "low": 0.13,
+     "high": 0.33
+    },
+    "bench": {
+     "diff": 3.55,
+     "half": 0.78,
+     "low": 2.77,
+     "high": 4.33
+    }
+   },
+   "P1 first": {
+    "all": {
+     "diff": 14.29,
+     "half": 0.9,
+     "low": 13.39,
+     "high": 15.19
+    },
+    "library": {
+     "diff": 6.77,
+     "half": 0.9,
+     "low": 5.87,
+     "high": 7.67
+    },
+    "rates": {
+     "diff": 4.49,
+     "half": 0.87,
+     "low": 3.62,
+     "high": 5.36
+    }
+   },
+   "P2 first": {
+    "a": -0.045,
+    "b": -0.0849,
+    "diff": 0.0399,
+    "low": 0.0372,
+    "high": 0.0426
+   },
+   "P3 first": {
+    "first_rates": {
+     "diff": -0.94,
+     "half": 0.25,
+     "low": -1.19,
+     "high": -0.69
+    },
+    "bench": {
+     "diff": 2.21,
+     "half": 0.79,
+     "low": 1.42,
+     "high": 3.0
+    }
+   },
+   "P1 strict": {
+    "all": {
+     "diff": -28.6,
+     "half": 1.65,
+     "low": -30.25,
+     "high": -26.95
+    },
+    "library": {
+     "diff": -36.12,
+     "half": 1.65,
+     "low": -37.77,
+     "high": -34.47
+    },
+    "rates": {
+     "diff": -38.4,
+     "half": 1.58,
+     "low": -39.98,
+     "high": -36.82
+    }
+   },
+   "P2 strict": {
+    "a": -0.2016,
+    "b": -0.0849,
+    "diff": -0.1167,
+    "low": -0.1256,
+    "high": -0.108
+   },
+   "pass": {
+    "P1 checked": true,
+    "P2 checked": true,
+    "P3 checked": true,
+    "P1 first": true,
+    "P2 first": true,
+    "P3 first": false,
+    "P1 strict": false,
+    "P2 strict": false
+   },
+   "other": {
+    "checked - flat": {
+     "diff": 24.01,
+     "half": 1.39,
+     "low": 22.62,
+     "high": 25.4
+    },
+    "checked - raw": {
+     "diff": 12.49,
+     "half": 0.98,
+     "low": 11.51,
+     "high": 13.47
+    },
+    "first - flat": {
+     "diff": 22.67,
+     "half": 1.41,
+     "low": 21.26,
+     "high": 24.08
+    },
+    "first - raw": {
+     "diff": 11.15,
+     "half": 0.99,
+     "low": 10.16,
+     "high": 12.14
+    },
+    "rates - flat": {
+     "diff": 18.18,
+     "half": 1.24,
+     "low": 16.94,
+     "high": 19.42
+    },
+    "rates - raw": {
+     "diff": 6.65,
+     "half": 0.53,
+     "low": 6.12,
+     "high": 7.18
+    },
+    "informed - rates": {
+     "diff": -0.87,
+     "half": 0.31,
+     "low": -1.18,
+     "high": -0.56
+    },
+    "bench - rates": {
+     "diff": 2.28,
+     "half": 0.97,
+     "low": 1.31,
+     "high": 3.25
+    },
+    "rates - library": {
+     "diff": 2.28,
+     "half": 0.83,
+     "low": 1.45,
+     "high": 3.11
+    },
+    "rates - react": {
+     "diff": 23.16,
+     "half": 0.95,
+     "low": 22.21,
+     "high": 24.11
+    },
+    "checked - checked_nogap": {
+     "diff": -0.05,
+     "half": 0.45,
+     "low": -0.5,
+     "high": 0.4
+    },
+    "first - first_nogap": {
+     "diff": -0.11,
+     "half": 0.49,
+     "low": -0.6,
+     "high": 0.38
+    }
+   }
+  }
+ },
+ "solved_6to8": {
+  "main": {
+   "rates": [
+    72.31,
+    0.82
+   ],
+   "flat": [
+    54.13,
+    1.41
+   ],
+   "raw": [
+    65.66,
+    0.95
+   ],
+   "tried": [
+    83.26,
+    0.42
+   ],
+   "informed": [
+    71.44,
+    0.86
+   ],
+   "truth": [
+    86.54,
+    0.29
+   ],
+   "truth1": [
+    69.63,
+    0.53
+   ],
+   "react": [
+    49.15,
+    0.82
+   ],
+   "all": [
+    62.51,
+    0.83
+   ],
+   "library": [
+    70.03,
+    0.82
+   ],
+   "bench": [
+    71.91,
+    0.81
+   ],
+   "checked": [
+    71.98,
+    0.8
+   ],
+   "checked_rates": [
+    72.2,
+    0.81
+   ],
+   "checked_nogap": [
+    72.02,
+    0.8
+   ],
+   "strict": [
+    12.46,
+    0.75
+   ],
+   "first": [
+    72.05,
+    0.8
+   ],
+   "first_rates": [
+    72.04,
+    0.81
+   ],
+   "first_nogap": [
+    72.05,
+    0.8
+   ]
+  },
+  "u30": {
+   "rates": [
+    85.35,
+    0.36
+   ],
+   "flat": [
+    85.32,
+    0.36
+   ],
+   "raw": [
+    84.36,
+    0.41
+   ],
+   "tried": [
+    86.54,
+    0.29
+   ],
+   "informed": [
+    85.07,
+    0.39
+   ],
+   "truth": [
+    86.54,
+    0.29
+   ],
+   "truth1": [
+    69.63,
+    0.53
+   ],
+   "react": [
+    65.47,
+    0.64
+   ],
+   "all": [
+    76.15,
+    0.51
+   ],
+   "library": [
+    80.8,
+    0.62
+   ],
+   "bench": [
+    85.62,
+    0.35
+   ],
+   "checked": [
+    85.78,
+    0.32
+   ],
+   "checked_rates": [
+    85.56,
+    0.34
+   ],
+   "checked_nogap": [
+    85.67,
+    0.33
+   ],
+   "strict": [
+    78.77,
+    1.04
+   ],
+   "first": [
+    85.62,
+    0.33
+   ],
+   "first_rates": [
+    85.56,
+    0.34
+   ],
+   "first_nogap": [
+    85.56,
+    0.33
+   ]
+  },
+  "u14": {
+   "rates": [
+    82.84,
+    0.47
+   ],
+   "flat": [
+    82.96,
+    0.49
+   ],
+   "raw": [
+    81.72,
+    0.52
+   ],
+   "tried": [
+    86.51,
+    0.29
+   ],
+   "informed": [
+    82.64,
+    0.49
+   ],
+   "truth": [
+    86.54,
+    0.29
+   ],
+   "truth1": [
+    69.63,
+    0.53
+   ],
+   "react": [
+    60.93,
+    0.66
+   ],
+   "all": [
+    71.04,
+    0.61
+   ],
+   "library": [
+    79.54,
+    0.6
+   ],
+   "bench": [
+    83.28,
+    0.48
+   ],
+   "checked": [
+    84.4,
+    0.39
+   ],
+   "checked_rates": [
+    84.0,
+    0.41
+   ],
+   "checked_nogap": [
+    84.51,
+    0.4
+   ],
+   "strict": [
+    69.75,
+    1.35
+   ],
+   "first": [
+    84.0,
+    0.4
+   ],
+   "first_rates": [
+    84.0,
+    0.41
+   ],
+   "first_nogap": [
+    84.09,
+    0.41
+   ]
+  },
+  "u7": {
+   "rates": [
+    76.26,
+    0.7
+   ],
+   "flat": [
+    68.8,
+    1.17
+   ],
+   "raw": [
+    72.82,
+    0.82
+   ],
+   "tried": [
+    85.21,
+    0.35
+   ],
+   "informed": [
+    75.52,
+    0.75
+   ],
+   "truth": [
+    86.54,
+    0.29
+   ],
+   "truth1": [
+    69.63,
+    0.53
+   ],
+   "react": [
+    52.99,
+    0.79
+   ],
+   "all": [
+    65.14,
+    0.76
+   ],
+   "library": [
+    74.33,
+    0.75
+   ],
+   "bench": [
+    77.22,
+    0.69
+   ],
+   "checked": [
+    77.26,
+    0.66
+   ],
+   "checked_rates": [
+    76.99,
+    0.67
+   ],
+   "checked_nogap": [
+    77.18,
+    0.68
+   ],
+   "strict": [
+    30.86,
+    1.35
+   ],
+   "first": [
+    76.04,
+    0.67
+   ],
+   "first_rates": [
+    76.98,
+    0.66
+   ],
+   "first_nogap": [
+    75.8,
+    0.71
+   ]
+  },
+  "weak4": {
+   "rates": [
+    65.64,
+    0.9
+   ],
+   "flat": [
+    51.59,
+    1.34
+   ],
+   "raw": [
+    58.11,
+    0.98
+   ],
+   "tried": [
+    78.46,
+    0.64
+   ],
+   "informed": [
+    64.0,
+    0.93
+   ],
+   "truth": [
+    86.54,
+    0.29
+   ],
+   "truth1": [
+    71.93,
+    0.46
+   ],
+   "react": [
+    47.88,
+    0.72
+   ],
+   "all": [
+    48.68,
+    0.79
+   ],
+   "library": [
+    66.82,
+    0.84
+   ],
+   "bench": [
+    66.24,
+    0.86
+   ],
+   "checked": [
+    65.87,
+    0.88
+   ],
+   "checked_rates": [
+    65.85,
+    0.89
+   ],
+   "checked_nogap": [
+    65.87,
+    0.88
+   ],
+   "strict": [
+    7.46,
+    0.53
+   ],
+   "first": [
+    65.87,
+    0.88
+   ],
+   "first_rates": [
+    65.85,
+    0.89
+   ],
+   "first_nogap": [
+    65.87,
+    0.88
+   ]
+  },
+  "trivia": {
+   "rates": [
+    61.76,
+    0.88
+   ],
+   "flat": [
+    25.19,
+    1.07
+   ],
+   "raw": [
+    49.88,
+    0.92
+   ],
+   "tried": [
+    73.11,
+    0.69
+   ],
+   "informed": [
+    60.93,
+    0.9
+   ],
+   "truth": [
+    86.54,
+    0.29
+   ],
+   "truth1": [
+    69.61,
+    0.5
+   ],
+   "react": [
+    41.04,
+    0.74
+   ],
+   "all": [
+    54.89,
+    0.89
+   ],
+   "library": [
+    60.12,
+    0.89
+   ],
+   "bench": [
+    60.72,
+    0.95
+   ],
+   "checked": [
+    61.58,
+    0.9
+   ],
+   "checked_rates": [
+    61.77,
+    0.9
+   ],
+   "checked_nogap": [
+    61.61,
+    0.9
+   ],
+   "strict": [
+    3.95,
+    0.33
+   ],
+   "first": [
+    60.83,
+    0.92
+   ],
+   "first_rates": [
+    60.88,
+    0.91
+   ],
+   "first_nogap": [
+    60.83,
+    0.92
+   ]
+  },
+  "spare": {
+   "rates": [
+    60.77,
+    0.99
+   ],
+   "flat": [
+    55.2,
+    1.12
+   ],
+   "raw": [
+    54.38,
+    0.99
+   ],
+   "tried": [
+    85.93,
+    0.47
+   ],
+   "informed": [
+    59.93,
+    1.0
+   ],
+   "truth": [
+    91.0,
+    0.24
+   ],
+   "truth1": [
+    87.28,
+    0.28
+   ],
+   "react": [
+    55.87,
+    0.96
+   ],
+   "all": [
+    46.53,
+    0.75
+   ],
+   "library": [
+    59.87,
+    0.98
+   ],
+   "bench": [
+    61.04,
+    0.96
+   ],
+   "checked": [
+    65.34,
+    0.92
+   ],
+   "checked_rates": [
+    66.04,
+    0.94
+   ],
+   "checked_nogap": [
+    64.7,
+    0.93
+   ],
+   "strict": [
+    21.98,
+    1.1
+   ],
+   "first": [
+    58.41,
+    0.9
+   ],
+   "first_rates": [
+    60.97,
+    0.92
+   ],
+   "first_nogap": [
+    58.62,
+    0.93
+   ]
+  },
+  "cheap": {
+   "rates": [
+    72.31,
+    0.82
+   ],
+   "flat": [
+    54.13,
+    1.41
+   ],
+   "raw": [
+    65.66,
+    0.95
+   ],
+   "tried": [
+    83.26,
+    0.42
+   ],
+   "informed": [
+    71.44,
+    0.86
+   ],
+   "truth": [
+    86.54,
+    0.29
+   ],
+   "truth1": [
+    69.63,
+    0.53
+   ],
+   "react": [
+    49.15,
+    0.82
+   ],
+   "all": [
+    62.51,
+    0.83
+   ],
+   "library": [
+    70.03,
+    0.82
+   ],
+   "bench": [
+    74.59,
+    0.75
+   ],
+   "checked": [
+    78.14,
+    0.61
+   ],
+   "checked_rates": [
+    77.91,
+    0.62
+   ],
+   "checked_nogap": [
+    78.19,
+    0.6
+   ],
+   "strict": [
+    33.91,
+    1.52
+   ],
+   "first": [
+    76.8,
+    0.64
+   ],
+   "first_rates": [
+    77.74,
+    0.65
+   ],
+   "first_nogap": [
+    76.91,
+    0.64
+   ]
+  }
+ },
+ "by_depth_main": {
+  "rates": [
+   97.93,
+   96.02,
+   93.74,
+   90.16,
+   84.73,
+   78.86,
+   72.12,
+   65.95
+  ],
+  "flat": [
+   97.93,
+   95.98,
+   93.66,
+   83.13,
+   72.22,
+   62.54,
+   53.65,
+   46.21
+  ],
+  "raw": [
+   97.93,
+   95.88,
+   93.34,
+   88.56,
+   81.27,
+   73.6,
+   65.45,
+   57.92
+  ],
+  "tried": [
+   97.93,
+   96.12,
+   94.18,
+   92.13,
+   89.13,
+   86.28,
+   83.48,
+   80.0
+  ],
+  "informed": [
+   97.93,
+   95.92,
+   93.54,
+   89.79,
+   84.08,
+   78.12,
+   71.31,
+   64.89
+  ],
+  "truth": [
+   97.93,
+   96.12,
+   94.18,
+   92.47,
+   90.17,
+   88.32,
+   86.63,
+   84.68
+  ],
+  "truth1": [
+   98.02,
+   95.07,
+   91.19,
+   86.26,
+   80.76,
+   75.38,
+   69.6,
+   63.9
+  ],
+  "react": [
+   98.02,
+   94.17,
+   88.35,
+   80.65,
+   70.07,
+   59.31,
+   48.52,
+   39.63
+  ],
+  "all": [
+   97.93,
+   95.42,
+   91.62,
+   86.4,
+   78.83,
+   70.99,
+   62.42,
+   54.12
+  ],
+  "library": [
+   97.93,
+   95.91,
+   93.26,
+   89.1,
+   83.39,
+   77.04,
+   70.07,
+   62.99
+  ],
+  "bench": [
+   97.93,
+   96.02,
+   93.62,
+   90.04,
+   84.26,
+   78.4,
+   72.06,
+   65.27
+  ],
+  "checked": [
+   97.93,
+   96.01,
+   93.74,
+   90.21,
+   84.99,
+   78.64,
+   72.13,
+   65.17
+  ],
+  "checked_rates": [
+   97.93,
+   96.04,
+   93.81,
+   90.36,
+   85.22,
+   78.79,
+   72.33,
+   65.48
+  ],
+  "checked_nogap": [
+   97.93,
+   96.02,
+   93.75,
+   90.23,
+   85.06,
+   78.72,
+   72.17,
+   65.17
+  ],
+  "strict": [
+   95.11,
+   91.1,
+   87.38,
+   51.11,
+   30.08,
+   18.41,
+   11.57,
+   7.39
+  ],
+  "first": [
+   97.93,
+   96.04,
+   93.78,
+   90.19,
+   84.8,
+   78.47,
+   72.22,
+   65.45
+  ],
+  "first_rates": [
+   97.93,
+   96.04,
+   93.78,
+   90.2,
+   84.83,
+   78.47,
+   72.21,
+   65.45
+  ],
+  "first_nogap": [
+   97.93,
+   96.04,
+   93.78,
+   90.19,
+   84.8,
+   78.47,
+   72.22,
+   65.45
+  ]
+ },
+ "losses": {
+  "main": {
+   "rates": {
+    "solved": 72.3,
+    "lost_to_error": 27.7,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 4.6,
+    "rescued": 0.0
+   },
+   "flat": {
+    "solved": 54.1,
+    "lost_to_error": 45.9,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 8.5,
+    "rescued": 0.0
+   },
+   "raw": {
+    "solved": 65.7,
+    "lost_to_error": 34.3,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 6.1,
+    "rescued": 0.0
+   },
+   "tried": {
+    "solved": 83.3,
+    "lost_to_error": 16.7,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 2.6,
+    "rescued": 0.0
+   },
+   "informed": {
+    "solved": 71.4,
+    "lost_to_error": 28.6,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 4.8,
+    "rescued": 0.0
+   },
+   "truth": {
+    "solved": 86.5,
+    "lost_to_error": 13.5,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 2.0,
+    "rescued": 0.0
+   },
+   "truth1": {
+    "solved": 69.6,
+    "lost_to_error": 14.3,
+    "lost_to_gap": 16.1,
+    "error_per_operator": 2.4,
+    "rescued": 0.0
+   },
+   "react": {
+    "solved": 49.2,
+    "lost_to_error": 50.8,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 11.3,
+    "rescued": 0.0
+   },
+   "all": {
+    "solved": 62.5,
+    "lost_to_error": 37.5,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 6.9,
+    "rescued": 0.0
+   },
+   "library": {
+    "solved": 70.0,
+    "lost_to_error": 30.0,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 5.1,
+    "rescued": 0.0
+   },
+   "bench": {
+    "solved": 71.9,
+    "lost_to_error": 28.1,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 4.7,
+    "rescued": 0.0
+   },
+   "checked": {
+    "solved": 72.0,
+    "lost_to_error": 28.0,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 4.7,
+    "rescued": 0.0
+   },
+   "checked_rates": {
+    "solved": 72.2,
+    "lost_to_error": 27.8,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 4.7,
+    "rescued": 0.0
+   },
+   "checked_nogap": {
+    "solved": 72.0,
+    "lost_to_error": 28.0,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 4.7,
+    "rescued": 0.0
+   },
+   "strict": {
+    "solved": 12.5,
+    "lost_to_error": 10.9,
+    "lost_to_gap": 76.6,
+    "error_per_operator": 2.7,
+    "rescued": 0.0
+   },
+   "first": {
+    "solved": 72.0,
+    "lost_to_error": 28.0,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 4.7,
+    "rescued": 0.0
+   },
+   "first_rates": {
+    "solved": 72.0,
+    "lost_to_error": 28.0,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 4.7,
+    "rescued": 0.0
+   },
+   "first_nogap": {
+    "solved": 72.0,
+    "lost_to_error": 28.0,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 4.7,
+    "rescued": 0.0
+   }
+  },
+  "u30": {
+   "rates": {
+    "solved": 85.3,
+    "lost_to_error": 14.7,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 2.2,
+    "rescued": 0.0
+   },
+   "flat": {
+    "solved": 85.3,
+    "lost_to_error": 14.7,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 2.2,
+    "rescued": 0.0
+   },
+   "raw": {
+    "solved": 84.4,
+    "lost_to_error": 15.6,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 2.4,
+    "rescued": 0.0
+   },
+   "tried": {
+    "solved": 86.5,
+    "lost_to_error": 13.5,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 2.0,
+    "rescued": 0.0
+   },
+   "informed": {
+    "solved": 85.1,
+    "lost_to_error": 14.9,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 2.3,
+    "rescued": 0.0
+   },
+   "truth": {
+    "solved": 86.5,
+    "lost_to_error": 13.5,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 2.0,
+    "rescued": 0.0
+   },
+   "truth1": {
+    "solved": 69.6,
+    "lost_to_error": 14.3,
+    "lost_to_gap": 16.1,
+    "error_per_operator": 2.4,
+    "rescued": 0.0
+   },
+   "react": {
+    "solved": 65.5,
+    "lost_to_error": 34.5,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 7.2,
+    "rescued": 0.0
+   },
+   "all": {
+    "solved": 76.2,
+    "lost_to_error": 23.8,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 3.9,
+    "rescued": 0.0
+   },
+   "library": {
+    "solved": 80.8,
+    "lost_to_error": 19.2,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 3.0,
+    "rescued": 0.0
+   },
+   "bench": {
+    "solved": 85.6,
+    "lost_to_error": 14.4,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 2.2,
+    "rescued": 0.0
+   },
+   "checked": {
+    "solved": 85.8,
+    "lost_to_error": 14.2,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 2.2,
+    "rescued": 0.0
+   },
+   "checked_rates": {
+    "solved": 85.6,
+    "lost_to_error": 14.4,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 2.2,
+    "rescued": 0.0
+   },
+   "checked_nogap": {
+    "solved": 85.7,
+    "lost_to_error": 14.3,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 2.2,
+    "rescued": 0.0
+   },
+   "strict": {
+    "solved": 78.8,
+    "lost_to_error": 14.9,
+    "lost_to_gap": 6.4,
+    "error_per_operator": 2.4,
+    "rescued": 0.0
+   },
+   "first": {
+    "solved": 85.6,
+    "lost_to_error": 14.4,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 2.2,
+    "rescued": 0.0
+   },
+   "first_rates": {
+    "solved": 85.6,
+    "lost_to_error": 14.4,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 2.2,
+    "rescued": 0.0
+   },
+   "first_nogap": {
+    "solved": 85.6,
+    "lost_to_error": 14.4,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 2.2,
+    "rescued": 0.0
+   }
+  },
+  "u14": {
+   "rates": {
+    "solved": 82.8,
+    "lost_to_error": 17.2,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 2.7,
+    "rescued": 0.0
+   },
+   "flat": {
+    "solved": 83.0,
+    "lost_to_error": 17.0,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 2.7,
+    "rescued": 0.0
+   },
+   "raw": {
+    "solved": 81.7,
+    "lost_to_error": 18.3,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 2.9,
+    "rescued": 0.0
+   },
+   "tried": {
+    "solved": 86.5,
+    "lost_to_error": 13.5,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 2.0,
+    "rescued": 0.0
+   },
+   "informed": {
+    "solved": 82.6,
+    "lost_to_error": 17.4,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 2.7,
+    "rescued": 0.0
+   },
+   "truth": {
+    "solved": 86.5,
+    "lost_to_error": 13.5,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 2.0,
+    "rescued": 0.0
+   },
+   "truth1": {
+    "solved": 69.6,
+    "lost_to_error": 14.3,
+    "lost_to_gap": 16.1,
+    "error_per_operator": 2.4,
+    "rescued": 0.0
+   },
+   "react": {
+    "solved": 60.9,
+    "lost_to_error": 39.1,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 8.2,
+    "rescued": 0.0
+   },
+   "all": {
+    "solved": 71.0,
+    "lost_to_error": 29.0,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 5.0,
+    "rescued": 0.0
+   },
+   "library": {
+    "solved": 79.5,
+    "lost_to_error": 20.5,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 3.3,
+    "rescued": 0.0
+   },
+   "bench": {
+    "solved": 83.3,
+    "lost_to_error": 16.7,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 2.6,
+    "rescued": 0.0
+   },
+   "checked": {
+    "solved": 84.4,
+    "lost_to_error": 15.6,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 2.4,
+    "rescued": 0.0
+   },
+   "checked_rates": {
+    "solved": 84.0,
+    "lost_to_error": 16.0,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 2.5,
+    "rescued": 0.0
+   },
+   "checked_nogap": {
+    "solved": 84.5,
+    "lost_to_error": 15.5,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 2.4,
+    "rescued": 0.0
+   },
+   "strict": {
+    "solved": 69.7,
+    "lost_to_error": 15.9,
+    "lost_to_gap": 14.3,
+    "error_per_operator": 2.6,
+    "rescued": 0.0
+   },
+   "first": {
+    "solved": 84.0,
+    "lost_to_error": 16.0,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 2.5,
+    "rescued": 0.0
+   },
+   "first_rates": {
+    "solved": 84.0,
+    "lost_to_error": 16.0,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 2.5,
+    "rescued": 0.0
+   },
+   "first_nogap": {
+    "solved": 84.1,
+    "lost_to_error": 15.9,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 2.5,
+    "rescued": 0.0
+   }
+  },
+  "u7": {
+   "rates": {
+    "solved": 76.3,
+    "lost_to_error": 23.7,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 3.9,
+    "rescued": 0.0
+   },
+   "flat": {
+    "solved": 68.8,
+    "lost_to_error": 31.2,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 5.3,
+    "rescued": 0.0
+   },
+   "raw": {
+    "solved": 72.8,
+    "lost_to_error": 27.2,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 4.6,
+    "rescued": 0.0
+   },
+   "tried": {
+    "solved": 85.2,
+    "lost_to_error": 14.8,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 2.3,
+    "rescued": 0.0
+   },
+   "informed": {
+    "solved": 75.5,
+    "lost_to_error": 24.5,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 4.0,
+    "rescued": 0.0
+   },
+   "truth": {
+    "solved": 86.5,
+    "lost_to_error": 13.5,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 2.0,
+    "rescued": 0.0
+   },
+   "truth1": {
+    "solved": 69.6,
+    "lost_to_error": 14.3,
+    "lost_to_gap": 16.1,
+    "error_per_operator": 2.4,
+    "rescued": 0.0
+   },
+   "react": {
+    "solved": 53.0,
+    "lost_to_error": 47.0,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 10.3,
+    "rescued": 0.0
+   },
+   "all": {
+    "solved": 65.1,
+    "lost_to_error": 34.9,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 6.3,
+    "rescued": 0.0
+   },
+   "library": {
+    "solved": 74.3,
+    "lost_to_error": 25.7,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 4.3,
+    "rescued": 0.0
+   },
+   "bench": {
+    "solved": 77.2,
+    "lost_to_error": 22.8,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 3.7,
+    "rescued": 0.0
+   },
+   "checked": {
+    "solved": 77.3,
+    "lost_to_error": 22.7,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 3.7,
+    "rescued": 0.0
+   },
+   "checked_rates": {
+    "solved": 77.0,
+    "lost_to_error": 23.0,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 3.7,
+    "rescued": 0.0
+   },
+   "checked_nogap": {
+    "solved": 77.2,
+    "lost_to_error": 22.8,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 3.7,
+    "rescued": 0.0
+   },
+   "strict": {
+    "solved": 30.9,
+    "lost_to_error": 13.0,
+    "lost_to_gap": 56.1,
+    "error_per_operator": 2.7,
+    "rescued": 0.0
+   },
+   "first": {
+    "solved": 76.0,
+    "lost_to_error": 24.0,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 3.9,
+    "rescued": 0.0
+   },
+   "first_rates": {
+    "solved": 77.0,
+    "lost_to_error": 23.0,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 3.7,
+    "rescued": 0.0
+   },
+   "first_nogap": {
+    "solved": 75.8,
+    "lost_to_error": 24.2,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 3.9,
+    "rescued": 0.0
+   }
+  },
+  "weak4": {
+   "rates": {
+    "solved": 65.6,
+    "lost_to_error": 34.4,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 5.9,
+    "rescued": 0.0
+   },
+   "flat": {
+    "solved": 51.6,
+    "lost_to_error": 48.4,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 9.0,
+    "rescued": 0.0
+   },
+   "raw": {
+    "solved": 58.1,
+    "lost_to_error": 41.9,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 7.6,
+    "rescued": 0.0
+   },
+   "tried": {
+    "solved": 78.5,
+    "lost_to_error": 21.5,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 3.4,
+    "rescued": 0.0
+   },
+   "informed": {
+    "solved": 64.0,
+    "lost_to_error": 36.0,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 6.3,
+    "rescued": 0.0
+   },
+   "truth": {
+    "solved": 86.5,
+    "lost_to_error": 13.5,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 2.0,
+    "rescued": 0.0
+   },
+   "truth1": {
+    "solved": 71.9,
+    "lost_to_error": 16.2,
+    "lost_to_gap": 11.9,
+    "error_per_operator": 2.7,
+    "rescued": 0.0
+   },
+   "react": {
+    "solved": 47.9,
+    "lost_to_error": 52.1,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 11.2,
+    "rescued": 0.0
+   },
+   "all": {
+    "solved": 48.7,
+    "lost_to_error": 51.3,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 10.3,
+    "rescued": 0.0
+   },
+   "library": {
+    "solved": 66.8,
+    "lost_to_error": 33.2,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 5.7,
+    "rescued": 0.0
+   },
+   "bench": {
+    "solved": 66.2,
+    "lost_to_error": 33.8,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 5.8,
+    "rescued": 0.0
+   },
+   "checked": {
+    "solved": 65.9,
+    "lost_to_error": 34.1,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 5.9,
+    "rescued": 0.0
+   },
+   "checked_rates": {
+    "solved": 65.8,
+    "lost_to_error": 34.2,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 5.9,
+    "rescued": 0.0
+   },
+   "checked_nogap": {
+    "solved": 65.9,
+    "lost_to_error": 34.1,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 5.9,
+    "rescued": 0.0
+   },
+   "strict": {
+    "solved": 7.5,
+    "lost_to_error": 12.9,
+    "lost_to_gap": 79.7,
+    "error_per_operator": 3.5,
+    "rescued": 0.0
+   },
+   "first": {
+    "solved": 65.9,
+    "lost_to_error": 34.1,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 5.9,
+    "rescued": 0.0
+   },
+   "first_rates": {
+    "solved": 65.8,
+    "lost_to_error": 34.2,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 5.9,
+    "rescued": 0.0
+   },
+   "first_nogap": {
+    "solved": 65.9,
+    "lost_to_error": 34.1,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 5.9,
+    "rescued": 0.0
+   }
+  },
+  "trivia": {
+   "rates": {
+    "solved": 61.8,
+    "lost_to_error": 38.2,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 6.8,
+    "rescued": 0.0
+   },
+   "flat": {
+    "solved": 25.2,
+    "lost_to_error": 74.8,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 17.5,
+    "rescued": 0.0
+   },
+   "raw": {
+    "solved": 49.9,
+    "lost_to_error": 50.1,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 9.8,
+    "rescued": 0.0
+   },
+   "tried": {
+    "solved": 73.1,
+    "lost_to_error": 26.9,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 4.5,
+    "rescued": 0.0
+   },
+   "informed": {
+    "solved": 60.9,
+    "lost_to_error": 39.1,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 7.1,
+    "rescued": 0.0
+   },
+   "truth": {
+    "solved": 86.5,
+    "lost_to_error": 13.5,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 2.0,
+    "rescued": 0.0
+   },
+   "truth1": {
+    "solved": 69.6,
+    "lost_to_error": 14.3,
+    "lost_to_gap": 16.1,
+    "error_per_operator": 2.4,
+    "rescued": 0.0
+   },
+   "react": {
+    "solved": 41.0,
+    "lost_to_error": 59.0,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 13.5,
+    "rescued": 0.0
+   },
+   "all": {
+    "solved": 54.9,
+    "lost_to_error": 45.1,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 8.6,
+    "rescued": 0.0
+   },
+   "library": {
+    "solved": 60.1,
+    "lost_to_error": 39.9,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 7.3,
+    "rescued": 0.0
+   },
+   "bench": {
+    "solved": 60.7,
+    "lost_to_error": 39.3,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 7.1,
+    "rescued": 0.0
+   },
+   "checked": {
+    "solved": 61.6,
+    "lost_to_error": 38.4,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 6.9,
+    "rescued": 0.0
+   },
+   "checked_rates": {
+    "solved": 61.8,
+    "lost_to_error": 38.2,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 6.8,
+    "rescued": 0.0
+   },
+   "checked_nogap": {
+    "solved": 61.6,
+    "lost_to_error": 38.4,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 6.9,
+    "rescued": 0.0
+   },
+   "strict": {
+    "solved": 4.0,
+    "lost_to_error": 9.4,
+    "lost_to_gap": 86.6,
+    "error_per_operator": 2.7,
+    "rescued": 0.0
+   },
+   "first": {
+    "solved": 60.8,
+    "lost_to_error": 39.2,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 7.1,
+    "rescued": 0.0
+   },
+   "first_rates": {
+    "solved": 60.9,
+    "lost_to_error": 39.1,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 7.0,
+    "rescued": 0.0
+   },
+   "first_nogap": {
+    "solved": 60.8,
+    "lost_to_error": 39.2,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 7.1,
+    "rescued": 0.0
+   }
+  },
+  "spare": {
+   "rates": {
+    "solved": 60.8,
+    "lost_to_error": 39.2,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 12.3,
+    "rescued": 28.2
+   },
+   "flat": {
+    "solved": 55.2,
+    "lost_to_error": 44.8,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 14.2,
+    "rescued": 22.4
+   },
+   "raw": {
+    "solved": 54.4,
+    "lost_to_error": 45.6,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 14.6,
+    "rescued": 25.4
+   },
+   "tried": {
+    "solved": 85.9,
+    "lost_to_error": 14.1,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 3.7,
+    "rescued": 33.7
+   },
+   "informed": {
+    "solved": 59.9,
+    "lost_to_error": 40.1,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 12.6,
+    "rescued": 28.1
+   },
+   "truth": {
+    "solved": 91.0,
+    "lost_to_error": 9.0,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 2.1,
+    "rescued": 33.1
+   },
+   "truth1": {
+    "solved": 87.3,
+    "lost_to_error": 10.5,
+    "lost_to_gap": 2.2,
+    "error_per_operator": 2.4,
+    "rescued": 29.5
+   },
+   "react": {
+    "solved": 55.9,
+    "lost_to_error": 44.1,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 13.9,
+    "rescued": 23.5
+   },
+   "all": {
+    "solved": 46.5,
+    "lost_to_error": 53.5,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 17.9,
+    "rescued": 25.6
+   },
+   "library": {
+    "solved": 59.9,
+    "lost_to_error": 40.1,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 12.6,
+    "rescued": 27.5
+   },
+   "bench": {
+    "solved": 61.0,
+    "lost_to_error": 39.0,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 12.2,
+    "rescued": 27.9
+   },
+   "checked": {
+    "solved": 65.3,
+    "lost_to_error": 34.7,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 10.6,
+    "rescued": 27.5
+   },
+   "checked_rates": {
+    "solved": 66.0,
+    "lost_to_error": 34.0,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 10.4,
+    "rescued": 27.8
+   },
+   "checked_nogap": {
+    "solved": 64.7,
+    "lost_to_error": 35.3,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 10.7,
+    "rescued": 27.2
+   },
+   "strict": {
+    "solved": 22.0,
+    "lost_to_error": 15.4,
+    "lost_to_gap": 62.6,
+    "error_per_operator": 3.9,
+    "rescued": 9.0
+   },
+   "first": {
+    "solved": 58.4,
+    "lost_to_error": 41.6,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 13.0,
+    "rescued": 25.3
+   },
+   "first_rates": {
+    "solved": 61.0,
+    "lost_to_error": 39.0,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 12.0,
+    "rescued": 27.0
+   },
+   "first_nogap": {
+    "solved": 58.6,
+    "lost_to_error": 41.4,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 12.9,
+    "rescued": 25.7
+   }
+  },
+  "cheap": {
+   "rates": {
+    "solved": 72.3,
+    "lost_to_error": 27.7,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 4.6,
+    "rescued": 0.0
+   },
+   "flat": {
+    "solved": 54.1,
+    "lost_to_error": 45.9,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 8.5,
+    "rescued": 0.0
+   },
+   "raw": {
+    "solved": 65.7,
+    "lost_to_error": 34.3,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 6.1,
+    "rescued": 0.0
+   },
+   "tried": {
+    "solved": 83.3,
+    "lost_to_error": 16.7,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 2.6,
+    "rescued": 0.0
+   },
+   "informed": {
+    "solved": 71.4,
+    "lost_to_error": 28.6,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 4.8,
+    "rescued": 0.0
+   },
+   "truth": {
+    "solved": 86.5,
+    "lost_to_error": 13.5,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 2.0,
+    "rescued": 0.0
+   },
+   "truth1": {
+    "solved": 69.6,
+    "lost_to_error": 14.3,
+    "lost_to_gap": 16.1,
+    "error_per_operator": 2.4,
+    "rescued": 0.0
+   },
+   "react": {
+    "solved": 49.2,
+    "lost_to_error": 50.8,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 11.3,
+    "rescued": 0.0
+   },
+   "all": {
+    "solved": 62.5,
+    "lost_to_error": 37.5,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 6.9,
+    "rescued": 0.0
+   },
+   "library": {
+    "solved": 70.0,
+    "lost_to_error": 30.0,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 5.1,
+    "rescued": 0.0
+   },
+   "bench": {
+    "solved": 74.6,
+    "lost_to_error": 25.4,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 4.2,
+    "rescued": 0.0
+   },
+   "checked": {
+    "solved": 78.1,
+    "lost_to_error": 21.9,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 3.5,
+    "rescued": 0.0
+   },
+   "checked_rates": {
+    "solved": 77.9,
+    "lost_to_error": 22.1,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 3.6,
+    "rescued": 0.0
+   },
+   "checked_nogap": {
+    "solved": 78.2,
+    "lost_to_error": 21.8,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 3.5,
+    "rescued": 0.0
+   },
+   "strict": {
+    "solved": 33.9,
+    "lost_to_error": 13.1,
+    "lost_to_gap": 53.0,
+    "error_per_operator": 2.6,
+    "rescued": 0.0
+   },
+   "first": {
+    "solved": 76.8,
+    "lost_to_error": 23.2,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 3.8,
+    "rescued": 0.0
+   },
+   "first_rates": {
+    "solved": 77.7,
+    "lost_to_error": 22.3,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 3.6,
+    "rescued": 0.0
+   },
+   "first_nogap": {
+    "solved": 76.9,
+    "lost_to_error": 23.1,
+    "lost_to_gap": 0.0,
+    "error_per_operator": 3.7,
+    "rescued": 0.0
+   }
+  }
+ },
+ "training": {
+  "main": {
+   "rates": {
+    "strays": 276.9,
+    "trials": 0.0,
+    "granted": 0.0,
+    "units": 5007.2,
+    "stray": 1432.9,
+    "bench": 0.0,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   },
+   "react": {
+    "strays": 273.6,
+    "trials": 0.0,
+    "granted": 0.0,
+    "units": 5007.2,
+    "stray": 1412.8,
+    "bench": 0.0,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   },
+   "all": {
+    "strays": 273.7,
+    "trials": 0.0,
+    "granted": 0.0,
+    "units": 5007.1,
+    "stray": 1413.0,
+    "bench": 0.0,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   },
+   "library": {
+    "strays": 273.6,
+    "trials": 0.0,
+    "granted": 0.0,
+    "units": 5007.2,
+    "stray": 1412.8,
+    "bench": 0.0,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   },
+   "bench": {
+    "strays": 255.1,
+    "trials": 21.0,
+    "granted": 0.0,
+    "units": 5007.7,
+    "stray": 1299.5,
+    "bench": 357.0,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   },
+   "checked": {
+    "strays": 257.7,
+    "trials": 21.0,
+    "granted": 2.2,
+    "units": 5007.2,
+    "stray": 1320.0,
+    "bench": 357.0,
+    "cert": 1.9,
+    "cert_good": 1.8,
+    "need_ops": 20.0
+   },
+   "checked_nogap": {
+    "strays": 257.7,
+    "trials": 21.0,
+    "granted": 2.3,
+    "units": 5007.2,
+    "stray": 1320.0,
+    "bench": 357.0,
+    "cert": 2.0,
+    "cert_good": 1.9,
+    "need_ops": 20.0
+   },
+   "strict": {
+    "strays": 130.2,
+    "trials": 149.8,
+    "granted": 22.8,
+    "units": 5013.9,
+    "stray": 637.8,
+    "bench": 2545.9,
+    "cert": 17.8,
+    "cert_good": 13.9,
+    "need_ops": 20.0
+   },
+   "first": {
+    "strays": 268.1,
+    "trials": 9.0,
+    "granted": 0.0,
+    "units": 5007.2,
+    "stray": 1381.0,
+    "bench": 153.0,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   },
+   "first_nogap": {
+    "strays": 268.1,
+    "trials": 9.0,
+    "granted": 0.0,
+    "units": 5007.2,
+    "stray": 1381.0,
+    "bench": 153.0,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   }
+  },
+  "u30": {
+   "rates": {
+    "strays": 1553.2,
+    "trials": 0.0,
+    "granted": 0.0,
+    "units": 30007.5,
+    "stray": 8739.0,
+    "bench": 0.0,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   },
+   "react": {
+    "strays": 1371.8,
+    "trials": 0.0,
+    "granted": 0.0,
+    "units": 30008.1,
+    "stray": 8477.7,
+    "bench": 0.0,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   },
+   "all": {
+    "strays": 1553.2,
+    "trials": 0.0,
+    "granted": 0.0,
+    "units": 30007.5,
+    "stray": 8739.0,
+    "bench": 0.0,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   },
+   "library": {
+    "strays": 1553.1,
+    "trials": 0.0,
+    "granted": 0.0,
+    "units": 30007.4,
+    "stray": 8738.7,
+    "bench": 0.0,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   },
+   "bench": {
+    "strays": 1025.6,
+    "trials": 530.0,
+    "granted": 0.0,
+    "units": 30015.4,
+    "stray": 5837.8,
+    "bench": 9009.7,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   },
+   "checked": {
+    "strays": 1316.8,
+    "trials": 265.0,
+    "granted": 26.6,
+    "units": 30007.5,
+    "stray": 7366.3,
+    "bench": 4505.0,
+    "cert": 21.1,
+    "cert_good": 19.0,
+    "need_ops": 20.0
+   },
+   "checked_nogap": {
+    "strays": 1313.2,
+    "trials": 265.0,
+    "granted": 26.5,
+    "units": 30007.7,
+    "stray": 7414.0,
+    "bench": 4505.0,
+    "cert": 21.0,
+    "cert_good": 18.8,
+    "need_ops": 20.0
+   },
+   "strict": {
+    "strays": 1015.7,
+    "trials": 649.4,
+    "granted": 35.5,
+    "units": 30011.9,
+    "stray": 5442.6,
+    "bench": 11039.9,
+    "cert": 26.1,
+    "cert_good": 19.7,
+    "need_ops": 20.0
+   },
+   "first": {
+    "strays": 1316.8,
+    "trials": 265.0,
+    "granted": 26.6,
+    "units": 30007.5,
+    "stray": 7366.3,
+    "bench": 4505.0,
+    "cert": 21.1,
+    "cert_good": 19.0,
+    "need_ops": 20.0
+   },
+   "first_nogap": {
+    "strays": 1313.2,
+    "trials": 265.0,
+    "granted": 26.5,
+    "units": 30007.7,
+    "stray": 7414.0,
+    "bench": 4505.0,
+    "cert": 21.0,
+    "cert_good": 18.8,
+    "need_ops": 20.0
+   }
+  },
+  "u14": {
+   "rates": {
+    "strays": 734.1,
+    "trials": 0.0,
+    "granted": 0.0,
+    "units": 14007.8,
+    "stray": 4161.4,
+    "bench": 0.0,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   },
+   "react": {
+    "strays": 734.1,
+    "trials": 0.0,
+    "granted": 0.0,
+    "units": 14007.8,
+    "stray": 4161.4,
+    "bench": 0.0,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   },
+   "all": {
+    "strays": 734.0,
+    "trials": 0.0,
+    "granted": 0.0,
+    "units": 14007.6,
+    "stray": 4162.6,
+    "bench": 0.0,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   },
+   "library": {
+    "strays": 734.1,
+    "trials": 0.0,
+    "granted": 0.0,
+    "units": 14007.8,
+    "stray": 4161.4,
+    "bench": 0.0,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   },
+   "bench": {
+    "strays": 635.0,
+    "trials": 124.0,
+    "granted": 0.0,
+    "units": 14007.3,
+    "stray": 3434.9,
+    "bench": 2108.0,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   },
+   "checked": {
+    "strays": 389.5,
+    "trials": 372.8,
+    "granted": 28.3,
+    "units": 14012.3,
+    "stray": 2120.5,
+    "bench": 6337.5,
+    "cert": 22.3,
+    "cert_good": 18.9,
+    "need_ops": 20.0
+   },
+   "checked_nogap": {
+    "strays": 387.8,
+    "trials": 373.4,
+    "granted": 28.4,
+    "units": 14011.4,
+    "stray": 2118.4,
+    "bench": 6347.7,
+    "cert": 22.5,
+    "cert_good": 18.9,
+    "need_ops": 20.0
+   },
+   "strict": {
+    "strays": 487.0,
+    "trials": 268.9,
+    "granted": 37.6,
+    "units": 14010.8,
+    "stray": 2638.2,
+    "bench": 4571.5,
+    "cert": 27.6,
+    "cert_good": 19.2,
+    "need_ops": 20.0
+   },
+   "first": {
+    "strays": 389.5,
+    "trials": 372.8,
+    "granted": 28.3,
+    "units": 14012.3,
+    "stray": 2120.5,
+    "bench": 6337.5,
+    "cert": 22.3,
+    "cert_good": 18.9,
+    "need_ops": 20.0
+   },
+   "first_nogap": {
+    "strays": 387.8,
+    "trials": 373.4,
+    "granted": 28.4,
+    "units": 14011.4,
+    "stray": 2118.4,
+    "bench": 6347.7,
+    "cert": 22.5,
+    "cert_good": 18.9,
+    "need_ops": 20.0
+   }
+  },
+  "u7": {
+   "rates": {
+    "strays": 370.5,
+    "trials": 0.0,
+    "granted": 0.0,
+    "units": 7007.5,
+    "stray": 2004.8,
+    "bench": 0.0,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   },
+   "react": {
+    "strays": 370.5,
+    "trials": 0.0,
+    "granted": 0.0,
+    "units": 7007.7,
+    "stray": 2005.3,
+    "bench": 0.0,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   },
+   "all": {
+    "strays": 374.5,
+    "trials": 0.0,
+    "granted": 0.0,
+    "units": 7007.8,
+    "stray": 2025.8,
+    "bench": 0.0,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   },
+   "library": {
+    "strays": 370.5,
+    "trials": 0.0,
+    "granted": 0.0,
+    "units": 7007.5,
+    "stray": 2004.8,
+    "bench": 0.0,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   },
+   "bench": {
+    "strays": 318.9,
+    "trials": 62.0,
+    "granted": 0.0,
+    "units": 7007.4,
+    "stray": 1666.1,
+    "bench": 1054.0,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   },
+   "checked": {
+    "strays": 196.6,
+    "trials": 185.6,
+    "granted": 27.9,
+    "units": 7012.2,
+    "stray": 1022.2,
+    "bench": 3155.2,
+    "cert": 21.5,
+    "cert_good": 16.4,
+    "need_ops": 20.0
+   },
+   "checked_nogap": {
+    "strays": 196.8,
+    "trials": 185.3,
+    "granted": 27.9,
+    "units": 7012.2,
+    "stray": 1022.9,
+    "bench": 3150.4,
+    "cert": 21.5,
+    "cert_good": 16.4,
+    "need_ops": 20.0
+   },
+   "strict": {
+    "strays": 196.5,
+    "trials": 185.8,
+    "granted": 27.9,
+    "units": 7012.3,
+    "stray": 1021.6,
+    "bench": 3159.2,
+    "cert": 21.6,
+    "cert_good": 16.4,
+    "need_ops": 20.0
+   },
+   "first": {
+    "strays": 200.6,
+    "trials": 183.3,
+    "granted": 27.8,
+    "units": 7012.2,
+    "stray": 1041.6,
+    "bench": 3116.1,
+    "cert": 21.6,
+    "cert_good": 16.4,
+    "need_ops": 20.0
+   },
+   "first_nogap": {
+    "strays": 200.2,
+    "trials": 183.3,
+    "granted": 27.7,
+    "units": 7012.1,
+    "stray": 1038.2,
+    "bench": 3116.8,
+    "cert": 21.5,
+    "cert_good": 16.4,
+    "need_ops": 20.0
+   }
+  },
+  "weak4": {
+   "rates": {
+    "strays": 283.0,
+    "trials": 0.0,
+    "granted": 0.0,
+    "units": 5007.6,
+    "stray": 1434.0,
+    "bench": 0.0,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   },
+   "react": {
+    "strays": 288.1,
+    "trials": 0.0,
+    "granted": 0.0,
+    "units": 5007.5,
+    "stray": 1459.8,
+    "bench": 0.0,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   },
+   "all": {
+    "strays": 283.0,
+    "trials": 0.0,
+    "granted": 0.0,
+    "units": 5007.4,
+    "stray": 1433.8,
+    "bench": 0.0,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   },
+   "library": {
+    "strays": 287.7,
+    "trials": 0.0,
+    "granted": 0.0,
+    "units": 5007.5,
+    "stray": 1458.0,
+    "bench": 0.0,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   },
+   "bench": {
+    "strays": 268.9,
+    "trials": 21.0,
+    "granted": 0.0,
+    "units": 5007.4,
+    "stray": 1351.7,
+    "bench": 357.0,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   },
+   "checked": {
+    "strays": 279.2,
+    "trials": 9.0,
+    "granted": 0.0,
+    "units": 5007.6,
+    "stray": 1412.0,
+    "bench": 153.0,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   },
+   "checked_nogap": {
+    "strays": 279.2,
+    "trials": 9.0,
+    "granted": 0.0,
+    "units": 5007.6,
+    "stray": 1412.0,
+    "bench": 153.0,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   },
+   "strict": {
+    "strays": 103.2,
+    "trials": 184.3,
+    "granted": 24.5,
+    "units": 5015.9,
+    "stray": 485.7,
+    "bench": 3133.1,
+    "cert": 19.5,
+    "cert_good": 12.7,
+    "need_ops": 20.0
+   },
+   "first": {
+    "strays": 279.2,
+    "trials": 9.0,
+    "granted": 0.0,
+    "units": 5007.6,
+    "stray": 1412.0,
+    "bench": 153.0,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   },
+   "first_nogap": {
+    "strays": 279.2,
+    "trials": 9.0,
+    "granted": 0.0,
+    "units": 5007.6,
+    "stray": 1412.0,
+    "bench": 153.0,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   }
+  },
+  "trivia": {
+   "rates": {
+    "strays": 274.5,
+    "trials": 0.0,
+    "granted": 0.0,
+    "units": 5008.1,
+    "stray": 1542.2,
+    "bench": 0.0,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   },
+   "react": {
+    "strays": 274.4,
+    "trials": 0.0,
+    "granted": 0.0,
+    "units": 5008.1,
+    "stray": 1541.2,
+    "bench": 0.0,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   },
+   "all": {
+    "strays": 274.5,
+    "trials": 0.0,
+    "granted": 0.0,
+    "units": 5008.1,
+    "stray": 1542.2,
+    "bench": 0.0,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   },
+   "library": {
+    "strays": 274.5,
+    "trials": 0.0,
+    "granted": 0.0,
+    "units": 5008.1,
+    "stray": 1542.2,
+    "bench": 0.0,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   },
+   "bench": {
+    "strays": 255.6,
+    "trials": 21.0,
+    "granted": 0.0,
+    "units": 5008.1,
+    "stray": 1417.1,
+    "bench": 357.0,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   },
+   "checked": {
+    "strays": 265.8,
+    "trials": 9.0,
+    "granted": 1.6,
+    "units": 5008.0,
+    "stray": 1480.9,
+    "bench": 153.0,
+    "cert": 1.4,
+    "cert_good": 1.2,
+    "need_ops": 20.0
+   },
+   "checked_nogap": {
+    "strays": 265.9,
+    "trials": 9.0,
+    "granted": 1.6,
+    "units": 5008.0,
+    "stray": 1480.8,
+    "bench": 153.0,
+    "cert": 1.4,
+    "cert_good": 1.3,
+    "need_ops": 20.0
+   },
+   "strict": {
+    "strays": 127.7,
+    "trials": 154.3,
+    "granted": 23.5,
+    "units": 5014.8,
+    "stray": 641.5,
+    "bench": 2622.3,
+    "cert": 18.2,
+    "cert_good": 11.5,
+    "need_ops": 20.0
+   },
+   "first": {
+    "strays": 265.6,
+    "trials": 9.0,
+    "granted": 0.0,
+    "units": 5007.9,
+    "stray": 1480.0,
+    "bench": 153.0,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   },
+   "first_nogap": {
+    "strays": 265.6,
+    "trials": 9.0,
+    "granted": 0.0,
+    "units": 5007.9,
+    "stray": 1480.0,
+    "bench": 153.0,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   }
+  },
+  "spare": {
+   "rates": {
+    "strays": 314.4,
+    "trials": 0.0,
+    "granted": 0.0,
+    "units": 5008.2,
+    "stray": 1887.3,
+    "bench": 0.0,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   },
+   "react": {
+    "strays": 273.6,
+    "trials": 0.0,
+    "granted": 0.0,
+    "units": 5007.2,
+    "stray": 1412.8,
+    "bench": 0.0,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   },
+   "all": {
+    "strays": 314.4,
+    "trials": 0.0,
+    "granted": 0.0,
+    "units": 5008.2,
+    "stray": 1887.3,
+    "bench": 0.0,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   },
+   "library": {
+    "strays": 273.6,
+    "trials": 0.0,
+    "granted": 0.0,
+    "units": 5007.2,
+    "stray": 1412.8,
+    "bench": 0.0,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   },
+   "bench": {
+    "strays": 258.6,
+    "trials": 21.0,
+    "granted": 0.0,
+    "units": 5008.0,
+    "stray": 1316.8,
+    "bench": 357.0,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   },
+   "checked": {
+    "strays": 235.4,
+    "trials": 44.8,
+    "granted": 8.3,
+    "units": 5018.3,
+    "stray": 1191.9,
+    "bench": 761.4,
+    "cert": 6.6,
+    "cert_good": 5.8,
+    "need_ops": 20.0
+   },
+   "checked_nogap": {
+    "strays": 234.8,
+    "trials": 44.8,
+    "granted": 9.7,
+    "units": 5018.2,
+    "stray": 1194.7,
+    "bench": 761.5,
+    "cert": 7.8,
+    "cert_good": 7.2,
+    "need_ops": 20.0
+   },
+   "strict": {
+    "strays": 130.1,
+    "trials": 149.7,
+    "granted": 22.8,
+    "units": 5013.3,
+    "stray": 637.3,
+    "bench": 2545.7,
+    "cert": 17.8,
+    "cert_good": 14.0,
+    "need_ops": 20.0
+   },
+   "first": {
+    "strays": 238.4,
+    "trials": 44.8,
+    "granted": 2.9,
+    "units": 5018.2,
+    "stray": 1203.8,
+    "bench": 761.4,
+    "cert": 2.5,
+    "cert_good": 2.4,
+    "need_ops": 20.0
+   },
+   "first_nogap": {
+    "strays": 238.5,
+    "trials": 44.8,
+    "granted": 3.0,
+    "units": 5018.3,
+    "stray": 1204.4,
+    "bench": 761.5,
+    "cert": 2.5,
+    "cert_good": 2.4,
+    "need_ops": 20.0
+   }
+  },
+  "cheap": {
+   "rates": {
+    "strays": 276.9,
+    "trials": 0.0,
+    "granted": 0.0,
+    "units": 5007.2,
+    "stray": 1432.9,
+    "bench": 0.0,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   },
+   "react": {
+    "strays": 273.6,
+    "trials": 0.0,
+    "granted": 0.0,
+    "units": 5007.2,
+    "stray": 1412.8,
+    "bench": 0.0,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   },
+   "all": {
+    "strays": 273.7,
+    "trials": 0.0,
+    "granted": 0.0,
+    "units": 5007.1,
+    "stray": 1413.0,
+    "bench": 0.0,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   },
+   "library": {
+    "strays": 273.6,
+    "trials": 0.0,
+    "granted": 0.0,
+    "units": 5007.2,
+    "stray": 1412.8,
+    "bench": 0.0,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   },
+   "bench": {
+    "strays": 177.7,
+    "trials": 299.9,
+    "granted": 0.0,
+    "units": 5009.9,
+    "stray": 922.3,
+    "bench": 1499.4,
+    "cert": 0.0,
+    "cert_good": 0.0,
+    "need_ops": 20.0
+   },
+   "checked": {
+    "strays": 206.3,
+    "trials": 191.3,
+    "granted": 28.4,
+    "units": 5008.9,
+    "stray": 1076.9,
+    "bench": 956.5,
+    "cert": 21.9,
+    "cert_good": 16.7,
+    "need_ops": 20.0
+   },
+   "checked_nogap": {
+    "strays": 206.2,
+    "trials": 191.3,
+    "granted": 28.5,
+    "units": 5009.0,
+    "stray": 1077.0,
+    "bench": 956.5,
+    "cert": 22.0,
+    "cert_good": 16.7,
+    "need_ops": 20.0
+   },
+   "strict": {
+    "strays": 206.3,
+    "trials": 191.3,
+    "granted": 28.4,
+    "units": 5008.9,
+    "stray": 1076.9,
+    "bench": 956.5,
+    "cert": 21.9,
+    "cert_good": 16.7,
+    "need_ops": 20.0
+   },
+   "first": {
+    "strays": 205.9,
+    "trials": 191.8,
+    "granted": 28.5,
+    "units": 5008.7,
+    "stray": 1073.3,
+    "bench": 959.0,
+    "cert": 22.0,
+    "cert_good": 16.7,
+    "need_ops": 20.0
+   },
+   "first_nogap": {
+    "strays": 205.9,
+    "trials": 191.5,
+    "granted": 28.6,
+    "units": 5008.9,
+    "stray": 1073.9,
+    "bench": 957.6,
+    "cert": 22.0,
+    "cert_good": 16.7,
+    "need_ops": 20.0
+   }
+  }
+ }
+}

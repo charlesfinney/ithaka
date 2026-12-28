@@ -1,0 +1,4 @@
+rates 72.31
+share 0.15: 6.5 certificates, 5.8 of them right, of 20 useful tools; certified first minus rates -13.20 +- 1.06; minus own trials planned by rates -13.61 +- 0.75
+share 0.3: 12.4 certificates, 10.9 of them right, of 20 useful tools; certified first minus rates -6.02 +- 1.02; minus own trials planned by rates -5.10 +- 0.55
+share 0.5: 17.3 certificates, 13.7 of them right, of 20 useful tools; certified first minus rates -5.67 +- 1.07; minus own trials planned by rates -1.04 +- 0.29
