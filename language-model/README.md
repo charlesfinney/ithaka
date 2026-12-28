@@ -10,6 +10,6 @@ Free tests of ideas from neurobiology on an open language model. Most run on fou
 | [mechanism-hunt](mechanism-hunt) | Which untried brain mechanisms help? | Nine tried, one confirmed: lateral inhibition |
 | [serotonin-patience](../serotonin-patience) | Does a patience signal help? | Missed its pass mark |
 | [stress-test](stress-test) | Can a stress signal stop a model from learning garbage? | Paused, practice only. Even a perfect gate gained only 2.1 points |
-| [sleep-test](../claims/evidence/sleep-test/part-1) | Which old cases should a model replay? | Paused before the scored run, rules public. In practice no choice clearly beat random replay |
+| [sleep-test](../claims/evidence/sleep-test/part-1) | Which old cases should a model replay? | Replaying random old cases beat never replaying. None of 11 ways of choosing beat random |
 
 These are computational analogies, not claims about biology.
