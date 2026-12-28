@@ -16,5 +16,11 @@
   "date": "2026-12-28",
   "note": "Claim nine added, and it failed: exploring what you expect to use again did not beat exploring what teaches you most. No earlier result changed.",
   "sha256": "a0fbca6cf853d5bd623abca8a1ec097304b11204b0727ad101055b204cfaffc7"
+ },
+ {
+  "edition": 4,
+  "date": "2026-12-28",
+  "note": "A fairness rule for the next test of checked tools: the test world must leave room to win. In the last one it left almost none. No result changed.",
+  "sha256": "5a446283816b30ff938d1dea45695d302379d85b5dfa4a15d65c96eae18f14a3"
  }
 ]

@@ -329,9 +329,9 @@
   "since": "2026-12-27",
   "statement": "Tools that passed a check hold up deeper than tools that did not.",
   "result": "On tasks of six to eight steps, after practice on at most three, checked tools raised the success rate by 0.148 ± 0.026 over unchecked ones. At eight steps they solved 79% of tasks against 61%.",
-  "limits": "One small world of rooms, keys and doors. We cut the tasks into tools by hand; the AI did not discover them. In the first maze, checked tools did not help.",
+  "limits": "One small world of rooms, keys and doors. We cut the tasks into tools by hand; the AI did not discover them. In the first maze, checked tools did not help. That world also left little to win: knowing the true odds beat simple counting by only 0.005 ± 0.003.",
   "rival": "Counting how often each tool has worked. That simple record beat our certificates by 0.096 ± 0.018 and solved 89% at eight steps.",
-  "falsified_if": "Success with checked tools falls as fast with depth as success without them. The certificate itself leaves the design if checked tools don't beat simple counting in the next test.",
+  "falsified_if": "Success with checked tools falls as fast with depth as success without them. The certificate itself leaves the design if checked tools don't beat simple counting in the next test. That test must first leave room to win: on practice runs, knowing the true odds must beat simple counting by at least 0.1.",
   "checks": [
    {
     "says": "0.148 ± 0.026",
@@ -431,6 +431,32 @@
      ]
     },
     "times": 100
+   },
+   {
+    "says": "0.005 ± 0.003",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/gate-operator-test/raw/ops-0.jsonl",
+     "claims/evidence/gate-operator-test/raw/ops-1.jsonl"
+    ],
+    "a": {
+     "where": {},
+     "fields": [
+      "res/same|oracle|depth|6/0",
+      "res/same|oracle|depth|7/0",
+      "res/same|oracle|depth|8/0"
+     ]
+    },
+    "b": {
+     "where": {},
+     "fields": [
+      "res/same|estimate|depth|6/0",
+      "res/same|estimate|depth|7/0",
+      "res/same|estimate|depth|8/0"
+     ]
+    },
+    "better": "up",
+    "level": 99
    }
   ],
   "evidence": [
