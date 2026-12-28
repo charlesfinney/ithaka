@@ -4,14 +4,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ithaka: машина, яка хоче знати. ШІ із сигналами дофаміну, серотоніну та стресу</title>
-<meta name="description" content="Ми даємо ШІ хімію розуму: дофамін, щоб досліджувати, серотонін для терпіння, стрес, щоб вчасно зупинитися. Це математика, а не біологія. Відкрите дослідження, зокрема невдачі.">
+<title>Ithaka: машина, яка хоче знати. ШІ з дофаміном і ще трьома сигналами мозку</title>
+<meta name="description" content="Ми даємо ШІ хімію розуму: дофамін, щоб навчатися, тривогу, щоб пробувати нове, серотонін для терпіння, стрес, щоб вчасно зупинитися. Це математика, а не біологія. Відкрите дослідження, зокрема невдачі.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Ithaka: машина, яка хоче знати. ШІ із сигналами дофаміну, серотоніну та стресу">
+<meta property="og:title" content="Ithaka: машина, яка хоче знати. ШІ з дофаміном і ще трьома сигналами мозку">
 <meta property="og:locale" content="uk_UA">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:locale:alternate" content="de_DE">
-<meta property="og:description" content="Ми даємо ШІ хімію розуму: дофамін, щоб досліджувати, серотонін для терпіння, стрес, щоб вчасно зупинитися. Це математика, а не біологія. Відкрите дослідження, зокрема невдачі.">
+<meta property="og:description" content="Ми даємо ШІ хімію розуму: дофамін, щоб навчатися, тривогу, щоб пробувати нове, серотонін для терпіння, стрес, щоб вчасно зупинитися. Це математика, а не біологія. Відкрите дослідження, зокрема невдачі.">
 <meta property="og:url" content="https://charlesfinney.github.io/ithaka/uk/">
 <meta property="og:image" content="https://charlesfinney.github.io/ithaka/img/ithaka-card-uk.jpg">
 <meta property="og:image:alt" content="Чорно-білий портрет жінки з обручем на волоссі, легкою усмішкою і синьо-зеленими очима. Текст: Ітака: машина, яка хоче знати. ШІ, що досліджує, вчиться й приносить додому те, що працює. Orbis Tertius Neolab. Портрет створено ШІ.">
@@ -27,9 +27,9 @@
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "Ithaka: машина, яка хоче знати. ШІ із сигналами дофаміну, серотоніну та стресу",
+  "name": "Ithaka: машина, яка хоче знати. ШІ з дофаміном і ще трьома сигналами мозку",
   "url": "https://charlesfinney.github.io/ithaka/uk/",
-  "description": "Ми даємо ШІ хімію розуму: дофамін, щоб досліджувати, серотонін для терпіння, стрес, щоб вчасно зупинитися. Це математика, а не біологія. Відкрите дослідження, зокрема невдачі.",
+  "description": "Ми даємо ШІ хімію розуму: дофамін, щоб навчатися, тривогу, щоб пробувати нове, серотонін для терпіння, стрес, щоб вчасно зупинитися. Це математика, а не біологія. Відкрите дослідження, зокрема невдачі.",
   "inLanguage": "uk",
   "datePublished": "2026-12-23",
   "author": [
@@ -104,42 +104,20 @@
   .demo .btns { margin-top: 16px; }
 
   .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 20px; }
-  .card, .tier, .hyp, .stat, .model { background: #fff; border: 1px solid var(--line); padding: 20px; }
+  .card { background: #fff; border: 1px solid var(--line); padding: 20px; }
   .card p:last-child { margin-bottom: 0; }
 
-  .band { margin: 24px 0 8px; }
-  .band-bar { display: grid; grid-template-columns: 38fr 40fr 22fr; }
-  .band-bar div { padding: 16px; color: #fff; }
-  .band-bar .n { background: var(--ink); }
-  .band-bar .p { background: var(--prep); color: var(--ink); }
-  .band-bar .g { background: var(--red); }
-  .band-bar b { display: block; font-size: 16px; line-height: 1.3; margin-bottom: 4px; }
-  .band-bar span { display: block; line-height: 1.5; }
-  .band-axis { display: flex; justify-content: space-between; font-size: 12px; color: var(--gray); margin-top: 8px; }
 
-  .tiers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 16px; }
-  .tier + .tier { border-left: 0; }
-  .tier b { display: block; font-size: 16px; }
-  .tier span:last-child, .pillar span:last-child { display: block; color: var(--gray); line-height: 1.5; }
+  .pillar span:last-child { display: block; color: var(--gray); line-height: 1.5; }
 
   .pillars { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; margin-top: 16px; }
   .pillar { border-top: 2px solid var(--ink); padding-top: 12px; }
   .pillar b { display: block; margin: 0 0 4px; }
 
-  .hyps { display: grid; gap: 12px; margin-top: 20px; }
-  .hyp { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 16px; }
-  .hyp .id { font-size: 28px; line-height: 1.2; font-weight: bold; color: var(--red); }
-  .hyp p { margin: 0; max-width: 72ch; }
-  .hyp .kill { color: var(--gray); margin-top: 8px; }
-  .hyp .kill b { color: var(--red); }
   .status { display: inline-block; font-size: 10px; line-height: 1.4; letter-spacing: .08em; padding: 3px 10px; margin-left: 8px; vertical-align: 2px; color: #fff; }
   .s-open { background: var(--gray); }
   .s-part { background: var(--prep); color: var(--ink); }
 
-  .stats, .week { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 20px 0; }
-  .stat .num { font-size: 28px; line-height: 1.2; font-weight: bold; }
-  .stat .num small { font-size: 16px; }
-  .stat p { color: var(--gray); margin: 8px 0 0; }
   table { width: 100%; border-collapse: collapse; }
   th, td { text-align: left; padding: 8px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
   th { font-size: 11px; letter-spacing: .05em; text-transform: uppercase; color: #fff; background: var(--ink); }
@@ -150,8 +128,6 @@
   .failed { border-left: 4px solid var(--red); }
   .failed .tag { color: var(--red); }
 
-  .model b { display: block; font-size: 16px; }
-  .model span { color: var(--gray); }
   .score { border: 2px solid var(--ink); padding: 16px 20px; font-size: 16px; }
 
   .road { list-style: none; padding: 0; margin: 20px 0 0; }
@@ -172,18 +148,29 @@
   @media (max-width: 860px) {
     body { padding: 0; }
     .sheet { padding: 28px 16px; }
-    .hero .grid, .cards, .stats, .week, .tiers, .band-bar { grid-template-columns: minmax(0, 1fr); }
+    .hero .grid, .cards { grid-template-columns: minmax(0, 1fr); }
     .pillars { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .tier + .tier { border-left: 1px solid var(--line); border-top: 0; }
-    .band-axis { display: none; }
     .route { max-width: 480px; }
   }
   @media (max-width: 520px) {
     .lang > * { flex-direction: column; gap: 3px; padding: 0; }
     .pillars { grid-template-columns: minmax(0, 1fr); }
-    .hyp { grid-template-columns: minmax(0, 1fr); gap: 4px; }
     th, td { padding: 8px 6px; }
   }
+  /* Four signals */
+  .signals { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin: 20px 0 32px; }
+  .signal { border: 1px solid var(--line); border-top: 4px solid var(--ink); padding: 18px 20px 20px; display: flex; flex-direction: column; }
+  .signal.first { border-top-color: var(--red); }
+  .signal b { display: block; font-size: 20px; line-height: 1.3; margin-bottom: 8px; }
+  .signal p { color: var(--gray); margin: 0 0 16px; }
+  .signal .status { margin: auto auto 0 0; }
+  .s-now { background: var(--red); }
+  .plain { margin: 0; padding-left: 18px; }
+  .plain li { margin-bottom: 8px; }
+  .more { margin-top: 20px; }
+  .note { font-size: 13px; }
+  @media (max-width: 1000px) { .signals { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 520px) { .signals { grid-template-columns: minmax(0, 1fr); } }
   @font-face{font-family:Newsreader;font-display:swap;src:url(../dopamine-hacking/fonts/newsreader-latin-400-normal.woff2) format("woff2")}
   @font-face{font-family:Newsreader;font-style:italic;font-display:swap;src:url(../dopamine-hacking/fonts/newsreader-latin-400-italic.woff2) format("woff2")}
   @font-face{font-family:"JetBrains Mono";font-display:swap;src:url(../dopamine-hacking/fonts/jetbrains-mono-latin-400-normal.woff2) format("woff2")}
@@ -208,11 +195,11 @@
 <div class="lockup"><svg class="seal" viewBox="38 38 206 206" role="img" aria-label="Печатка Orbis Tertius"><g transform="translate(40.67 41.12)" fill="none" stroke="#232159"><circle cx="100" cy="100" r="93.37" stroke-width="5.5"/><circle cx="100" cy="100" r="86.27" stroke-width="3.37"/><ellipse cx="100" cy="64.3" rx="38.61" ry="37.24" stroke-width="5.94"/><ellipse cx="131.05" cy="115.96" rx="38.14" ry="38.92" stroke-width="5.94" transform="rotate(50.17 131.05 115.96)"/><ellipse cx="68.95" cy="115.96" rx="38.14" ry="38.92" stroke-width="5.94" transform="rotate(-50.17 68.95 115.96)"/><circle cx="100" cy="65.36" r="12.36" stroke-width="6.35"/><circle cx="131.04" cy="115.77" r="12.36" stroke-width="6.35"/><circle cx="68.96" cy="115.77" r="12.36" stroke-width="6.35"/></g></svg><div><b>Orbis Tertius Neolab</b><em lang="en"><a href="https://en.wikipedia.org/wiki/Tl%C3%B6n,_Uqbar,_Orbis_Tertius" target="_blank" rel="noopener" title="About the Borges story behind the name: Tlön, Uqbar, Orbis Tertius">everything real was made up first</a></em></div><div class="lang" role="group" aria-label="Мова"><a href="../" hreflang="en" lang="en" title="English" aria-label="English"><img src="../img/flag-en.svg" width="21" height="14" alt="">EN</a><a href="../de/" hreflang="de" lang="de" title="Deutsch" aria-label="Deutsch"><img src="../img/flag-de.svg" width="21" height="14" alt="">DE</a><span aria-current="true"><img src="../img/flag-uk.svg" width="21" height="14" alt=""><abbr title="Українська">УКР</abbr></span></div></div>
 <nav aria-label="На цій сторінці">
   <a href="#inspiration">Ідея</a>
+  <a href="#how">Чотири сигнали</a>
+  <a href="#test">Перший тест</a>
   <a href="../dopamine-hacking/uk/">Демо: Dopamine Hacking</a>
-  <a href="#how">Як це працює</a>
-  <a href="#pilot">Пілот</a>
   <a href="../claims/" hreflang="en">Що ми знаємо, що не спрацювало (англійською)</a>
-  <a href="#week">Тиждень на 100 доларів</a>
+  <a href="#log">Журнал</a>
   <a href="https://github.com/charlesfinney/ithaka">GitHub</a>
 </nav>
 <section class="latent" aria-label="Карта з 207 ідей" data-words='{"stray": "Блукання", "of": "із", "right": "із 1000 правильно", "home": "повернулася додому, 1000 із 1000 правильно", "pause": "Пауза", "play": "Запустити", "regions": {"sandpiles": "купи піску", "gears": "шестерні", "locks": "замки", "odometers": "одометри", "neurons": "нейрони", "ciphers": "шифри", "rings": "кільця", "feedback": "зворотний зв’язок"}}'>
@@ -226,10 +213,10 @@
 <header class="hero">
   <div class="wrap grid">
     <div>
-      <p class="eyebrow">Відкрите дослідження // Rev 4.0</p>
-      <h1>Ithaka Diffusivity</h1>
-      <p class="sub">Ми даємо ШІ хімію розуму: дофамін, щоб досліджувати, серотонін для терпіння, стрес, щоб вчасно зупинитися.</p>
-      <aside class="tldr" aria-label="Підсумок"><p class="kicker">Коротко</p><p>Сьогоднішній ШІ чекає на запит. Ithaka створюють так, щоб вона хотіла знати. Сигнал дофаміну винагороджує її за навчання, а не за правоту. Сигнал серотоніну визначає, як довго може тривати пошук, перш ніж він має окупитися. Сигнал стресу кличе її додому, перш ніж вона перевитратить бюджет. Кожному принесеному інструменту вона довіряє лише настільки, наскільки дозволяє його послужний список.</p><p>Мета: машина, яка продовжує відкривати нове ще довго після того, як ми перестали казати їй, де шукати. Це математика, а не біологія.</p><p><strong>Де ми зараз:</strong> у невеликому лабіринті з холодного старту Ithaka знаходила новий шлях швидше за випадкове дослідження, на 80 нових випадкових стартах. Сигнал дофаміну в першому живому тесті дав лише нічию. У другому тесті сигнал стресу зменшив кількість зривів із 30 до 16 за 300 днів, але проста лампочка рівня пального спрацювала трохи краще. Довше терпіння поки що не допомогло, а прогрес навчання як дороговказ для блукань програв простішим правилам. Ми публікуємо кожен результат.</p></aside>
+      <p class="eyebrow">Відкрите дослідження // Ithaka Diffusivity</p>
+      <h1>Ми даємо ШІ хімію розуму.</h1>
+      <p class="sub">Дофамін, щоб навчатися. Тривога, щоб пробувати нове. Серотонін для терпіння. Стрес, щоб вчасно зупинитися.</p>
+      <aside class="tldr" aria-label="Підсумок"><p class="kicker">Коротко</p><p>Сьогоднішній ШІ чекає на запит. Ithaka створюють так, щоб вона хотіла знати. Ми беремо чотири сигнали мозку й даємо кожному одне завдання всередині мовної моделі: як сильно вона вчиться, як сміливо пробує, як довго не здається і коли припиняє вчитися, щоб захистити те, що знає.</p><p>Мета: машина, яка продовжує відкривати нове ще довго після того, як ми перестали казати їй, де шукати. Це математика, а не біологія.</p><p><strong>Де ми зараз:</strong> в іграшкових світах і в одному невеликому живому запуску жоден наш сигнал не переміг свого найкращого простого суперника. Ті тести ніколи не змінювали того, як мовна модель вчиться чи добирає слова. Нові змінюють. Першою йде тривога. Результату ще немає, і якщо вона зазнає невдачі, усі чотири сигнали залишать Ithaka.</p></aside>
       <div class="epigraph">
         <q>Молися, щоб дорога слалася довго.</q>
         <small>Константінос Кавафіс, «Ітака» (1911), за англійською версією Charles Finney: <span lang="en">“Pray that the road runs long.”</span></small>
@@ -237,32 +224,23 @@
       <p class="byline"><strong>Charles Finney</strong> і <strong>Nathanael J. Bocker</strong> (<a href="https://x.com/TheRevEngineer1">@TheRevEngineer1</a>)</p>
       <div class="btns">
         <a class="btn btn-primary" href="../dopamine-hacking/uk/">Дивитися демо</a>
-        <a class="btn" href="#question">Читати план</a>
+        <a class="btn" href="#test">До першого тесту</a>
         <a class="btn" href="https://github.com/charlesfinney/ithaka">Стежити на GitHub</a>
       </div>
     </div>
-    <svg class="route" viewBox="0 0 520 340" role="img" aria-label="Шлях додому з двома блуканнями. Одне повертається з інструментом, який спрацював у випробуваннях. Інструмент другого раз у раз підводив, і його відкидають.">
-      <!-- failed stray -->
-      <path d="M150 238 C 170 150, 250 120, 300 92" fill="none" stroke="#9CA3AF" stroke-width="2" stroke-dasharray="5 7"/>
-      <g transform="translate(300 92)">
-        <circle r="13" fill="#fff" stroke="#B81C1C" stroke-width="2"/>
-        <path d="M-5 -5 L5 5 M5 -5 L-5 5" stroke="#B81C1C" stroke-width="2.4" stroke-linecap="round"/>
-      </g>
-      <text x="318" y="80">підводило · відкинуто</text>
-      <!-- successful stray loop -->
-      <path d="M250 222 C 270 300, 370 318, 390 258 C 402 222, 380 206, 360 200" fill="none" stroke="#D87705" stroke-width="2" stroke-dasharray="5 7"/>
-      <g transform="translate(390 258)">
-        <circle r="13" fill="#fff" stroke="#111826" stroke-width="2"/>
-        <path d="M-5 0 L-1 5 L6 -5" stroke="#111826" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-      </g>
-      <text x="300" y="312">спрацювало · принесено додому</text>
-      <!-- home route -->
-      <path d="M20 270 C 110 270, 150 236, 220 222 S 360 196, 470 150" fill="none" stroke="#111826" stroke-width="3" stroke-linecap="round"/>
-      <circle cx="470" cy="150" r="11" fill="#111826"/>
-      <circle cx="470" cy="150" r="20" fill="none" stroke="#111826" stroke-width="1.5" opacity=".6"/>
-      <text x="436" y="120">дім</text>
-      <circle cx="20" cy="270" r="5" fill="#111826"/>
-      <text x="8" y="296">старт</text>
+    <svg class="route" viewBox="0 0 520 340" role="img" aria-label="Малюнок ідеї. Інструмент ламається, і успіх падає. Тривога зростає, модель пробує щось нове, і успіх повертається.">
+      <line x1="190" y1="44" x2="190" y2="282" stroke="#9CA3AF" stroke-width="1.5" stroke-dasharray="4 6"/>
+      <text x="190" y="30" text-anchor="middle">інструмент зламався</text>
+      <!-- success -->
+      <text x="10" y="62">успіх</text>
+      <path d="M10 82 H190 C 200 82, 200 150, 214 150 H318 C 350 150, 344 82, 378 82 H510" fill="none" stroke="#111826" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="378" cy="82" r="11" fill="#fff" stroke="#111826" stroke-width="2"/>
+      <path d="M373 82 L377 87 L384 77" stroke="#111826" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="378" y="58" text-anchor="middle">знаходить інший</text>
+      <!-- alarm -->
+      <text x="10" y="248">тривога</text>
+      <path d="M10 268 H200 C 236 268, 240 196, 280 196 H318 C 352 196, 356 268, 400 268 H510" fill="none" stroke="#B81C1C" stroke-width="3" stroke-linecap="round"/>
+      <text x="10" y="320" style="font-size:12px">Малюнок ідеї, а не дані</text>
     </svg>
   </div>
 </header>
@@ -270,71 +248,15 @@
 <main>
 
 <section id="inspiration">
-  <div class="wrap">
-    <div class="narrow">
-      <p class="kicker">Ідея</p>
-      <h2>Хімія розуму, перекладена мовою математики.</h2>
-      <p class="lede">Сьогоднішній ШІ містить багато з того, що написали люди, і нічого не хоче. Ми вважаємо, що бракує апетиту і стриманості, яка робить його корисним.</p>
-      <p>Мозок працює не лише на передбаченнях. Дофамін допомагає йому вчитися, коли щось виходить краще, ніж очікувалося. Серотонін, схоже, допомагає чекати. Стрес попереджає, коли ціна стає зависокою. Ithaka перетворює всі три на сигнали, які можна обчислити.</p>
-    </div>
-    <div class="tiers">
-      <div class="tier"><span class="lvl">Дофамін</span><b>Вперед</b><span>Зростає, коли пошук навчає більшого, ніж очікувалося, і тягне систему далі в тому напрямку.</span></div>
-      <div class="tier"><span class="lvl">Серотонін</span><b>Чекати</b><span>Визначає терпіння: як довго може тривати пошук, перш ніж він має окупитися.</span></div>
-      <div class="tier"><span class="lvl">Стрес</span><b>Додому</b><span>Стежить за єдиним обчислювальним бюджетом і завершує пошук до перевитрати.</span></div>
-    </div>
-    <div class="narrow" style="margin-top:32px">
-      <h3>Що виростає на цій основі</h3>
-      <p>Три вищі функції. <strong>Самопізнання:</strong> система знає, наскільки широке її власне незнання. <strong>Планування:</strong> вона обирає, які пошуки оплачувати і в якому порядку. <strong>Винахідництво:</strong> вона поєднує малі випробувані інструменти в більші, яких їй ніхто не показував. Ці три функції ми ще не перевіряли.</p>
-      <h3>Куди це веде</h3>
-      <p class="big-q" style="margin:12px 0 20px">Сто днів наодинці у світі, якого вона ніколи не бачила. Вона повертається додому з інструментами, які винайшла сама, і вони розв’язують задачі, удвічі глибші за всі, які ми їй показували.</p>
-      <p>Це мета, а не результат. Сигнали є аналогіями, а не твердженнями про те, як працює мозок, і зв’язок дофаміну з машинним навчанням не новий. Ми робимо ставку на поєднання: винагорода за навчання, блукання, як у лососів, і довіра до інструмента лише настільки, наскільки дозволяє його послужний список.</p>
-      <p>Найближчі роботи: <a href="https://arxiv.org/abs/2611.34416">CHASE</a> зважує цікавість робота й витрати в межах бюджету та зберігає лише підтверджені навички. <a href="https://arxiv.org/abs/2602.24100">Artificial Agency Program</a> пропонує прогрес навчання мінус обчислювальні витрати. Жодна з них не поєднує прогрес навчання, сертифіковану межу похибки й тест на небаченій глибині. Ми не обстежили всю галузь.</p>
-    </div>
-  </div>
-</section>
-
-<section id="demo">
-  <div class="wrap">
-    <p class="kicker">Останній результат</p>
-    <h2>Демо: Dopamine Hacking</h2>
-    <div class="demo">
-      <p>Ми сховали шість правил і попросили ШІ розгадати їх, запозичуючи ідеї з далеких галузей. Одне він розгадав, подумавши про одометр. Правило справді було побудоване за лічильником пробігу автомобіля, і ніхто не сказав про це ШІ.</p>
-      <p>Дофаміноподібний сигнал не переміг: і з ним, і без нього перевірку пройшов 1 із 6 інструментів. Це невелике демо, а не основний експеримент.</p>
-      <div class="btns"><a class="btn btn-primary" href="../dopamine-hacking/uk/">Дивитися справжній запуск</a><a class="btn" href="https://github.com/charlesfinney/ithaka/tree/main/dopamine-hacking/code">Код і журнали</a></div>
-    </div>
-  </div>
-</section>
-
-<section id="question">
   <div class="wrap narrow">
-    <p class="kicker">Питання</p>
+    <p class="kicker">Ідея</p>
     <h2>Більшість лососів повертається додому. Деякі блукають.</h2>
     <p class="lede">У звичайний рік блукачі здаються марнотратством. Коли рідна річка гине, вони вже мають опору в іншому місці.</p>
-    <p>Ithaka вбудовує цей компроміс у систему, що навчається. Модель отримує фіксований бюджет, на який мусить жити. Вона може блукати в далеких галузях у пошуках аналогій. Додому вона повертається з інструментами, які добре показали себе у випробуваннях. Потім ці інструменти поєднують і застосовують до задач, глибших за всі, які вона бачила.</p>
-    <p class="big-q">Чи вона й тоді зазнає краху з глибиною?</p>
-  </div>
-</section>
-
-<section id="why">
-  <div class="wrap">
-    <div class="narrow">
-      <p class="kicker">Чому має статися крах</p>
-      <h2>Трансформери зшивають. З глибиною шви рвуться.</h2>
-      <p>Трансформери здебільшого розв’язують багатокрокові задачі, пригадуючи й зшиваючи фрагменти вже бачених розв’язків. Dziri та ін. (2023, <a href="https://arxiv.org/abs/2305.18654" hreflang="en"><em lang="en">Faith and Fate</em></a>) називають це <span lang="en">linearized subgraph matching</span>, лінеаризованим зіставленням підграфів. Що глибша задача, то нижча точність, і спадає вона експоненційно.</p>
-      <p>Два числа визначають, як швидко спадає точність. Ithaka працює з обома. Доведення це не обходить: поки лишається хоч якась похибка, точність із глибиною далі спадає, але повільніше.</p>
-    </div>
-    <div class="cards">
-      <div class="card">
-        <span class="tag">Число 1</span>
-        <h3>Як часто крок помилковий.</h3>
-        <p><strong>Важіль: випробувані інструменти.</strong> Система пробує кожен інструмент на нових задачах і рахує, як часто він спрацьовує. Випробування зменшують похибку кожного кроку.</p>
-      </div>
-      <div class="card">
-        <span class="tag">Число 2</span>
-        <h3>Як часто помилку виявляють.</h3>
-        <p><strong>Важіль: раннє повернення додому.</strong> Коли невизначеність різко зростає, система припиняє блукати й повертається, перш ніж помилка нагромадиться. Це має підвищити шанс на відновлення. Ми цього ще не показали.</p>
-      </div>
-    </div>
+    <p>Сьогоднішній ШІ містить багато з того, що написали люди, і нічого не хоче. Ми вважаємо, що йому потрібен апетит і стриманість, яка робить апетит корисним. А ще потрібне щось, що скаже йому, коли його річка загинула.</p>
+    <p>Мозок має для цього сигнали. Дофамін допомагає йому вчитися, коли щось виходить краще або гірше, ніж очікувалося. Норадреналін, схоже, спонукає шукати деінде, <a href="https://collaborate.princeton.edu/en/publications/an-integrative-theory-of-locus-coeruleus-norepinephrine-function-" hreflang="en">коли завдання перестає себе виправдовувати</a>. Серотонін, схоже, допомагає чекати. Стрес попереджає, коли ціна стає зависокою.</p>
+    <h3 style="margin-top:28px">Куди це веде</h3>
+    <p class="big-q" style="margin:12px 0 20px">Сто днів наодинці у світі, якого вона ніколи не бачила. Вона повертається додому з інструментами, які винайшла сама, і вони розв’язують задачі, удвічі глибші за всі, які ми їй показували.</p>
+    <p>Це мета, а не результат.</p>
   </div>
 </section>
 
@@ -342,69 +264,49 @@
   <div class="wrap">
     <div class="narrow">
       <p class="kicker">Як це працює</p>
-      <h2>Одна ціна для кожного входу.</h2>
-      <p>Кожен патерн має сертифікований інтервал прогнозу. Його ширину ми називаємо <strong>дифузивністю</strong>. Дифузивність визначає ціну кожного входу в межах єдиного обчислювального бюджету, а ціна вирішує, що буде далі.</p>
+      <h2>Чотири сигнали, кожен має одне завдання.</h2>
+      <p>Кожен сигнал є числом, яке обчислюється, поки модель працює. Кожне число повертає один регулятор.</p>
     </div>
-    <div class="band" role="group" aria-label="Дифузивність визначає дію">
-      <div class="band-bar">
-        <div class="n"><b>Nostos · повернення додому</b><span>Вузький інтервал. Узяти інструмент, якому вже довіряєш. Дешево.</span></div>
-        <div class="p"><b>Planetes · блукання</b><span>Помірний інтервал. Оплатити блукання, коли очікуване навчання переважує обчислювальні витрати.</span></div>
-        <div class="g"><b>Запобіжник</b><span>Крайній інтервал або блукання, що перевищило б бюджет. Стоп.</span></div>
-      </div>
-      <div class="band-axis"><span>вузький</span><span>ширина сертифікованого інтервалу →</span><span>крайній</span></div>
+    <div class="signals">
+      <div class="signal"><span class="lvl">Дофамін</span><b>Вчитися</b><p>«Я такого не очікувала». Що більша несподіванка, то сильніше урок змінює модель.</p><span class="status s-open">ЩЕ БЕЗ ОЦІНКИ</span></div>
+      <div class="signal first"><span class="lvl">Тривога</span><b>Пробувати нове</b><p>«Раніше це працювало». Коли успіх падає нижче звичного рівня, модель стає сміливішою і пробує щось інше.</p><span class="status s-now">ТЕСТУЄМО ПЕРШОЮ</span></div>
+      <div class="signal"><span class="lvl">Серотонін</span><b>Чекати</b><p>«Це ще може окупитися». Визначає, як довго модель працює над важким завданням, перш ніж іти далі.</p><span class="status s-open">ЩЕ БЕЗ ОЦІНКИ</span></div>
+      <div class="signal"><span class="lvl">Стрес</span><b>Захищати</b><p>«Тут я нічого не навчуся». Коли помилок і далі багато, а вправи не допомагають, навчання зупиняється, і старі знання залишаються в безпеці.</p><span class="status s-open">ЩЕ БЕЗ ОЦІНКИ</span></div>
     </div>
-
-    <div class="narrow" style="margin-top:32px">
-      <h3>Довіра тримається на послужному списку</h3>
-      <p>Кожен інструмент має запис випробувань: як його створено, скільки разів його пробували і скільки разів він спрацював. Жоден інструмент не отримує позначки «склав» чи «не склав».</p>
-    </div>
-    <div class="tiers">
-      <div class="tier"><span class="lvl">Створено</span><b>Як він виник</b><span>І з яких інструментів виріс.</span></div>
-      <div class="tier"><span class="lvl">Випробувано</span><b>Скільки разів</b><span>Окремо для кожної ситуації. Досвід у тиху погоду мало каже про шторм.</span></div>
-      <div class="tier"><span class="lvl">Спрацювало</span><b>Скільки разів він не підвів</b><span>За цим план оцінює шанси. Коли світ змінюється, старі підрахунки втрачають вагу.</span></div>
-    </div>
-
-    <div class="narrow" style="margin-top:32px">
-      <h3>П’ять опор, у кожної одне завдання</h3>
-    </div>
-    <div class="pillars">
-      <div class="pillar"><span class="role">Винагорода</span><b>Schmidhuber</b><span>Винагорода за прогрес навчання, а не за подив. Чистий шум не дає нічого. Як дороговказ для блукань він програв простішим правилам в іграшкових світах.</span></div>
-      <div class="pillar"><span class="role">Стратегія</span><b>Stanley &amp; Lehman</b><span>Цілі вводять в оману. Проміжні сходинки знаходять, блукаючи.</span></div>
-      <div class="pillar"><span class="role">Витрати</span><b>Barrett allostasis</b><span>Один бюджет, який регулює передбачення. Передбачити витрати й зупинитися до перевитрати.</span></div>
-      <div class="pillar"><span class="role">Довіра</span><b>Leibniz–Bocker</b><span>Кожен патерн фіксує, як його створено, скільки разів його пробували і скільки разів він спрацював.</span></div>
-      <div class="pillar"><span class="role">Терпіння</span><b>Doya</b><span>Як довго чекати, доки блукання окупиться. Конструктивний параметр, натхнений біологією.</span></div>
+    <div class="narrow">
+      <h3>Чому «тривога»?</h3>
+      <p>Наукова назва: норадреналін, у США норепінефрин. Слово «тривога» каже, що він робить.</p>
+      <h3>Що тут нового, а що ні</h3>
+      <p>Кендзі Дойя <a href="https://doi.org/10.1016/S0893-6080(02)00044-8" hreflang="en">2002 року припустив</a>, що кожна з цих речовин мозку повертає один регулятор системи, яка навчається. Гальмо стресу ми додали самі. Зв’язок дофаміну з машинним навчанням не новий, а інші дослідники вже <a href="https://arxiv.org/abs/2602.13035" hreflang="en">дозволяють моделі самій обирати, наскільки сміливою бути</a>. Ми перевіряємо, чи можуть чотири прості сигнали перемогти прості правила. Це аналогії, а не твердження про те, як працює мозок, і ми не обстежили всю галузь.</p>
     </div>
   </div>
 </section>
 
-<section id="hypotheses">
-  <div class="wrap narrow">
-    <p class="kicker">Гіпотези</p>
-    <h2>Три ставки, і кожну можна програти.</h2>
-    <div class="hyps">
-      <div class="hyp">
-        <div class="id">H0</div>
-        <div>
-          <h3>Бюджет є правилом зупинки. <span class="status s-open">ВІДКРИТО</span></h3>
-          <p>Виміряний обчислювальний бюджет, у якому ціну визначає дифузивність, припиняє блукання, що вже не окупаються, й уникає шумових пасток без порогів, підібраних вручну.</p>
-        </div>
-      </div>
-      <div class="hyp">
-        <div class="id">H1</div>
-        <div>
-          <h3>Більша глибина. <span class="status s-part">ЧАСТКОВО ПІДТРИМАНО</span></h3>
-          <p>Там, де перевірка коштує значно менше, ніж практика, система, що витрачає частину бюджету на перевірку своїх інструментів, розв’язує глибші задачі за однакового обсягу обчислень. Перша версія стверджувала це для будь-якої ціни. Вона провалилася: перевірені інструменти лише зіграли внічию з простими частками успіху. Вужча версія пройшла свій перший тест, в одному іграшковому світі. Перевагу дали перевірки. Сертифікат «склав або не склав» нічого не додав і вилучений із конструкції.</p>
-          <p class="kill"><b>Що її спростує:</b> перевірка коштує не більше третини середнього блукання, а система, що перевіряє, все одно не перевершує прості частки успіху в задачах на шість–вісім кроків.</p>
-        </div>
-      </div>
-      <div class="hyp">
-        <div class="id">H2</div>
-        <div>
-          <h3>Хеджування ризиків (bet-hedging). <span class="status s-part">ЧАСТКОВО ПІДТРИМАНО</span></h3>
-          <p>Блукання, яке здається марнотратством до зміни світу, зберігає опору після неї.</p>
-          <p class="kill"><b>Що її спростує:</b> блукання знижують результат до зміни й не пришвидшують відновлення після неї.</p>
-        </div>
-      </div>
+<section id="test">
+  <div class="wrap">
+    <div class="narrow">
+      <p class="kicker">Перший тест</p>
+      <h2>Інструмент ламається. Чи помітить це модель?</h2>
+      <p>Невелика мовна модель може обирати з п’яти інструментів. Один із них працює найкраще. Потім без попередження це змінюється, і найкращим стає інший. Модель бачить лише журнал своїх останніх викликів.</p>
+      <p>Тривога порівнює, як часто модель має успіх останнім часом і як часто зазвичай. Коли перше число падає нижче другого, тривога підвищує температуру моделі. Це налаштування визначає, наскільки сміливо вона обирає.</p>
+    </div>
+    <div class="cards" style="margin-bottom:16px">
+      <div class="card"><span class="tag">Перемога 1</span><h3>Швидше оговтатися</h3><p>Після поломки модель потребує менше викликів, щоб знову стати на ноги, ніж із найкращою сталою температурою.</p></div>
+      <div class="card"><span class="tag">Перемога 2</span><h3>Більше успіху за ті самі витрати</h3><p>Модель частіше має успіх за те, що витрачає, ніж із найкращою сталою температурою.</p></div>
+    </div>
+    <div class="score"><b>Тривога має перемогти двічі.</b> Якщо хоч раз не переможе, усі чотири сигнали залишать Ithaka, зокрема й дофамін. Залишиться тільки випробувальний стенд.</div>
+    <p class="scope">Суперника налаштовують заздалегідь, і він отримує стільки ж обчислень і ті самі випадкові старти. Точні правила з’являться на <a href="../claims/" hreflang="en">сторінці тверджень (англійською)</a> до залікового запуску. Результату ще немає.</p>
+  </div>
+</section>
+
+<section id="demo">
+  <div class="wrap">
+    <p class="kicker">З чого почався дофамін</p>
+    <h2>Демо: Dopamine Hacking</h2>
+    <div class="demo">
+      <p>Ми сховали шість правил і попросили ШІ розгадати їх, запозичуючи ідеї з далеких галузей. Одне він розгадав, подумавши про одометр. Правило справді було побудоване за лічильником пробігу автомобіля, і ніхто не сказав про це ШІ.</p>
+      <p>Сигнал дофаміну обирав, яку загадку розв’язувати далі. Він не переміг: і з ним, і без нього перевірку пройшов 1 із 6 інструментів. У нових тестах дофамін змінює саму модель.</p>
+      <div class="btns"><a class="btn btn-primary" href="../dopamine-hacking/uk/">Дивитися справжній запуск</a><a class="btn" href="https://github.com/charlesfinney/ithaka/tree/main/dopamine-hacking/code">Код і журнали</a></div>
     </div>
   </div>
 </section>
@@ -412,87 +314,60 @@
 <section id="pilot">
   <div class="wrap">
     <div class="narrow">
-      <p class="kicker">Що ми вже знаємо</p>
-      <h2>У невеликому лабіринті блукання окупилося. Дві частини нашої власної конструкції там не спрацювали. У другому тесті вони допомогли, але простіші правила все ще сильніші.</h2>
-      <p>Сітка 15 на 15. На півдорозі, в епізоді 150 із 300, стіна перекриває звичний шлях додому. Друга умова додає нішу з шумним телевізором (<span lang="en">noisy TV</span>): чиста випадковість, класична пастка для допитливих агентів.</p>
-      <p>Пілот із 20 випадковими стартами (сідами, seeds) не зміг відрізнити Planetes від простого випадкового дослідження. Ми записали правило успіху й ще раз запустили той самий код на 80 нових сідах. Перевірку пройдено.</p>
-    </div>
-    <div class="stats">
-      <div class="stat"><div class="num">46 <small>± 18</small></div><p>На стільки епізодів швидше, ніж випадкове дослідження (ε-greedy), Planetes відновився після появи стіни: з холодного старту, в одному лабіринті. Ціна до зміни: 0,05 ± 0,06 результату.</p></div>
-      <div class="stat"><div class="num">98<small>&nbsp;%</small></div><p>свого часу чиста цікавість провела біля шумного телевізора. Після появи стіни вона не отримала там жодної винагороди за завдання.</p></div>
-      <div class="stat"><div class="num">~1<small>&nbsp;%</small></div><p>свого часу Planetes провів біля телевізора. Вирішальним стало те, що винагороджується прогрес навчання, а не подив.</p></div>
-    </div>
-    <table>
-      <thead><tr><th>Агент</th><th>Епізодів до відновлення після стіни</th><th>Час біля шумного телевізора</th></tr></thead>
-      <tbody>
-        <tr><td>Greedy</td><td class="num">136 ± 9</td><td class="num">1,5&nbsp;%</td></tr>
-        <tr><td>ε-greedy</td><td class="num">130 ± 10</td><td class="num">1,4&nbsp;%</td></tr>
-        <tr><td>Цікавість (помилка передбачення)</td><td class="num">120 ± 9</td><td class="num">98&nbsp;%</td></tr>
-        <tr class="us"><td>Planetes (блукання в межах бюджету)</td><td class="num">84 ± 15</td><td class="num">0,9&nbsp;%</td></tr>
-      </tbody>
-    </table>
-    <p class="table-note">Відновлення: лабіринт без телевізора, з обмеженням у 150 епізодів. Частка часу біля телевізора після появи стіни: лабіринт із шумним телевізором. Середнє та 95-відсотковий довірчий інтервал за 80 сідами. У лабіринті без телевізора цікавість відновилася в більшій частці запусків, ніж Planetes, 64&nbsp;% проти 55&nbsp;%, але пізніше й з меншою винагородою. У пілоті з 20 сідами різниця з ε-greedy становила 31 ± 44 епізоди, статистично незначуща.</p>
-
-    <div class="cards">
-      <div class="card failed">
-        <span class="tag">Спростовано в цій реалізації</span>
-        <h3>У лабіринті запобіжник від перевантаження не дав жодної користі.</h3>
-        <p>Навіть із вимкненим запобіжником Planetes уникав телевізора. Цей висновок походить із пілота; ми його не перевіряли повторно. Запобіжнику потрібен світ, де перевитрата справді можлива. Такий світ є в другому тесті нижче.</p>
-      </div>
-      <div class="card failed">
-        <span class="tag">Спростовано в цій реалізації</span>
-        <h3>У лабіринті оператори нічого не додали.</h3>
-        <p>На глибині 8 композиція лише із сертифікованих частин набрала 0,09, з усіх фрагментів 0,15, власна карта агента 0,21, за 80 сідами. Проба вимірювала здебільшого покриття карти. У другому тесті нижче планування змінюється з кожною задачею.</p>
-      </div>
-    </div>
-    <p class="scope">Межі: один детермінований табличний світ, одна реалізація, пілот із 20 сідами та повторний запуск того самого лабіринту з 80 сідами. Правило успіху записали до повторного запуску, але не опублікували заздалегідь. Перевага потребує холодного старту: у пізнішій перевірці на 200 нових сідах усі агенти спершу отримали 30 безкоштовних епізодів для практики, і тоді Planetes відновлювався на 7,8 ± 3,7 епізоду повільніше, ніж випадкове дослідження.</p>
-    <div class="narrow" style="margin-top:32px">
-      <h3>Другий тест: бюджет, який може вичерпатися, і двері, що змінюються</h3>
-      <p>Для запобіжника кожен крок тепер коштує енергії, а деякі ділянки коштують значно більше, ніж здається. Порожній резерв завершує день і забирає ще три. Для операторів кожна задача має нове планування кімнат, ключів і дверей. Агенти тренуються на коротких ланцюжках, а перевіряють їх на ланцюжках до восьми кроків.</p>
-      <p>Ми записали правила успіху заздалегідь і запустили кожну частину один раз, на 200 нових сідах.</p>
+      <p class="kicker">Що ми знаємо, що не спрацювало</p>
+      <h2>Тринадцять тверджень. Три встояли.</h2>
+      <p>Наша перша конструкція проводила простих агентів через лабіринти й іграшкові світи, а одну мовну модель через невеликий живий запуск. Те, що не спрацювало, ми публікуємо поруч із тим, що встояло.</p>
     </div>
     <div class="cards">
       <div class="card">
-        <span class="tag">Працює, але простіше правило виграє</span>
-        <h3>Запобіжник тепер виправдовує себе. Лампочка рівня пального трохи краща.</h3>
-        <p>Кількість зривів впала з 30 до 16 за 300 днів, а винагорода зросла на 48,0 ± 6,0. Але просте правило «не блукати, коли лишилося менш ніж 90&nbsp;% повного резерву» принесло на 5,7 ± 2,3 більше, ніж запобіжник.</p>
+        <span class="tag">Встояло, в іграшкових світах</span>
+        <h3>Три речі, на які можна спертися</h3>
+        <ul class="plain">
+          <li>Блукання окупилося, коли світ змінився: на 46 ± 18 епізодів швидше відновлення, ніж у випадкового дослідження, з холодного старту, в одному лабіринті.</li>
+          <li>Винагорода за навчання вберегла агента від шуму. Біля телевізора з шумом він провів близько 1&nbsp;% часу, а чиста цікавість 98&nbsp;%.</li>
+          <li>Випробовувати інструменти було вигідно там, де випробування дешеві: на 5,1 ± 1,0 пункту краще за прості частки успіху, в одному іграшковому світі.</li>
+        </ul>
       </div>
-      <div class="card">
-        <span class="tag">Працює, але простіше правило виграє</span>
-        <h3>Перевірені оператори тепер сягають глибше. Прості частки успіху — ще глибше.</h3>
-        <p>На глибині 8 сертифіковані оператори розв’язали 79&nbsp;% задач, неперевірені 61&nbsp;%. Агент, який лише рахував, як часто спрацьовував кожен оператор, розв’язав 89&nbsp;%. Стільки ж розв’язав агент, який щоразу обирав лише один крок.</p>
+      <div class="card failed">
+        <span class="tag">Не спрацювало або не дало виграшу</span>
+        <h3>Чого наші сигнали ще не змогли</h3>
+        <ul class="plain">
+          <li>Стрес зменшив кількість зривів із 30 до 16 за 300 днів. Проста лампочка рівня пального спрацювала трохи краще.</li>
+          <li>Дофамін у живому запуску дав лише нічию. Довше терпіння не допомогло.</li>
+          <li>Блукання там, де вчишся найбільше, програло випадковому блуканню серед нещодавніх навичок і плануванню наперед.</li>
+          <li>Перший набір сигналів, що налаштовуються самі, був не кращим за сталі налаштування.</li>
+        </ul>
       </div>
     </div>
-    <p class="scope">Межі: іграшкові світи, одна реалізація. Правила успіху записали до запуску, але не опублікували заздалегідь. Діапазони є 99-відсотковими довірчими інтервалами. У світі з енергією блукання не окупилося: агент, який ніколи не блукав, заробив на 19,1 ± 2,8 більше, ніж Planetes із запобіжником. Світ із ключами та дверима не вимагав довгих планів, тому він перевіряв довіру до операторів, а не композицію.</p>
+    <div class="btns more"><a class="btn" href="../claims/" hreflang="en">Усі твердження із сирими даними (англійською)</a><a class="btn" href="../first-design/uk/">Перша конструкція</a></div>
   </div>
 </section>
 
-<section id="week">
+<section id="keep">
   <div class="wrap">
     <div class="narrow">
-      <p class="kicker">Тиждень на 100 доларів</p>
-      <h2>Три моделі. Порівну доларів. Лише перевірені інструменти.</h2>
-      <p>Фінансування: 100 доларів кредиту на інференс у <a href="https://lyber.ai">Lyber</a>, з роздачі Dr. J. Кожна модель пропонує інструменти у вигляді коротких програм. Їх перевіряє виконання. До бібліотеки потрапляють лише перевірені інструменти. Потім бібліотека стикається із задачами, глибшими за все, на чому її побудовано.</p>
+      <p class="kicker">Що ми зберігаємо</p>
+      <h2>П’ять ідей, на яких ми будуємо далі.</h2>
     </div>
-    <div class="week">
-      <div class="model"><b>DeepSeek V4.1 Flash</b><span>⅓ бюджету</span></div>
-      <div class="model"><b>Kimi K3.1 Pro</b><span>⅓ бюджету</span></div>
-      <div class="model"><b>Qwen4 35B A3B</b><span>⅓ бюджету</span></div>
+    <div class="pillars">
+      <div class="pillar"><span class="role">Винагорода</span><b>Schmidhuber</b><span>Винагороджувати навчання, а не несподіванку. Чистий шум нічого не дає. Як дороговказ для блукань це правило програло простішим в іграшкових світах.</span></div>
+      <div class="pillar"><span class="role">Стратегія</span><b>Stanley &amp; Lehman</b><span>Цілі оманливі. Опорні камені знаходять, блукаючи.</span></div>
+      <div class="pillar"><span class="role">Ціна</span><b>Barrett allostasis</b><span>Один бюджет, яким керує передбачення. Передбачити ціну й зупинитися до перевитрати.</span></div>
+      <div class="pillar"><span class="role">Довіра</span><b>Leibniz–Bocker</b><span>Кожен інструмент зберігає запис, як його створено, як часто його пробували і як часто він спрацював.</span></div>
+      <div class="pillar"><span class="role">Терпіння</span><b>Doya</b><span>Наскільки далеко наперед винагорода ще має вагу. Ідея одного регулятора для кожного сигналу теж належить Дойї.</span></div>
     </div>
-    <div class="score">Оцінка = <b>здобуті перевірені інструменти на долар</b> плюс <b>точність на глибинах, яких не показували жодній моделі</b>.</div>
   </div>
 </section>
 
 <section id="roadmap">
   <div class="wrap narrow">
-    <p class="kicker">Дорожня карта</p>
+    <p class="kicker">Що далі</p>
     <h2>Іспити, а не віхи.</h2>
     <ol class="road">
-      <li class="done"><span class="when">Місяць 0 · виконано</span><b>Лабіринт: пілот і повторний запуск</b><p>H2 підтримано в цьому одному лабіринті, з холодного старту. Запобіжник і оператори спростовано в цій реалізації.</p></li>
-      <li class="done"><span class="when">27 грудня · виконано</span><b>Другий тест: запобіжник і оператори</b><p>Запобіжник переміг варіант без запобіжника, а перевірені оператори перемогли неперевірені. Усі вони програли простішим правилам.</p></li>
-      <li class="now"><span class="when">Зараз</span><b>Тиждень на 100 доларів</b><p>Три моделі змагаються, щоб створити перевірені інструменти, які витримають небачену глибину.</p></li>
-      <li><span class="when">Місяць 3 · проміжний іспит</span><b>Версія 2: світи з ключами та дверима</b><p>Іспит складено, лише якщо композиція з випробуваних інструментів на глибині 6 і більше перевершує композицію з усіх фрагментів, базовий метод із навчанням бібліотеки та прості частки успіху, а запобіжник дає менше перевитрат бюджету, ніж його відсутність, і більшу винагороду, ніж проста лампочка рівня пального. Частина, що не складе іспиту, вилучається з конструкції. Після другого тесту ми підвищили ці вимоги: там обидві частини допомогли, але обидві програли простішому правилу.</p></li>
-      <li><span class="when">Місяць 9 · підсумковий іспит</span><b>Задачі, на яких діагностували зшивання</b><p>Набори для множення та динамічного програмування з <span lang="en">Faith and Fate</span>. Іспит складено, лише якщо точність спадає з глибиною повільніше, ніж у кожного базового методу з такими самими обчислювальними витратами.</p></li>
+      <li class="done"><span class="when">Виконано</span><b>Шість тестів в іграшкових світах</b><p>Три твердження встояли. Десять не справдилися, програли простішому правилу або не дали виграшу.</p></li>
+      <li class="now"><span class="when">Зараз</span><b>Тривога, сама</b><p>Одна невелика мовна модель, один зламаний інструмент, потрібні дві перемоги.</p></li>
+      <li><span class="when">Паралельно</span><b>Дофамін, серотонін, стрес і сон</b><p>Кожен ми пробуємо на невеликих безплатних моделях. Жоден ще не має залікового результату. Сон означає повторення старих уроків. Переможець має перемогти ще раз на свіжих даних, перш ніж його зарахують.</p></li>
+      <li><span class="when">Якщо тривога складе іспит</span><b>Усі сигнали разом</b><p>У мозку вони впливають один на одного. Правила й для цього тесту ми опублікуємо до його запуску.</p></li>
     </ol>
   </div>
 </section>
@@ -516,6 +391,7 @@
         <tr><td>28.12.2026</td><td>П’ятий тест, правила успіху записано заздалегідь, 800 нових сідів. Перевіряти інструменти вигідно там, де перевірка дешева: H1 пройшла тест в одному іграшковому світі, на 5,1 ± 1,0 пункта попереду простих часток успіху. Сертифікат «склав або не склав» провалився. Просто рахувати результати таких самих перевірок було не гірше або й краще. <a href="https://github.com/charlesfinney/ithaka/tree/main/claims/evidence/decisive-test">Сирі дані та код</a>.</td></tr>
         <tr><td>28.12.2026</td><td>Шостий тест, правила успіху записано заздалегідь, 2000 нових світів, де нові задачі ніколи не закінчуються. Блукання за прогресом навчання провалилося. Воно програло випадковому блуканню серед нещодавніх навичок 1,0 ± 0,3 пункта, а плануванню наперед 3,4 ± 0,4. Перша версія сигналів, що налаштовують себе самі (дофамін, стрес, норадреналін, серотонін), теж провалилася: не краще за сталі налаштування. Жоден тест не використовував мовну модель, тож це питання лишається відкритим. <a href="https://github.com/charlesfinney/ithaka/tree/main/claims/evidence/open-ended-test">Сирі дані та код</a>.</td></tr>
         <tr><td>28.12.2026</td><td>Сертифікат вилучено з конструкції, а разом із ним і три рівні довіри. Кожен інструмент тепер має простий запис випробувань: як його створено, скільки разів його пробували і скільки разів він спрацював. Проміжний іспит на третьому місяці тепер вимагає випробуваних інструментів, а не сертифікованих.</td></tr>
+        <tr><td>28.12.2026</td><td>Новий підхід. Тепер сигнали діють усередині мовних моделей, кожен має одне завдання. На цій сторінці до них приєднується норадреналін під назвою «тривога». Раніше дофамін винагороджував навчання; тепер він визначає, як сильно урок змінює модель. Якщо тривога не складе першого тесту, усі чотири сигнали залишать Ithaka. Лабіринти, три гіпотези й план тижня на 100 доларів без змін перенесено на сторінку <a href="../first-design/uk/">«Перша конструкція»</a>.</td></tr>
       </tbody>
     </table>
   </div>
