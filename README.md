@@ -16,12 +16,12 @@ Updated 28 December 2026. We add every result here, failures too. Practice numbe
 | Test | Status | What we see |
 |---|---|---|
 | **The alarm (noradrenaline)** | Rules public, not run yet | Does it help a small model let go of a broken tool? The rules were public before the scored run. The limit: we chose a model that clings to a broken tool (Qwen3, 1.7 billion weights). In practice, a larger one searched well by itself and left no room to win. [Rules and pass marks](https://charlesfinney.github.io/ithaka/claims/#ithaka-014) |
-| **Dopamine** | Scored run under way | Does learning from surprise help a model improve after release? In practice, dopamine with replay of old cases got 88% of made-up patients right, the best rival 81%. On bank messages, dopamine alone only tied with plain reward. [Rules and code](https://github.com/charlesfinney/ithaka/pull/35) |
+| **Dopamine** | Mixed: 6 of 9 marks passed | Can learning from surprise teach a finished language model, one case at a time? Yes. With replay of old cases, a small layer added to a fixed model got 89.4% of made-up patients right (41.9% untouched) and 60.6% of bank messages (41.7% untouched). Three marks failed. On bank messages, surprise did not clearly beat simpler reward signals. The language model itself added nothing on patients. And when the model's own weights changed, reward minus a running average did 6.4 points better [4.8, 8.0]. The catch: after the run we tuned the engineering rival harder, and it beat dopamine with replay by 1.3 points on patients and 3.0 on bank messages. We do not claim to beat good engineering. [Result and raw data](language-model/dopamine-test/README.md) |
 | **Serotonin** | Missed its mark | Does patience that sets itself solve more coding jobs with the same number of tokens? Not shown. It led the best fixed patience by 2.4 points, but the 99% interval includes zero [-1.7, 6.1]. A second version led by 4.2 and also missed [-0.2, 8.6]. Timing did matter: the same patience at the wrong moments did 4.1 points worse [0.9, 11.9]. The catch: a one-line rule scored highest. The model's tries were real, the workplaces simulated. [Result and raw data](serotonin-patience/RESULTS.md) |
 | **Late truth** | Passed, with a catch | A model stores its own guesses, and the world later confirms or deletes them. That beat waiting for confirmed cases by 3.4 points [1.6, 5.2] and trusting its own judgement by 4.0 [2.9, 5.2]. The catch: the lead over waiting reversed in the last quarter. One small model, 1,764 made-up patients. [Files and raw data](language-model/late-truth) |
 | **Trust record** | Failed | Does a record of past results in each field tell you when to trust a model? No: it did 1.6 points worse than asking the model twice. Asking twice beat chance by 7.8 points. Even when both answers agreed at full strength, 17% were wrong. [Files and results](language-model/trust-probe) |
 | **Nine more brain mechanisms** | One of nine held | We took nine mechanisms from a neurobiology textbook and gave each one change in the learner. Eight failed. One held on fresh data, lateral inhibition: when an answer proves right, its competitors get pushed down. It beat the plain dopamine learner by 3.2 points [2.6, 3.8] on made-up patients and 2.6 [2.2, 3.0] on bank messages. The catch: standard training already does this, and on patients it only tied with the strongest rival, a standard method called LinUCB. The bank comparison with LinUCB is unfinished. [Files and raw data](language-model/mechanism-hunt) |
-| **Stress and sleep** | Paused | No result yet. We paused both to put our effort into the alarm. |
+| **Stress and sleep** | Paused | No result of their own yet. We paused both to put our effort into the alarm. |
 
 ## The idea
 
@@ -29,14 +29,14 @@ Today's AI waits for a prompt. Ithaka is built to want to know. We take four sig
 
 | Signal | Says | Its job in the model | Status |
 |---|---|---|---|
-| **Dopamine** | Learn | The bigger the surprise, the more strongly a lesson changes the model | Not scored yet |
+| **Dopamine** | Learn | The bigger the surprise, the more strongly a lesson changes the model | 6 of 9 marks passed |
 | **The alarm** (noradrenaline) | Try something new | When success drops below its usual level, the model gets bolder | Tested first |
 | **Serotonin** | Wait | Sets how long the model keeps at a hard job before it moves on | Missed its mark |
 | **Stress** (cortisol) | Protect | When errors stay high and practice doesn't help, learning stops and old knowledge stays safe | Not scored yet |
 
 **Where this is going:** one hundred days alone in a world it has never seen. It comes home with tools it invented, and they solve problems twice as deep as any we showed it. That is the goal, not a result.
 
-**Where we stand:** in toy worlds and one small live run, no signal of ours beat its best simple rival. The new tests use real language models. Serotonin is the first signal with a result, and it missed its mark.
+**Where we stand:** in toy worlds and one small live run, no signal of ours beat its best simple rival. The new tests use real language models. Dopamine taught a finished model new cases, but a well-tuned engineering method did better. Serotonin missed its mark.
 
 **What is not new.** Kenji Doya [proposed in 2002](https://doi.org/10.1016/S0893-6080(02)00044-8) that each of these brain chemicals sets one dial of a learning system. The stress brake is our own addition. Others already [let a model set its own temperature](https://arxiv.org/abs/2602.13035). We test whether four simple signals can beat simple rules. They are analogies, not claims about how the brain works, and we have not searched the whole field.
 
@@ -55,7 +55,7 @@ The alarm rises when the model starts to fail at work it usually does well. It t
 
 **If it misses one, all four signals leave Ithaka, dopamine included. Only the test harness stays.** The test covers only a small model that clings to a broken tool. A pass would not show that larger models need the signal. The rival is tuned beforehand and gets the same compute and the same luck, and the signal must also beat the fixed temperature that turns out best in the scored run. A tie counts as a miss. The exact rules are on the [claims page](https://charlesfinney.github.io/ithaka/claims/#ithaka-014).
 
-Serotonin missed its mark. Dopamine is in its scored run, on a small, free model. Stress and sleep (replaying old lessons) are paused. A winner has to win again on fresh data before it counts. If the alarm passes, all signals get a test together.
+Serotonin missed its mark. Dopamine passed six of nine marks. Stress and sleep (replaying old lessons) are paused. A winner has to win again on fresh data before it counts. If the alarm passes, all signals get a test together.
 
 ## What we know from the first design
 
@@ -92,6 +92,7 @@ We still build on five ideas: reward learning, not surprise (Schmidhuber); stepp
 | 2026-12-28 | Nine more brain mechanisms. We took nine mechanisms from a neurobiology textbook and gave each one change in the learner. Eight failed. One held on fresh data, lateral inhibition: when an answer proves right, its competitors get pushed down. It beat the plain dopamine learner by 3.2 points [2.6, 3.8] on made-up patients and 2.6 [2.2, 3.0] on bank messages. The catch: standard training already does this, and on patients it only tied with the strongest rival, a standard method called LinUCB. The bank comparison with LinUCB is unfinished. [Files and raw data](language-model/mechanism-hunt). |
 | 2026-12-28 | The rules of the alarm's test are public, before the scored run. Two earlier designs were dropped in practice, because they left no room to win. The test now covers only a small model that clings to a broken tool. [Rules and pass marks](https://charlesfinney.github.io/ithaka/claims/#ithaka-014). |
 | 2026-12-28 | Serotonin. Does patience that sets itself solve more coding jobs with the same number of tokens? Not shown. It led the best fixed patience by 2.4 points, but the 99% interval includes zero [-1.7, 6.1]. A second version led by 4.2 and also missed [-0.2, 8.6]. Timing did matter: the same patience at the wrong moments did 4.1 points worse [0.9, 11.9]. The catch: a one-line rule scored highest. The model's tries were real, the workplaces simulated. [Result and raw data](serotonin-patience/RESULTS.md). |
+| 2026-12-28 | Dopamine. Can learning from surprise teach a finished language model, one case at a time? Yes. With replay of old cases, a small layer added to a fixed model got 89.4% of made-up patients right (41.9% untouched) and 60.6% of bank messages (41.7% untouched). Three marks failed. On bank messages, surprise did not clearly beat simpler reward signals. The language model itself added nothing on patients. And when the model's own weights changed, reward minus a running average did 6.4 points better [4.8, 8.0]. The catch: after the run we tuned the engineering rival harder, and it beat dopamine with replay by 1.3 points on patients and 3.0 on bank messages. We do not claim to beat good engineering. [Result and raw data](language-model/dopamine-test/README.md). |
 
 Every result goes here, failures too.
 
