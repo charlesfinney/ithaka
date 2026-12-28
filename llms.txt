@@ -46,9 +46,16 @@ These are design analogies, not biological claims. Status: from a cold start, st
 - A penalty on familiar ideas had no measurable effect.
 - Limits: toy worlds. This world tested trust in operators, not composition.
 
+## Third test (28 December 2026; 200 new seeds, pass marks written first, 99% intervals, share of tasks solved at depth 6 to 8)
+
+- The idea: rank strays by how often the agent expects to reuse what it finds. It failed all three pass marks.
+- It tied with learning progress alone (+0.1 ± 1.2 points) and lost to a plain count of which tools appear in the plans at hand (-2.1 ± 1.0).
+- With no early sight of future tasks it fell 14.7 ± 2.0 points behind learning progress.
+- A perfect forecast would have won by 4.8 ± 1.1, so the test left room to win. Limits: one toy world, one simple forecast.
+
 ## Pages
 
 - [Site](https://charlesfinney.github.io/ithaka/)
 - [Demo: Dopamine Hacking](https://charlesfinney.github.io/ithaka/dopamine-hacking/): replay of one real run, 23 December 2026. With and without a dopamine-like signal, 1 of 6 tools passed: a tie. Also in [German](https://charlesfinney.github.io/ithaka/dopamine-hacking/de/) and [Ukrainian](https://charlesfinney.github.io/ithaka/dopamine-hacking/uk/).
-- [What we know, what broke](https://charlesfinney.github.io/ithaka/claims/): eight claims with status, limits, best rival and falsification criterion. As data: [claims.json](https://charlesfinney.github.io/ithaka/claims/claims.json). No result has been repeated by anyone outside the project yet.
+- [What we know, what broke](https://charlesfinney.github.io/ithaka/claims/): nine claims with status, limits, best rival and falsification criterion. As data: [claims.json](https://charlesfinney.github.io/ithaka/claims/claims.json). No result has been repeated by anyone outside the project yet.
 - [README and log](https://github.com/charlesfinney/ithaka)

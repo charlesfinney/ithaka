@@ -688,5 +688,192 @@
    }
   ],
   "repeated_by": []
+ },
+ {
+  "id": "ithaka-009",
+  "status": "broke",
+  "since": "2026-12-28",
+  "statement": "Exploring what you expect to use again beats exploring what teaches you most.",
+  "result": "It did not. In a workshop world with 200 fresh runs, an agent that forecast which tools it would need again solved 81.8% of the tasks of six to eight steps. An agent that simply followed what taught it most solved 81.7%. The gap, 0.1 ± 1.2 points, is a tie.",
+  "limits": "One toy world, written by us, and one simple forecast. Practice runs already pointed to this failure. With no early sight of future tasks, the forecast fell 14.7 ± 2.0 points behind, even with part of its budget set aside for learning. A perfect forecast would have won by 4.8 ± 1.1 points, so the test left room to win.",
+  "rival": "Counting how often each kind of tool appears in the plans at hand. That plain count beat the forecast by 2.1 ± 1.0 points.",
+  "falsified_if": "Already failed as tested. It comes back only if a forecast of reuse beats both learning alone and the plain count in a new world, with the pass mark written first.",
+  "checks": [
+   {
+    "says": "0.1 ± 1.2",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/interest-test/raw/scored.jsonl"
+    ],
+    "a": {
+     "where": {
+      "world": "main",
+      "agent": "reuse"
+     },
+     "fields": [
+      "score/est|6",
+      "score/est|7",
+      "score/est|8"
+     ]
+    },
+    "b": {
+     "where": {
+      "world": "main",
+      "agent": "lp"
+     },
+     "fields": [
+      "score/est|6",
+      "score/est|7",
+      "score/est|8"
+     ]
+    },
+    "better": "up",
+    "level": 99,
+    "times": 100,
+    "role": "main"
+   },
+   {
+    "says": "81.8%",
+    "calc": "mean",
+    "files": [
+     "claims/evidence/interest-test/raw/scored.jsonl"
+    ],
+    "a": {
+     "where": {
+      "world": "main",
+      "agent": "reuse"
+     },
+     "fields": [
+      "score/est|6",
+      "score/est|7",
+      "score/est|8"
+     ]
+    },
+    "times": 100
+   },
+   {
+    "says": "81.7%",
+    "calc": "mean",
+    "files": [
+     "claims/evidence/interest-test/raw/scored.jsonl"
+    ],
+    "a": {
+     "where": {
+      "world": "main",
+      "agent": "lp"
+     },
+     "fields": [
+      "score/est|6",
+      "score/est|7",
+      "score/est|8"
+     ]
+    },
+    "times": 100
+   },
+   {
+    "says": "14.7 ± 2.0",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/interest-test/raw/scored.jsonl"
+    ],
+    "a": {
+     "where": {
+      "world": "nowarning",
+      "agent": "reuse_free"
+     },
+     "fields": [
+      "score/est|6",
+      "score/est|7",
+      "score/est|8"
+     ]
+    },
+    "b": {
+     "where": {
+      "world": "nowarning",
+      "agent": "lp"
+     },
+     "fields": [
+      "score/est|6",
+      "score/est|7",
+      "score/est|8"
+     ]
+    },
+    "better": "up",
+    "level": 99,
+    "times": 100
+   },
+   {
+    "says": "4.8 ± 1.1",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/interest-test/raw/scored.jsonl"
+    ],
+    "a": {
+     "where": {
+      "world": "main",
+      "agent": "oracle"
+     },
+     "fields": [
+      "score/est|6",
+      "score/est|7",
+      "score/est|8"
+     ]
+    },
+    "b": {
+     "where": {
+      "world": "main",
+      "agent": "lp"
+     },
+     "fields": [
+      "score/est|6",
+      "score/est|7",
+      "score/est|8"
+     ]
+    },
+    "better": "up",
+    "level": 99,
+    "times": 100
+   },
+   {
+    "says": "2.1 ± 1.0",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/interest-test/raw/scored.jsonl"
+    ],
+    "a": {
+     "where": {
+      "world": "main",
+      "agent": "reuse"
+     },
+     "fields": [
+      "score/est|6",
+      "score/est|7",
+      "score/est|8"
+     ]
+    },
+    "b": {
+     "where": {
+      "world": "main",
+      "agent": "bcount"
+     },
+     "fields": [
+      "score/est|6",
+      "score/est|7",
+      "score/est|8"
+     ]
+    },
+    "better": "up",
+    "level": 99,
+    "times": 100,
+    "role": "main"
+   }
+  ],
+  "evidence": [
+   {
+    "file": "claims/evidence/interest-test/raw/scored.jsonl",
+    "sha256": "86278e2a4ccda50e836154bc5b08c7c562ebe2e46db709e23bf79493b8c29642"
+   }
+  ],
+  "repeated_by": []
  }
 ]
