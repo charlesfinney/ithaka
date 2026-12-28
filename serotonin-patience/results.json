@@ -1,0 +1,186 @@
+{
+ "jobs": 350,
+ "solved_of_24": [
+  131,
+  28,
+  21,
+  8,
+  9,
+  8,
+  8,
+  10,
+  10,
+  0,
+  3,
+  9,
+  3,
+  7,
+  9,
+  7,
+  5,
+  5,
+  7,
+  7,
+  8,
+  5,
+  9,
+  13,
+  20
+ ],
+ "levels": {
+  "fixed patience": {
+   "score": 93.3,
+   "steady": 92.72,
+   "shifting": 93.88,
+   "jobs_solved": 136.5
+  },
+  "fixed tries": {
+   "score": 90.98,
+   "steady": 90.13,
+   "shifting": 91.84,
+   "jobs_solved": 136.3
+  },
+  "cost rule": {
+   "score": 87.93,
+   "steady": 88.13,
+   "shifting": 87.72,
+   "jobs_solved": 128.9
+  },
+  "opening rule": {
+   "score": 96.43,
+   "steady": 95.4,
+   "shifting": 97.47,
+   "jobs_solved": 142.3
+  },
+  "average opening rule": {
+   "score": 97.81,
+   "steady": 97.6,
+   "shifting": 98.02,
+   "jobs_solved": 143.6
+  },
+  "bandit": {
+   "score": 88.69,
+   "steady": 88.81,
+   "shifting": 88.58,
+   "jobs_solved": 132.0
+  },
+  "SIGNAL": {
+   "score": 95.65,
+   "steady": 95.63,
+   "shifting": 95.66,
+   "jobs_solved": 140.5
+  },
+  "foresight": {
+   "score": 97.51,
+   "steady": 97.39,
+   "shifting": 97.63,
+   "jobs_solved": 143.2
+  },
+  "wrong moments": {
+   "score": 91.58,
+   "steady": 90.77,
+   "shifting": 92.39,
+   "jobs_solved": 134.0
+  },
+  "wrong moments of foresight": {
+   "score": 90.79,
+   "steady": 90.17,
+   "shifting": 91.4,
+   "jobs_solved": 134.0
+  }
+ },
+ "SIGNAL minus": {
+  "fixed patience": [
+   2.35,
+   -1.67,
+   6.12
+  ],
+  "fixed tries": [
+   4.66,
+   -0.4,
+   10.96
+  ],
+  "cost rule": [
+   7.72,
+   4.75,
+   12.38
+  ],
+  "opening rule": [
+   -0.79,
+   -4.9,
+   2.33
+  ],
+  "average opening rule": [
+   -2.16,
+   -5.8,
+   0.36
+  ],
+  "bandit": [
+   6.95,
+   2.59,
+   14.41
+  ],
+  "foresight": [
+   -1.87,
+   -4.31,
+   0.06
+  ],
+  "wrong moments": [
+   4.07,
+   0.85,
+   11.93
+  ],
+  "wrong moments of foresight": [
+   4.86,
+   0.6,
+   12.29
+  ]
+ },
+ "foresight minus": {
+  "fixed patience": [
+   4.21,
+   -0.17,
+   8.62
+  ],
+  "fixed tries": [
+   6.53,
+   1.0,
+   12.13
+  ],
+  "cost rule": [
+   9.59,
+   6.63,
+   14.94
+  ],
+  "opening rule": [
+   1.08,
+   -2.21,
+   3.77
+  ],
+  "average opening rule": [
+   -0.3,
+   -2.37,
+   1.32
+  ],
+  "bandit": [
+   8.82,
+   4.98,
+   15.39
+  ],
+  "SIGNAL": [
+   1.87,
+   -0.06,
+   4.31
+  ],
+  "wrong moments": [
+   5.93,
+   2.66,
+   14.48
+  ],
+  "wrong moments of foresight": [
+   6.73,
+   2.68,
+   14.62
+  ]
+ }
+}

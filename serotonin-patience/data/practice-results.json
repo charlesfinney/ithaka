@@ -1,0 +1,128 @@
+{
+ "jobs": 96,
+ "solved_of_24": [
+  30,
+  13,
+  4,
+  5,
+  3,
+  3,
+  2,
+  3,
+  0,
+  1,
+  0,
+  0,
+  4,
+  1,
+  0,
+  4,
+  1,
+  0,
+  1,
+  4,
+  3,
+  3,
+  5,
+  2,
+  4
+ ],
+ "levels": {
+  "fixed patience": {
+   "score": 91.5,
+   "steady": 90.78,
+   "shifting": 92.23,
+   "jobs_solved": 144.3
+  },
+  "fixed tries": {
+   "score": 89.99,
+   "steady": 88.98,
+   "shifting": 90.99,
+   "jobs_solved": 143.3
+  },
+  "cost rule": {
+   "score": 90.97,
+   "steady": 90.93,
+   "shifting": 91.02,
+   "jobs_solved": 138.0
+  },
+  "opening rule": {
+   "score": 95.92,
+   "steady": 95.07,
+   "shifting": 96.77,
+   "jobs_solved": 148.6
+  },
+  "average opening rule": {
+   "score": 97.67,
+   "steady": 97.02,
+   "shifting": 98.33,
+   "jobs_solved": 149.9
+  },
+  "bandit": {
+   "score": 89.48,
+   "steady": 89.21,
+   "shifting": 89.75,
+   "jobs_solved": 140.7
+  },
+  "SIGNAL": {
+   "score": 97.16,
+   "steady": 96.95,
+   "shifting": 97.36,
+   "jobs_solved": 148.9
+  },
+  "foresight": {
+   "score": 98.71,
+   "steady": 98.06,
+   "shifting": 99.36,
+   "jobs_solved": 151.0
+  },
+  "wrong moments": {
+   "score": 90.27,
+   "steady": 89.21,
+   "shifting": 91.33,
+   "jobs_solved": 142.7
+  }
+ },
+ "signal_minus": {
+  "fixed patience": [
+   5.65,
+   -0.22,
+   9.55
+  ],
+  "fixed tries": [
+   7.17,
+   0.52,
+   15.09
+  ],
+  "cost rule": [
+   6.18,
+   1.89,
+   10.99
+  ],
+  "opening rule": [
+   1.24,
+   -3.62,
+   5.44
+  ],
+  "average opening rule": [
+   -0.52,
+   -5.43,
+   2.41
+  ],
+  "bandit": [
+   7.68,
+   0.83,
+   15.31
+  ],
+  "foresight": [
+   -1.55,
+   -5.06,
+   0.76
+  ],
+  "wrong moments": [
+   6.89,
+   2.39,
+   12.02
+  ]
+ }
+}
