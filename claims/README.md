@@ -14,6 +14,8 @@
 
 Some pass marks demand a win against several rivals. If one of them holds out, the claim failed: that comparison is a main result, and the text reports the wins beside it.
 
+A claim may carry `rules`: the files that fixed its test before it ran. The gate refuses any later change to them.
+
 Large raw files may be compressed (`.jsonl.gz`). The hash then covers the compressed file.
 
 A result counts as repeated only when someone outside the project gets it: not Charles Finney, not Nathanael J. Bocker, not Claude. Their file goes into `evidence/` and their name into `repeated_by`.

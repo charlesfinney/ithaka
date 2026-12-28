@@ -165,6 +165,13 @@
   .signal p { color: var(--gray); margin: 0 0 16px; }
   .signal .status { margin: auto auto 0 0; }
   .s-now { background: var(--red); }
+  .results { list-style: none; margin: 20px 0 0; padding: 0; border-top: 1px solid var(--line); }
+  .results li { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 9fr); gap: 4px 32px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+  .results p { margin: 0; max-width: 72ch; color: var(--gray); }
+  .results b { display: block; font-size: 16px; line-height: 1.4; margin-bottom: 6px; }
+  .results .status { margin-left: 0; }
+  .s-held { background: var(--forest); }
+  @media (max-width: 700px) { .results li { grid-template-columns: minmax(0, 1fr); } }
   .plain { margin: 0; padding-left: 18px; }
   .plain li { margin-bottom: 8px; }
   .more { margin-top: 20px; }
@@ -191,12 +198,15 @@
 <div class="sheet">
 <div class="lockup"><svg class="seal" viewBox="38 38 206 206" role="img" aria-label="Siegel von Orbis Tertius"><g transform="translate(40.67 41.12)" fill="none" stroke="#232159"><circle cx="100" cy="100" r="93.37" stroke-width="5.5"/><circle cx="100" cy="100" r="86.27" stroke-width="3.37"/><ellipse cx="100" cy="64.3" rx="38.61" ry="37.24" stroke-width="5.94"/><ellipse cx="131.05" cy="115.96" rx="38.14" ry="38.92" stroke-width="5.94" transform="rotate(50.17 131.05 115.96)"/><ellipse cx="68.95" cy="115.96" rx="38.14" ry="38.92" stroke-width="5.94" transform="rotate(-50.17 68.95 115.96)"/><circle cx="100" cy="65.36" r="12.36" stroke-width="6.35"/><circle cx="131.04" cy="115.77" r="12.36" stroke-width="6.35"/><circle cx="68.96" cy="115.77" r="12.36" stroke-width="6.35"/></g></svg><div><b>Orbis Tertius Neolab</b><em lang="en"><a href="https://en.wikipedia.org/wiki/Tl%C3%B6n,_Uqbar,_Orbis_Tertius" target="_blank" rel="noopener" title="About the Borges story behind the name: Tlön, Uqbar, Orbis Tertius">everything real was made up first</a></em></div><div class="lang" role="group" aria-label="Sprache"><a href="../" hreflang="en" lang="en" title="English" aria-label="English"><img src="../img/flag-en.svg" width="21" height="14" alt="">EN</a><span aria-current="true"><img src="../img/flag-de.svg" width="21" height="14" alt=""><abbr title="Deutsch">DE</abbr></span><a href="../uk/" hreflang="uk" lang="uk" title="Українська" aria-label="Українська"><img src="../img/flag-uk.svg" width="21" height="14" alt="">УКР</a></div></div>
 <nav aria-label="Auf dieser Seite">
+  <a href="#latest">Neueste Ergebnisse</a>
   <a href="#inspiration">Die Idee</a>
   <a href="#how">Vier Signale</a>
   <a href="#test">Der erste Test</a>
   <a href="../dopamine-hacking/de/">Demo: Dopamine Hacking</a>
   <a href="../claims/" hreflang="en">Was wir wissen, was scheiterte (Englisch)</a>
   <a href="#log">Protokoll</a>
+  <a href="../salt/" hreflang="en">Essay und Gedicht (Englisch)</a>
+  <a href="https://charlesfinney.github.io/old-saws-new-proofs/" hreflang="en">Old Saws, New Proofs</a>
   <a href="https://github.com/charlesfinney/ithaka">GitHub</a>
 </nav>
 <section class="latent" aria-label="Eine Karte aus 207 Ideen" data-words='{"stray": "Streifzug", "of": "von", "right": "von 1.000 richtig", "home": "kam heim, 1.000 von 1.000 richtig", "pause": "Pause", "play": "Abspielen", "regions": {"sandpiles": "Sandhaufen", "gears": "Zahnräder", "locks": "Schlösser", "odometers": "Kilometerzähler", "neurons": "Neuronen", "ciphers": "Chiffren", "rings": "Ringe", "feedback": "Rückkopplung"}}'>
@@ -213,10 +223,11 @@
       <p class="eyebrow">Offene Forschung // Ithaka Diffusivity</p>
       <h1>Wir geben der KI die Chemie eines Geistes.</h1>
       <p class="sub">Dopamin zum Lernen. Ein Alarm, um Neues zu versuchen. Serotonin für Geduld. Stress, um rechtzeitig aufzuhören.</p>
-      <aside class="tldr" aria-label="Zusammenfassung"><p class="kicker">Kurz gesagt</p><p>Heutige KI wartet auf eine Eingabe. Ithaka ist darauf angelegt, wissen zu wollen. Wir nehmen vier Signale aus dem Gehirn und geben jedem eine Aufgabe in einem Sprachmodell: wie stark es lernt, wie mutig es probiert, wie lange es dranbleibt und wann es aufhört zu lernen, um sein Wissen zu schützen.</p><p>Das Ziel ist eine Maschine, die weiter entdeckt, lange nachdem wir aufgehört haben, ihr zu sagen, wo sie suchen soll. Das ist Mathematik, keine Biologie.</p><p><strong>Wo wir stehen:</strong> In Spielzeugwelten und einem kleinen Live-Lauf schlug keines unserer Signale seinen besten einfachen Rivalen. Diese Tests änderten nie, wie ein Sprachmodell lernt oder seine Wörter wählt. Die neuen tun es. Der Alarm macht den Anfang. Er hat noch kein Ergebnis, und wenn er scheitert, verlassen alle vier Signale Ithaka.</p></aside>
+      <aside class="tldr" aria-label="Zusammenfassung"><p class="kicker">Kurz gesagt</p><p>Heutige KI wartet auf eine Eingabe. Ithaka ist darauf angelegt, wissen zu wollen. Wir nehmen vier Signale aus dem Gehirn und geben jedem eine Aufgabe in einem Sprachmodell: wie stark es lernt, wie mutig es probiert, wie lange es dranbleibt und wann es aufhört zu lernen, um sein Wissen zu schützen.</p><p>Das Ziel ist eine Maschine, die weiter entdeckt, lange nachdem wir aufgehört haben, ihr zu sagen, wo sie suchen soll. Das ist Mathematik, keine Biologie.</p><p><strong>Wo wir stehen:</strong> In Spielzeugwelten und einem kleinen Live-Lauf schlug keines unserer Signale seinen besten einfachen Rivalen. Die neuen Tests nutzen echte Sprachmodelle. Serotonin hat als erstes Signal ein Ergebnis und verfehlte sein Ziel. Der Alarm hat noch kein Ergebnis, und wenn er scheitert, verlassen alle vier Signale Ithaka.</p></aside>
       <div class="epigraph">
         <q>Bete, dass der Weg lang werde.</q>
         <small>Konstantinos Kavafis, „Ithaka“ (1911), nach Charles Finneys englischer Fassung: <span lang="en">“Pray that the road runs long.”</span></small>
+        <small><a href="../salt/" hreflang="en">Essay und Gedicht (Englisch)</a></small>
       </div>
       <p class="byline"><strong>Charles Finney</strong> und <strong>Nathanael J. Bocker</strong> (<a href="https://x.com/TheRevEngineer1">@TheRevEngineer1</a>)</p>
       <div class="btns">
@@ -244,6 +255,25 @@
 
 <main>
 
+<section id="latest">
+  <div class="wrap">
+    <div class="narrow">
+      <p class="kicker">Neueste Ergebnisse</p>
+      <h2>Was läuft und was entschieden ist.</h2>
+      <p>Stand: 28. Dezember 2026. Hier kommt jedes Ergebnis dazu, auch die Fehlschläge. Übungszahlen zeigen, wohin ein Test steuert. Sie sind keine Ergebnisse.</p>
+    </div>
+    <ul class="results">
+      <li><div class="res-head"><b>Der Alarm (Noradrenalin)</b><span class="status s-now">REGELN ÖFFENTLICH, NOCH NICHT GELAUFEN</span></div><p>Hilft er einem kleinen Modell, ein kaputtes Werkzeug loszulassen? Die Regeln waren vor dem gewerteten Lauf öffentlich. Die Grenze: Wir haben ein Modell gewählt, das an einem kaputten Werkzeug festhält (Qwen3, 1,7 Milliarden Gewichte). In der Übung suchte ein größeres von selbst gut und ließ keinen Raum zum Gewinnen. <a href="../claims/#ithaka-014" hreflang="en">Regeln und Bestehensmarken (Englisch)</a></p></li>
+      <li><div class="res-head"><b>Dopamin</b><span class="status s-part">GEWERTETER LAUF LÄUFT</span></div><p>Hilft Lernen aus Überraschung einem Modell, nach der Veröffentlichung besser zu werden? In der Übung lag Dopamin mit Wiederholung alter Fälle bei 88&nbsp;% der erfundenen Patienten richtig, der beste Rivale bei 81&nbsp;%. Bei Banknachrichten kam Dopamin allein nur auf einen Gleichstand mit einfacher Belohnung. <a href="https://github.com/charlesfinney/ithaka/pull/35" hreflang="en">Regeln und Code (Englisch)</a></p></li>
+      <li><div class="res-head"><b>Serotonin</b><span class="status s-open">ZIEL VERFEHLT</span></div><p>Löst Geduld, die sich selbst einstellt, mit gleich vielen Tokens mehr Programmieraufgaben? Das ist nicht gezeigt. Sie lag 2,4 Punkte vor der besten festen Geduld, aber das 99-%-Intervall enthält die Null [-1,7; 6,1]. Eine zweite Fassung lag 4,2 Punkte vorn und verfehlte das Ziel ebenfalls [-0,2; 8,6]. Der Zeitpunkt war wichtig: Dieselbe Geduld zu falschen Momenten war 4,1 Punkte schlechter [0,9; 11,9]. Der Haken: Eine einzeilige Regel schnitt am besten ab. Die Versuche des Modells waren echt, die Arbeitsumgebungen simuliert. <a href="https://github.com/charlesfinney/ithaka/blob/main/serotonin-patience/RESULTS.md" hreflang="en">Ergebnis und Rohdaten (Englisch)</a></p></li>
+      <li><div class="res-head"><b>Späte Wahrheit</b><span class="status s-held">BESTANDEN, MIT HAKEN</span></div><p>Ein Modell merkt sich seine eigenen Vermutungen, und die Welt bestätigt oder löscht sie später. Das war 3,4 Punkte besser [1,6; 5,2], als auf bestätigte Fälle zu warten, und 4,0 [2,9; 5,2] besser, als dem eigenen Urteil zu trauen. Der Haken: Im letzten Viertel kehrte sich der Vorsprung vor dem Warten um. Ein kleines Modell, 1.764 erfundene Patienten. <a href="https://github.com/charlesfinney/ithaka/tree/main/language-model/late-truth" hreflang="en">Dateien und Rohdaten (Englisch)</a></p></li>
+      <li><div class="res-head"><b>Vertrauensbilanz</b><span class="status s-open">DURCHGEFALLEN</span></div><p>Verrät eine Bilanz früherer Ergebnisse je Fachgebiet, wann man einem Modell trauen kann? Nein: Sie war 1,6 Punkte schlechter, als das Modell zweimal zu fragen. Zweimal fragen schlug den Zufall um 7,8 Punkte. Selbst wenn beide Antworten mit voller Stärke übereinstimmten, waren 17&nbsp;% falsch. <a href="https://github.com/charlesfinney/ithaka/tree/main/language-model/trust-probe" hreflang="en">Dateien und Ergebnisse (Englisch)</a></p></li>
+      <li><div class="res-head"><b>Neun weitere Mechanismen des Gehirns</b><span class="status s-held">EINER VON NEUN HIELT</span></div><p>Wir nahmen neun Mechanismen aus einem Lehrbuch der Neurobiologie und änderten für jeden eine Sache am Lerner. Acht sind durchgefallen. Einer hielt auch mit frischen Daten, die laterale Hemmung: Erweist sich eine Antwort als richtig, werden ihre Konkurrenten gedämpft. Sie schlug den einfachen Dopamin-Lerner um 3,2 Punkte [2,6; 3,8] bei erfundenen Patienten und um 2,6 [2,2; 3,0] bei Banknachrichten. Der Haken: Übliches Training macht das bereits, und bei den Patienten reichte es gegen den stärksten Rivalen, das Standardverfahren LinUCB, nur zu einem Gleichstand. Der Vergleich mit LinUCB bei den Banknachrichten ist noch nicht fertig. <a href="https://github.com/charlesfinney/ithaka/tree/main/language-model/mechanism-hunt" hreflang="en">Dateien und Rohdaten (Englisch)</a></p></li>
+      <li><div class="res-head"><b>Stress und Schlaf</b><span class="status s-open">PAUSIERT</span></div><p>Noch kein Ergebnis. Wir haben beide pausiert, um uns auf den Alarm zu konzentrieren.</p></li>
+    </ul>
+  </div>
+</section>
+
 <section id="inspiration">
   <div class="wrap narrow">
     <p class="kicker">Die Idee</p>
@@ -267,7 +297,7 @@
     <div class="signals">
       <div class="signal"><span class="lvl">Dopamin</span><b>Lernen</b><p>„Damit habe ich nicht gerechnet.“ Je größer die Überraschung, desto stärker verändert die Lektion das Modell.</p><span class="status s-open">NOCH NICHT GEWERTET</span></div>
       <div class="signal first"><span class="lvl">Der Alarm</span><b>Neues versuchen</b><p>„Das hat doch immer funktioniert.“ Sinkt der Erfolg unter das Übliche, wird das Modell mutiger und versucht etwas anderes.</p><span class="status s-now">ZUERST IM TEST</span></div>
-      <div class="signal"><span class="lvl">Serotonin</span><b>Warten</b><p>„Das kann sich noch lohnen.“ Es bestimmt, wie lange das Modell an einer schweren Aufgabe bleibt, bevor es weiterzieht.</p><span class="status s-open">NOCH NICHT GEWERTET</span></div>
+      <div class="signal"><span class="lvl">Serotonin</span><b>Warten</b><p>„Das kann sich noch lohnen.“ Es bestimmt, wie lange das Modell an einer schweren Aufgabe bleibt, bevor es weiterzieht.</p><span class="status s-open">ZIEL VERFEHLT</span></div>
       <div class="signal"><span class="lvl">Stress</span><b>Schützen</b><p>„Hier lerne ich nichts.“ Bleiben die Fehler hoch und hilft Üben nicht, stoppt das Lernen, und altes Wissen bleibt sicher.</p><span class="status s-open">NOCH NICHT GEWERTET</span></div>
     </div>
     <div class="narrow">
@@ -284,15 +314,15 @@
     <div class="narrow">
       <p class="kicker">Der erste Test</p>
       <h2>Das Werkzeug geht kaputt. Merkt es das Modell?</h2>
-      <p>Ein kleines Sprachmodell kann zwischen fünf Werkzeugen wählen. Eines davon funktioniert am besten. Dann ändert sich das ohne Vorwarnung, und ein anderes Werkzeug wird das gute. Das Modell sieht nur ein Protokoll seiner letzten Aufrufe.</p>
-      <p>Der Alarm vergleicht, wie oft das Modell zuletzt Erfolg hatte und wie oft es sonst Erfolg hat. Fällt die erste Zahl unter die zweite, erhöht der Alarm die Temperatur des Modells. Diese Einstellung bestimmt, wie mutig es wählt.</p>
+      <p>Ein kleines Sprachmodell kann zwischen vier Werkzeugen wählen. Eines davon funktioniert am besten. Dann ändert sich das ohne Vorwarnung, und ein anderes Werkzeug wird das gute. Das Modell sieht nur ein Protokoll seiner letzten Aufrufe.</p>
+      <p>Der Alarm steigt, wenn das Modell an Aufgaben zu scheitern beginnt, die ihm sonst gelingen. Dann erhöht er die Temperatur des Modells. Diese Einstellung bestimmt, wie mutig es wählt. Die Formel steht in den <a href="../claims/#ithaka-014" hreflang="en">öffentlichen Regeln (Englisch)</a>.</p>
     </div>
     <div class="cards" style="margin-bottom:16px">
       <div class="card"><span class="tag">Sieg 1</span><h3>Schneller erholen</h3><p>Nach dem Bruch braucht das Modell weniger Aufrufe, um wieder auf die Beine zu kommen, als mit der besten festen Temperatur.</p></div>
       <div class="card"><span class="tag">Sieg 2</span><h3>Mehr Erfolg fürs Geld</h3><p>Das Modell hat für das, was es verbraucht, öfter Erfolg als mit der besten festen Temperatur.</p></div>
     </div>
     <div class="score"><b>Der Alarm muss beides gewinnen.</b> Verfehlt er eines, verlassen alle vier Signale Ithaka, auch Dopamin. Nur der Prüfstand bleibt.</div>
-    <p class="scope">Der Rivale wird vorher eingestellt und bekommt gleich viel Rechenleistung und dieselben Zufallsstarts. Die genauen Regeln stehen vor dem gewerteten Lauf auf der <a href="../claims/" hreflang="en">Seite mit unseren Behauptungen (Englisch)</a>. Ein Ergebnis gibt es noch nicht.</p>
+    <p class="scope">Der Test gilt nur für ein kleines Modell, das an einem kaputten Werkzeug festhält. Ein Sieg würde nicht zeigen, dass größere Modelle das Signal brauchen. Der Rivale wird vorher eingestellt und bekommt gleich viel Rechenleistung und dasselbe Glück. Das Signal muss auch die feste Temperatur schlagen, die sich im gewerteten Lauf als beste erweist. Ein Gleichstand zählt als verfehlt. Die genauen Regeln stehen auf der <a href="../claims/#ithaka-014" hreflang="en">Seite mit unseren Behauptungen (Englisch)</a>. Ein Ergebnis gibt es noch nicht.</p>
   </div>
 </section>
 
@@ -363,7 +393,7 @@
     <ol class="road">
       <li class="done"><span class="when">Erledigt</span><b>Sechs Tests in Spielzeugwelten</b><p>Drei Behauptungen hielten stand. Zehn scheiterten, verloren gegen eine einfachere Regel oder brachten nichts.</p></li>
       <li class="now"><span class="when">Jetzt</span><b>Der Alarm, allein</b><p>Ein kleines Sprachmodell, ein kaputtes Werkzeug, zwei nötige Siege.</p></li>
-      <li><span class="when">Daneben</span><b>Dopamin, Serotonin, Stress und Schlaf</b><p>Wir proben jedes an kleinen, kostenlosen Modellen. Keines hat ein gewertetes Ergebnis. Schlaf heißt: alte Lektionen wiederholen. Ein Gewinner muss mit frischen Daten noch einmal gewinnen, bevor er zählt.</p></li>
+      <li><span class="when">Daneben</span><b>Dopamin, Serotonin, Stress und Schlaf</b><p>Serotonin hat sein Ziel verfehlt. Dopamin ist im gewerteten Lauf, an einem kleinen, kostenlosen Modell. Stress und Schlaf (alte Lektionen wiederholen) sind pausiert. Ein Gewinner muss mit frischen Daten noch einmal gewinnen, bevor er zählt.</p></li>
       <li><span class="when">Wenn der Alarm besteht</span><b>Alle Signale zusammen</b><p>Im Gehirn wirken sie aufeinander. Auch für diesen Test veröffentlichen wir die Bestehensregeln, bevor er läuft.</p></li>
     </ol>
   </div>
@@ -389,6 +419,10 @@
         <tr><td>28.12.2026</td><td>Sechster Test, Bestehensregeln vorher festgelegt, 2.000 neue Welten, denen die neuen Aufgaben nie ausgehen. Streunen nach Lernfortschritt ist gescheitert. Es verlor gegen zufälliges Streunen unter jüngst gebrauchten Fertigkeiten um 1,0 ± 0,3 Punkte und gegen Vorausplanen um 3,4 ± 0,4. Auch die erste Fassung der selbstregelnden Signale (Dopamin, Stress, Noradrenalin, Serotonin) ist gescheitert: nicht besser als feste Einstellungen. Kein Test nutzte ein Sprachmodell, diese Frage bleibt also offen. <a href="https://github.com/charlesfinney/ithaka/tree/main/claims/evidence/open-ended-test">Rohdaten und Code</a>.</td></tr>
         <tr><td>28.12.2026</td><td>Das Zertifikat hat den Entwurf verlassen, und mit ihm die drei Vertrauensstufen. Jedes Werkzeug trägt jetzt eine einfache Versuchsbilanz: wie es gebaut wurde, wie oft es versucht wurde und wie oft es funktionierte. Die Zwischenprüfung in Monat 3 verlangt nun getestete statt zertifizierte Werkzeuge.</td></tr>
         <tr><td>28.12.2026</td><td>Neuer Ansatz. Die Signale wirken jetzt in Sprachmodellen, jedes mit einer Aufgabe. Noradrenalin kommt auf dieser Seite als „der Alarm“ dazu. Dopamin belohnte bisher das Lernen; jetzt bestimmt es, wie stark eine Lektion das Modell verändert. Scheitert der Alarm in seinem ersten Test, verlassen alle vier Signale Ithaka. Die Labyrinthe, die drei Hypothesen und der Plan für die 100-Dollar-Woche stehen jetzt unverändert unter <a href="../first-design/de/">Der erste Entwurf</a>.</td></tr>
+        <tr><td>28.12.2026</td><td>Zwei Ergebnisse mit Sprachmodellen. Späte Wahrheit hat bestanden: Wenn die Welt die Vermutungen eines Modells bestätigt oder löscht, ist das 3,4 Punkte besser als Warten [1,6; 5,2], doch im letzten Viertel kehrte sich der Vorsprung um. Eine Vertrauensbilanz je Fachgebiet ist durchgefallen: 1,6 Punkte schlechter, als das Modell zweimal zu fragen. Regeln vorher festgelegt, aber nicht vorab veröffentlicht. <a href="https://github.com/charlesfinney/ithaka/tree/main/language-model/late-truth" hreflang="en">Späte Wahrheit</a>, <a href="https://github.com/charlesfinney/ithaka/tree/main/language-model/trust-probe" hreflang="en">Vertrauensbilanz</a>.</td></tr>
+        <tr><td>28.12.2026</td><td>Neun weitere Mechanismen des Gehirns. Wir nahmen neun Mechanismen aus einem Lehrbuch der Neurobiologie und änderten für jeden eine Sache am Lerner. Acht sind durchgefallen. Einer hielt auch mit frischen Daten, die laterale Hemmung: Erweist sich eine Antwort als richtig, werden ihre Konkurrenten gedämpft. Sie schlug den einfachen Dopamin-Lerner um 3,2 Punkte [2,6; 3,8] bei erfundenen Patienten und um 2,6 [2,2; 3,0] bei Banknachrichten. Der Haken: Übliches Training macht das bereits, und bei den Patienten reichte es gegen den stärksten Rivalen, das Standardverfahren LinUCB, nur zu einem Gleichstand. Der Vergleich mit LinUCB bei den Banknachrichten ist noch nicht fertig. <a href="https://github.com/charlesfinney/ithaka/tree/main/language-model/mechanism-hunt" hreflang="en">Dateien und Rohdaten (Englisch)</a>.</td></tr>
+        <tr><td>28.12.2026</td><td>Die Regeln für den Test des Alarms sind öffentlich, vor dem gewerteten Lauf. Zwei frühere Entwürfe haben wir in der Übung verworfen, weil sie keinen Raum zum Gewinnen ließen. Der Test gilt jetzt nur für ein kleines Modell, das an einem kaputten Werkzeug festhält. <a href="../claims/#ithaka-014" hreflang="en">Regeln und Bestehensmarken (Englisch)</a>.</td></tr>
+        <tr><td>28.12.2026</td><td>Serotonin. Löst Geduld, die sich selbst einstellt, mit gleich vielen Tokens mehr Programmieraufgaben? Das ist nicht gezeigt. Sie lag 2,4 Punkte vor der besten festen Geduld, aber das 99-%-Intervall enthält die Null [-1,7; 6,1]. Eine zweite Fassung lag 4,2 Punkte vorn und verfehlte das Ziel ebenfalls [-0,2; 8,6]. Der Zeitpunkt war wichtig: Dieselbe Geduld zu falschen Momenten war 4,1 Punkte schlechter [0,9; 11,9]. Der Haken: Eine einzeilige Regel schnitt am besten ab. Die Versuche des Modells waren echt, die Arbeitsumgebungen simuliert. <a href="https://github.com/charlesfinney/ithaka/blob/main/serotonin-patience/RESULTS.md" hreflang="en">Ergebnis und Rohdaten (Englisch)</a>.</td></tr>
       </tbody>
     </table>
   </div>
@@ -400,6 +434,7 @@
   <div class="wrap">
     <span>Ithaka · Charles Finney &amp; Nathanael J. Bocker · Orbis Tertius Neolab</span>
     <span>Frag die Agentin Amelia Peel (KI, spricht Englisch, Anrufe werden aufgezeichnet), US-Nummer: <a href="tel:+13322493276">+1 (332) 249-3276</a></span>
+    <span>Schwesterprojekt: <a href="https://charlesfinney.github.io/old-saws-new-proofs/" hreflang="en">Old Saws, New Proofs</a></span>
     <span><a href="https://github.com/charlesfinney/ithaka">GitHub</a> · <a href="../legal.html" hreflang="en">Impressum &amp; Datenschutz (Englisch)</a></span>
   </div>
 </footer>

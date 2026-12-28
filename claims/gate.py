@@ -16,6 +16,7 @@ STATUSES = ("held", "beaten", "no-gain", "broke", "open")
 INSIDERS = {"charles finney", "nathanael j. bocker", "nathanael bocker", "claude"}
 TEXT = ("statement", "result", "limits", "rival", "falsified_if")
 KEYS = {"id", "status", "since", *TEXT, "checks", "evidence", "repeated_by"}
+OPTIONAL = {"rules"}                    # files that fixed the test before it ran
 NUMBER = re.compile(r"\d[\d,]*(?:\.\d+)?")
 # These must be backed by a check: ranges, percentages and counts such as "1 of 6".
 CLAIMED = re.compile(r"\d[\d,]*(?:\.\d+)? ± \d+(?:\.\d+)?|\d[\d,]*(?:\.\d+)?%|\d[\d,]* of \d[\d,]*")
@@ -135,8 +136,8 @@ def matches(says, values):
 
 def check_claim(c, report):
     err = lambda m: report.append(f"{c.get('id', '?')}: {m}")
-    if c.keys() != KEYS:
-        return err(f"wrong fields: missing {sorted(KEYS - c.keys())}, unknown {sorted(c.keys() - KEYS)}")
+    if c.keys() - OPTIONAL != KEYS:
+        return err(f"wrong fields: missing {sorted(KEYS - c.keys())}, unknown {sorted(c.keys() - KEYS - OPTIONAL)}")
     if not re.fullmatch(r"ithaka-\d{3}", c["id"]):
         err("the id must look like ithaka-001")
     if c["status"] not in STATUSES:
@@ -159,6 +160,15 @@ def check_claim(c, report):
             err(f"the same evidence is listed twice: {p}")
         listed[p] = e
         hashes.add(e["sha256"])
+
+    for e in c.get("rules", []):
+        p = e["file"]
+        if not p.startswith(EVIDENCE_ROOTS) or ".." in p:
+            err(f"rules outside the evidence folders: {p}")
+        elif not (ROOT / p).is_file():
+            err(f"rules file missing: {p}")
+        elif sha(ROOT / p) != e["sha256"]:
+            err(f"rules changed after they were published: {p}")
 
     results, used = [], set()
     for k in c["checks"]:

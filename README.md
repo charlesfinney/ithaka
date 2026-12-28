@@ -7,7 +7,21 @@
 **We are giving AI the chemistry of a mind: dopamine to learn, an alarm to try something new, serotonin for patience, stress to know when to stop. It's math, not biology.**  
 Charles Finney and Nathanael J. Bocker ([@TheRevEngineer1](https://x.com/TheRevEngineer1)), co-authors.
 
-Site: https://charlesfinney.github.io/ithaka/ · Ask agent Amelia Peel (AI, calls recorded): call +1 (332) 249-3276
+Site: https://charlesfinney.github.io/ithaka/ · Sister project: [Old Saws, New Proofs](https://charlesfinney.github.io/old-saws-new-proofs/) · Ask agent Amelia Peel (AI, calls recorded): call +1 (332) 249-3276
+
+## Latest results
+
+Updated 28 December 2026. We add every result here, failures too. Practice numbers show where a test is heading. They are not results.
+
+| Test | Status | What we see |
+|---|---|---|
+| **The alarm (noradrenaline)** | Rules public, not run yet | Does it help a small model let go of a broken tool? The rules were public before the scored run. The limit: we chose a model that clings to a broken tool (Qwen3, 1.7 billion weights). In practice, a larger one searched well by itself and left no room to win. [Rules and pass marks](https://charlesfinney.github.io/ithaka/claims/#ithaka-014) |
+| **Dopamine** | Scored run under way | Does learning from surprise help a model improve after release? In practice, dopamine with replay of old cases got 88% of made-up patients right, the best rival 81%. On bank messages, dopamine alone only tied with plain reward. [Rules and code](https://github.com/charlesfinney/ithaka/pull/35) |
+| **Serotonin** | Missed its mark | Does patience that sets itself solve more coding jobs with the same number of tokens? Not shown. It led the best fixed patience by 2.4 points, but the 99% interval includes zero [-1.7, 6.1]. A second version led by 4.2 and also missed [-0.2, 8.6]. Timing did matter: the same patience at the wrong moments did 4.1 points worse [0.9, 11.9]. The catch: a one-line rule scored highest. The model's tries were real, the workplaces simulated. [Result and raw data](serotonin-patience/RESULTS.md) |
+| **Late truth** | Passed, with a catch | A model stores its own guesses, and the world later confirms or deletes them. That beat waiting for confirmed cases by 3.4 points [1.6, 5.2] and trusting its own judgement by 4.0 [2.9, 5.2]. The catch: the lead over waiting reversed in the last quarter. One small model, 1,764 made-up patients. [Files and raw data](language-model/late-truth) |
+| **Trust record** | Failed | Does a record of past results in each field tell you when to trust a model? No: it did 1.6 points worse than asking the model twice. Asking twice beat chance by 7.8 points. Even when both answers agreed at full strength, 17% were wrong. [Files and results](language-model/trust-probe) |
+| **Nine more brain mechanisms** | One of nine held | We took nine mechanisms from a neurobiology textbook and gave each one change in the learner. Eight failed. One held on fresh data, lateral inhibition: when an answer proves right, its competitors get pushed down. It beat the plain dopamine learner by 3.2 points [2.6, 3.8] on made-up patients and 2.6 [2.2, 3.0] on bank messages. The catch: standard training already does this, and on patients it only tied with the strongest rival, a standard method called LinUCB. The bank comparison with LinUCB is unfinished. [Files and raw data](language-model/mechanism-hunt) |
+| **Stress and sleep** | Paused | No result yet. We paused both to put our effort into the alarm. |
 
 ## The idea
 
@@ -17,29 +31,31 @@ Today's AI waits for a prompt. Ithaka is built to want to know. We take four sig
 |---|---|---|---|
 | **Dopamine** | Learn | The bigger the surprise, the more strongly a lesson changes the model | Not scored yet |
 | **The alarm** (noradrenaline) | Try something new | When success drops below its usual level, the model gets bolder | Tested first |
-| **Serotonin** | Wait | Sets how long the model keeps at a hard job before it moves on | Not scored yet |
+| **Serotonin** | Wait | Sets how long the model keeps at a hard job before it moves on | Missed its mark |
 | **Stress** (cortisol) | Protect | When errors stay high and practice doesn't help, learning stops and old knowledge stays safe | Not scored yet |
 
 **Where this is going:** one hundred days alone in a world it has never seen. It comes home with tools it invented, and they solve problems twice as deep as any we showed it. That is the goal, not a result.
 
-**Where we stand:** in toy worlds and one small live run, no signal of ours beat its best simple rival. Those tests never changed how a language model learns or picks its words. The new ones do. None has a scored result yet.
+**Where we stand:** in toy worlds and one small live run, no signal of ours beat its best simple rival. The new tests use real language models. Serotonin is the first signal with a result, and it missed its mark.
 
 **What is not new.** Kenji Doya [proposed in 2002](https://doi.org/10.1016/S0893-6080(02)00044-8) that each of these brain chemicals sets one dial of a learning system. The stress brake is our own addition. Others already [let a model set its own temperature](https://arxiv.org/abs/2602.13035). We test whether four simple signals can beat simple rules. They are analogies, not claims about how the brain works, and we have not searched the whole field.
 
 Charles had been working on the dopamine and stress idea in a private notebook for almost a year. In December 2026, [a video by "16 times the detail"](https://www.youtube.com/watch?v=bHYUdRmY5xk) laid out a closely related idea in public, and it prompted him to publish this work. We are glad to credit it.
 
+How we came to this, as a conversation and an unfinished poem: [At Sardanapalus's Table](https://charlesfinney.github.io/ithaka/salt/).
+
 ## The first test: a tool breaks
 
-A small language model can choose between five tools. One of them works best. Then, without notice, that changes, and another tool becomes the good one. All the model sees is a log of its last calls.
+A small language model can choose between four tools. One of them works best. Then, without notice, that changes, and another tool becomes the good one. All the model sees is a log of its last calls.
 
-The alarm compares how often the model succeeds lately with how often it usually does. When the first number falls below the second, the alarm raises the model's temperature, the setting that decides how boldly it chooses. It has to beat the best fixed temperature twice:
+The alarm rises when the model starts to fail at work it usually does well. It then raises the model's temperature, the setting that decides how boldly it chooses. The formula is in the [public rules](https://charlesfinney.github.io/ithaka/claims/#ithaka-014). It has to beat the best fixed temperature twice:
 
 1. **Recover faster.** After the break, the model needs fewer calls to get back on its feet.
 2. **Succeed for less.** The model succeeds more often for what it spends.
 
-**If it misses one, all four signals leave Ithaka, dopamine included. Only the test harness stays.** The rival is tuned beforehand and gets the same compute and the same random seeds. The exact rules go on the [claims page](https://charlesfinney.github.io/ithaka/claims/) before the scored run.
+**If it misses one, all four signals leave Ithaka, dopamine included. Only the test harness stays.** The test covers only a small model that clings to a broken tool. A pass would not show that larger models need the signal. The rival is tuned beforehand and gets the same compute and the same luck, and the signal must also beat the fixed temperature that turns out best in the scored run. A tie counts as a miss. The exact rules are on the [claims page](https://charlesfinney.github.io/ithaka/claims/#ithaka-014).
 
-Alongside, we try out dopamine, serotonin, stress and sleep (replaying old lessons), each alone, on small, free models. A winner has to win again on fresh data before it counts. If the alarm passes, all signals get a test together.
+Serotonin missed its mark. Dopamine is in its scored run, on a small, free model. Stress and sleep (replaying old lessons) are paused. A winner has to win again on fresh data before it counts. If the alarm passes, all signals get a test together.
 
 ## What we know from the first design
 
@@ -72,6 +88,10 @@ We still build on five ideas: reward learning, not surprise (Schmidhuber); stepp
 | 2026-12-28 | Sixth test, pass marks written first, 2,000 new worlds that never run out of new tasks. Straying by learning progress failed. It lost to random straying among recent skills by 1.0 ± 0.3 points and to planning ahead by 3.4 ± 0.4. The first set of self-tuning signals (dopamine, stress, noradrenaline, serotonin) failed too: no better than fixed settings. Neither test used a language model, so that question stays open. Raw data and code: [claims/evidence/open-ended-test](claims/evidence/open-ended-test). |
 | 2026-12-28 | The certificate has left the design, and with it the three trust tiers. Every tool now carries a plain trial record: how it was built, how often it was tried and how often it worked. The month-3 exam now asks for tested tools instead of certified ones. |
 | 2026-12-28 | New approach. The signals now work inside language models, one job each. Noradrenaline joins them here as "the alarm". Dopamine used to reward learning; now it sets how strongly a lesson changes the model. If the alarm fails its first test, all four signals leave Ithaka. The mazes, the three hypotheses and the plan for the $100 week moved to [the first design](first-design/README.md), unchanged. |
+| 2026-12-28 | Two results from language models. Late truth passed: letting the world confirm or delete a model's own guesses beat waiting by 3.4 points [1.6, 5.2], but the lead reversed in the last quarter. A trust record for each field failed: it did 1.6 points worse than asking the model twice. Rules written first, not published first. [Late truth](language-model/late-truth), [trust record](language-model/trust-probe). |
+| 2026-12-28 | Nine more brain mechanisms. We took nine mechanisms from a neurobiology textbook and gave each one change in the learner. Eight failed. One held on fresh data, lateral inhibition: when an answer proves right, its competitors get pushed down. It beat the plain dopamine learner by 3.2 points [2.6, 3.8] on made-up patients and 2.6 [2.2, 3.0] on bank messages. The catch: standard training already does this, and on patients it only tied with the strongest rival, a standard method called LinUCB. The bank comparison with LinUCB is unfinished. [Files and raw data](language-model/mechanism-hunt). |
+| 2026-12-28 | The rules of the alarm's test are public, before the scored run. Two earlier designs were dropped in practice, because they left no room to win. The test now covers only a small model that clings to a broken tool. [Rules and pass marks](https://charlesfinney.github.io/ithaka/claims/#ithaka-014). |
+| 2026-12-28 | Serotonin. Does patience that sets itself solve more coding jobs with the same number of tokens? Not shown. It led the best fixed patience by 2.4 points, but the 99% interval includes zero [-1.7, 6.1]. A second version led by 4.2 and also missed [-0.2, 8.6]. Timing did matter: the same patience at the wrong moments did 4.1 points worse [0.9, 11.9]. The catch: a one-line rule scored highest. The model's tries were real, the workplaces simulated. [Result and raw data](serotonin-patience/RESULTS.md). |
 
 Every result goes here, failures too.
 
