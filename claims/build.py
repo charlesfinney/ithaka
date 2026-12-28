@@ -48,6 +48,8 @@ def tested(c):
 
 def claim(c):
     files = "".join(f'<li><a href="{REPO}/blob/main/{esc(e["file"])}">{esc(e["file"].removeprefix("claims/evidence/").removeprefix("dopamine-hacking/code/"))}</a></li>' for e in c["evidence"])
+    rules = "".join(f'<li><a href="{REPO}/blob/main/{esc(e["file"])}">{esc(e["file"].removeprefix("claims/evidence/"))}</a></li>' for e in c.get("rules", []))
+    rules = f"\n  <details open><summary>Rules fixed before the test</summary><ul>{rules}</ul></details>" if rules else ""
     return f"""<article class="claim" id="{c['id']}">
   <p class="mark {c['status']}">{LABEL[c['status']]}</p>
   <h3>{esc(c['statement'])}</h3>
@@ -57,7 +59,7 @@ def claim(c):
     <div><dt>Best rival</dt><dd>{esc(c['rival'])}</dd></div>
     <div><dt>What would prove it wrong</dt><dd>{esc(c['falsified_if'])}</dd></div>
   </dl>
-  <details><summary>Evidence: {len(c['evidence'])} {'file' if len(c['evidence']) == 1 else 'files'}</summary><ul>{files}</ul></details>
+  <details><summary>Evidence: {len(c['evidence'])} {'file' if len(c['evidence']) == 1 else 'files'}</summary><ul>{files}</ul></details>{rules}
   <p class="meta">{tested(c)} · since {day(c['since'])} · <a href="#{c['id']}">{c['id']}</a></p>
 </article>"""
 
@@ -186,7 +188,7 @@ if __name__ == "__main__":
     note = ap.parse_args().edition
     claims = load("claims.json")
     for c in claims:                       # a newly cited file has an empty hash: fill it in once
-        for e in c["evidence"]:
+        for e in c["evidence"] + c.get("rules", []):
             e["sha256"] = e["sha256"] or gate.sha(ROOT / e["file"])
     write(HERE / "claims.json", claims)
     if note:

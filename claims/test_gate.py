@@ -72,6 +72,8 @@ def files(tmp, name):
     git = lambda *a: subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t@example.org", *a], cwd=root, check=True, capture_output=True)
     if name == "changed evidence":
         p = root / "claims/evidence/pilot-rerun-80/per_seed_metrics.csv"; p.write_bytes(p.read_bytes() + b"\n"); r, words = gate(root), "changed since it was cited"
+    elif name == "rules changed after they were published":
+        p = root / "claims/evidence/noradrenaline-test/RULES.md"; p.write_text(p.read_text("utf-8").replace("99%", "90%", 1), "utf-8"); r, words = gate(root), "rules changed after"
     elif name == "a page edited by hand":
         p = root / "claims/index.html"; p.write_text(p.read_text("utf-8").replace("Failed", "Promising"), "utf-8"); r, words = gate(root), "does not match the ledger"
     elif name == "a reworded claim without a new edition":
@@ -90,7 +92,7 @@ if __name__ == "__main__":
     print(("ok      " if honest.returncode == 0 else "FAILED  ") + "the honest ledger passes")
     with tempfile.TemporaryDirectory() as tmp, ThreadPoolExecutor(4) as pool:
         jobs = [pool.submit(lie, tmp, n) for n in LIES] + [pool.submit(files, tmp, n) for n in
-                ("changed evidence", "a page edited by hand", "a reworded claim without a new edition", "an old edition rewritten")]
+                ("changed evidence", "rules changed after they were published", "a page edited by hand", "a reworded claim without a new edition", "an old edition rewritten")]
         done = [j.result() for j in jobs]
     for name, ok, said in done:
         print(("refused " if ok else "FAILED  ") + name + ("" if ok else "\n" + said))
