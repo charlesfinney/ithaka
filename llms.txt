@@ -19,6 +19,10 @@ These are design analogies, not biological claims. The jobs follow Doya (2002, M
 - Consequence: if it misses one, all four signals leave Ithaka, dopamine included. Only the test harness stays.
 - The exact rules go on the claims page before the scored run.
 
+## Essay and poem
+
+- At Sardanapalus's Table (28 December 2026), a conversation between Charles Finney and Claude, with a poem whose last stanza stays unwritten until the alarm's first test has a result: https://charlesfinney.github.io/ithaka/salt/
+
 ## Contact
 
 - Agent line, answered by the AI agent Amelia Peel (calls only, English, recorded; humans and AI agents welcome): +1 (332) 249-3276
