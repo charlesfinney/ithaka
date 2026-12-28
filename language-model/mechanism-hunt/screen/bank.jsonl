@@ -1,0 +1,10 @@
+{"mech": "dopamine", "data": "bank", "tuned": 0.4611, "fresh_orders": 0.4532, "best": {"rate": 0.43435338609729907, "prior": 0.1060927923804235, "bonus": 0.8}}
+{"mech": "ach", "data": "bank", "tuned": 0.4621, "fresh_orders": 0.4596, "best": {"rate": 0.262784649267235, "prior": 0.07630895728985246, "bonus": 0.8, "beta": 0.0062494827201340745}}
+{"mech": "homeo", "data": "bank", "tuned": 0.4678, "fresh_orders": 0.4686, "best": {"rate": 0.262784649267235, "prior": 0.07630895728985246, "bonus": 0.8, "eps": 0.0023431769659371295}}
+{"mech": "tag", "data": "bank", "tuned": 0.4629, "fresh_orders": 0.468, "best": {"rate": 0.2575828004488151, "prior": 0.0917726413461506, "bonus": 0.8, "tau": 109.02937431591577, "theta": 0.21416841756209204}}
+{"mech": "habit", "data": "bank", "tuned": 0.4655, "fresh_orders": 0.4635, "best": {"rate": 0.262784649267235, "prior": 0.07630895728985246, "bonus": 0.8, "lam": 0.14057951342029995}}
+{"mech": "lat", "data": "bank", "tuned": 0.4841, "fresh_orders": 0.4789, "best": {"rate": 0.1303858621691299, "prior": 0.022865106269063754, "bonus": 0.8, "lam": 1.9636050584350448}}
+{"mech": "critical", "data": "bank", "tuned": 0.4693, "fresh_orders": 0.4699, "best": {"rate": 0.6249379382985509, "prior": 0.1227221743202705, "bonus": 0.8, "t0": 26.94240339533711, "pw": 0.4358443094728272}}
+{"mech": "expand", "data": "bank", "tuned": 0.4374, "fresh_orders": 0.4392, "best": {"rate": 0.2575828004488151, "prior": 0.0917726413461506, "bonus": 0.8, "m": 2892, "kfrac": 0.06693134050424217}}
+{"mech": "extinct", "data": "bank", "tuned": 0.4637, "fresh_orders": 0.4626, "best": {"rate": 0.04094767451147529, "prior": 0.04011625865747954, "bonus": 0.3, "neg": 5.073009515875978}}
+{"mech": "fast", "data": "bank", "tuned": 0.452, "fresh_orders": 0.451, "best": {"rate": 0.38925093781614856, "prior": 0.1035354961036536, "bonus": 0.5, "fr": 0.3499816590842208, "fd": 0.19649021768612873}}

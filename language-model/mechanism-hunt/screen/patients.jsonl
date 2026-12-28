@@ -1,0 +1,11 @@
+{"mech": "dopamine", "data": "patients", "tuned": 0.7588, "fresh_orders": 0.7479, "best": {"rate": 0.4752901564934519, "prior": 0.011969248176156834, "bonus": 0.8}}
+{"mech": "ach", "data": "patients", "tuned": 0.7419, "fresh_orders": 0.7501, "best": {"rate": 0.637708041376762, "prior": 0.02254587728598598, "bonus": 0.8, "beta": 0.01131833145710995}}
+{"mech": "homeo", "data": "patients", "tuned": 0.7463, "fresh_orders": 0.7317, "best": {"rate": 0.11110937194748015, "prior": 0.013606446666911277, "bonus": 0.8, "eps": 0.010180813132907415}}
+{"mech": "tag", "data": "patients", "tuned": 0.7327, "fresh_orders": 0.7277, "best": {"rate": 0.22358233881801745, "prior": 0.004843072512512295, "bonus": 0.8, "tau": 3.267259709136103, "theta": 0.2984455273239269}}
+{"mech": "habit", "data": "patients", "tuned": 0.7673, "fresh_orders": 0.7605, "best": {"rate": 0.637708041376762, "prior": 0.02254587728598598, "bonus": 0.8, "lam": 0.1891869623340885}}
+{"mech": "lat", "data": "patients", "tuned": 0.7728, "fresh_orders": 0.7713, "best": {"rate": 0.3640019512831009, "prior": 0.0011514012423892322, "bonus": 0.8, "lam": 0.5154989640687941}}
+{"mech": "expand", "data": "patients", "tuned": 0.696, "fresh_orders": 0.6896, "best": {"rate": 0.2612718297424591, "prior": 0.018933121031525786, "bonus": 0.8, "m": 1226, "kfrac": 0.13171241691976926}}
+{"mech": "extinct", "data": "patients", "tuned": 0.7376, "fresh_orders": 0.7272, "best": {"rate": 0.637708041376762, "prior": 0.02254587728598598, "bonus": 0.8, "neg": 0.35791706717199817}}
+{"mech": "critical", "data": "patients", "tuned": 0.7353, "fresh_orders": 0.739, "best": {"rate": 1.058271418890587, "prior": 0.0020471554942219417, "bonus": 0.8, "t0": 23.74922735777918, "pw": 0.24688333535715212}}
+{"mech": "fast", "data": "patients", "tuned": 0.7284, "fresh_orders": 0.7406, "best": {"rate": 0.2612718297424591, "prior": 0.018933121031525786, "bonus": 0.8, "fr": 0.16667983185655066, "fd": 0.24738047694796483}}
+{"mech": "bandit", "data": "patients", "tuned": 0.8084, "fresh_orders": 0.7897, "best": {"prior": 0.01605206724850933, "bonus": 0.2, "ridge": 0.11397045113394999}}
