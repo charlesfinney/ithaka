@@ -1,0 +1,29 @@
+{"arm": "dopamine", "data": "patients", "right": 0.774, "next": [0.7508, 0.7362, 0.7296], "best": {"rate": 0.2612718297424591, "prior": 0.018933121031525786, "bonus": 2.0, "decay": 0.03}}
+{"arm": "dopamine", "data": "bank", "right": 0.4832, "next": [0.4778, 0.4747, 0.4686], "best": {"rate": 0.2575828004488151, "prior": 0.0917726413461506, "bonus": 2.0, "decay": 0.0}}
+{"arm": "reward", "data": "patients", "right": 0.6354, "next": [0.6246, 0.6014, 0.5877], "best": {"rate": 0.0874971850229801, "prior": 0.08342428578412592, "bonus": 2.0, "decay": 0.0, "penalty": 1.0}}
+{"arm": "average", "data": "patients", "right": 0.669, "next": [0.6645, 0.6559, 0.6496], "best": {"rate": 0.043526210224792944, "prior": 0.01663884084865304, "bonus": 0.8, "decay": 0.01}}
+{"arm": "reward", "data": "bank", "right": 0.4711, "next": [0.4666, 0.4575, 0.4546], "best": {"rate": 0.03544919715543799, "prior": 0.07652137614449436, "bonus": 1.2, "decay": 0.01, "penalty": 1.0}}
+{"arm": "sign", "data": "patients", "right": 0.7176, "next": [0.7046, 0.6881, 0.6826], "best": {"rate": 0.2612718297424591, "prior": 0.018933121031525786, "bonus": 2.0, "decay": 0.03}}
+{"arm": "average", "data": "bank", "right": 0.4692, "next": [0.4663, 0.4647, 0.4633], "best": {"rate": 0.0874971850229801, "prior": 0.08342428578412592, "bonus": 2.0, "decay": 0.0}}
+{"arm": "shuffled", "data": "patients", "right": 0.4446, "next": [0.4393, 0.4387, 0.4334], "best": {"rate": 0.03726208721424434, "prior": 0.020963952072329, "bonus": 1.2, "decay": 0.003}}
+{"arm": "sign", "data": "bank", "right": 0.4671, "next": [0.4666, 0.465, 0.4638], "best": {"rate": 0.2575828004488151, "prior": 0.0917726413461506, "bonus": 2.0, "decay": 0.0}}
+{"arm": "shuffled", "data": "bank", "right": 0.4021, "next": [0.3938, 0.3928, 0.3901], "best": {"rate": 0.04649278765735028, "prior": 0.255831661782655, "bonus": 1.2, "decay": 0.03}}
+{"arm": "counts", "data": "patients", "right": 0.5676, "next": [0.5666, 0.566, 0.5629], "best": {"prior": 0.04015910022480931, "bonus": 0.8}}
+{"arm": "counts", "data": "bank", "right": 0.4568, "next": [0.4555, 0.4546, 0.4537], "best": {"prior": 0.09055265113908796, "bonus": 1.2}}
+{"arm": "dopamine_no_model", "data": "patients", "right": 0.7897, "next": [0.7699, 0.7583, 0.751], "best": {"rate": 0.6249379382985509, "prior": 0.1227221743202705, "bonus": 2.0, "decay": 0.0}}
+{"arm": "dopamine_no_model", "data": "bank", "right": 0.4163, "next": [0.4124, 0.4114, 0.4112], "best": {"rate": 0.2575828004488151, "prior": 0.0917726413461506, "bonus": 2.0, "decay": 0.0}}
+{"arm": "sleep", "data": "patients", "right": 0.8774, "next": [0.8522, 0.843, 0.8341], "best": {"rate": 0.2612718297424591, "prior": 0.018933121031525786, "bonus": 2.0, "decay": 0.03}}
+{"arm": "sleep_no_model", "data": "patients", "right": 0.8717, "next": [0.8671, 0.8622, 0.862], "best": {"rate": 0.18280480551776432, "prior": 0.11728878422217105, "bonus": 2.0, "decay": 0.0}}
+{"arm": "sleep", "data": "bank", "right": 0.5462, "next": [0.5417, 0.5383, 0.5368], "best": {"rate": 0.2575828004488151, "prior": 0.0917726413461506, "bonus": 2.0, "decay": 0.0}}
+{"arm": "reward_sleep", "data": "patients", "right": 0.5399, "next": [0.5344, 0.5287, 0.5267], "best": {"rate": 0.04649278765735028, "prior": 0.255831661782655, "bonus": 1.2, "decay": 0.03, "penalty": 1.0}}
+{"arm": "sleep_no_model", "data": "bank", "right": 0.4679, "next": [0.4659, 0.4634, 0.4632], "best": {"rate": 0.14048063694859694, "prior": 0.04015910022480931, "bonus": 0.8, "decay": 0.003}}
+{"arm": "reward_sleep", "data": "bank", "right": 0.3039, "next": [0.1859, 0.1805, 0.1532], "best": {"rate": 0.04649278765735028, "prior": 0.255831661782655, "bonus": 1.2, "decay": 0.03, "penalty": 1.0}}
+{"arm": "average_sleep", "data": "patients", "right": 0.5645, "next": [0.5611, 0.556, 0.5513], "best": {"rate": 0.04649278765735028, "prior": 0.255831661782655, "bonus": 1.2, "decay": 0.03}}
+{"arm": "told", "data": "patients", "right": 0.9078, "next": [0.9051, 0.9011, 0.8958], "best": {"rate": 0.37944082114296973, "prior": 0.004476211058982599, "bonus": 0.8, "decay": 0.0}}
+{"arm": "average_sleep", "data": "bank", "right": 0.3768, "next": [0.2946, 0.2582, 0.2413], "best": {"rate": 0.04649278765735028, "prior": 0.255831661782655, "bonus": 1.2, "decay": 0.03}}
+{"arm": "told", "data": "bank", "right": 0.5524, "next": [0.5495, 0.5449, 0.5411], "best": {"rate": 0.14048063694859694, "prior": 0.04015910022480931, "bonus": 0.8, "decay": 0.003}}
+{"arm": "bandit", "data": "patients", "right": 0.8117, "next": [0.7944, 0.7881, 0.7754], "best": {"prior": 0.013092795342368967, "bonus": 0.2, "ridge": 0.15584217977871836}}
+{"arm": "bandit", "data": "patients", "right": 0.8117, "next": [0.7944, 0.7881, 0.7754], "best": {"prior": 0.013092795342368967, "bonus": 0.2, "ridge": 0.15584217977871836}}
+{"arm": "bandit", "data": "bank", "right": 0.5291, "next": [0.5195, 0.5104, 0.4851], "best": {"prior": 0.07652137614449436, "bonus": 1.2, "ridge": 0.9355602441985187}}
+{"arm": "bandit", "data": "bank", "right": 0.5263, "next": [0.5138, 0.5118, 0.4959], "best": {"prior": 0.1035354961036536, "bonus": 0.8, "ridge": 0.797943169494498}}
+{"arm": "bandit", "data": "bank", "right": 0.5042, "next": [0.4862, 0.4838, 0.4818], "best": {"prior": 0.09055265113908796, "bonus": 1.2, "ridge": 2.553650428931966}}
