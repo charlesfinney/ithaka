@@ -1,6 +1,6 @@
 # Ithaka: a machine that wants to know. AI with dopamine and three more brain signals
 
-> Open research by Charles Finney and Nathanael J. Bocker (Orbis Tertius Neolab). Ithaka gives language models four signals modelled on the chemistry of a mind, one job each: dopamine to learn, an alarm (noradrenaline) to try something new, serotonin for patience, stress to know when to stop. It is math, not biology. None of the language model tests has a scored result yet.
+> Open research by Charles Finney and Nathanael J. Bocker (Orbis Tertius Neolab). Ithaka gives language models four signals modelled on the chemistry of a mind, one job each: dopamine to learn, an alarm (noradrenaline) to try something new, serotonin for patience, stress to know when to stop. It is math, not biology. None of the four signals has a scored result inside a language model yet.
 
 ## The idea
 
@@ -12,11 +12,21 @@
 
 These are design analogies, not biological claims. The jobs follow Doya (2002, Metalearning and neuromodulation); the stress brake is our own addition. Adaptive temperature is not new (for example arXiv:2602.13035). In toy worlds and one small live run, no signal of ours beat its best simple rival; those tests never changed how a language model learns or picks its words.
 
+## Latest results (28 December 2026; practice numbers are not results)
+
+- The alarm (noradrenaline). Status: in practice. Does it help a model recover when a tool breaks? The first practice round was invalid: our wording made the model leave tools that worked, so no rule could win. We changed the wording and practise again.
+- Dopamine. Status: scored run under way. Does learning from surprise help a model improve after release? In practice, dopamine with replay of old cases got 88% of made-up patients right, the best rival 81%. On bank messages, dopamine alone only tied with plain reward. https://github.com/charlesfinney/ithaka/pull/35
+- Serotonin. Status: scored run under way. Does patience that sets itself solve more coding jobs with the same number of tokens? https://github.com/charlesfinney/ithaka/pull/34
+- Late truth. Status: passed, with a catch. A model stores its own guesses, and the world later confirms or deletes them. That beat waiting for confirmed cases by 3.4 points [1.6, 5.2] and trusting its own judgement by 4.0 [2.9, 5.2]. The catch: the lead over waiting reversed in the last quarter. One small model, 1,764 made-up patients. https://github.com/charlesfinney/ithaka/tree/main/language-model/late-truth
+- Trust record. Status: failed. Does a record of past results in each field tell you when to trust a model? No: it did 1.6 points worse than asking the model twice. Asking twice beat chance by 7.8 points. Even when both answers agreed at full strength, 17% were wrong. https://github.com/charlesfinney/ithaka/tree/main/language-model/trust-probe
+- Stress, sleep and nine more brain mechanisms. Status: paused. Stress and sleep have no result yet. The nine mechanisms have been through a first screen, and those results follow with their files. We paused all of them to put our effort into the alarm.
+
 ## The first test: a tool breaks
 
-- Setup: a small language model chooses between five tools and sees a log of its last calls. Without notice, the best tool changes.
+- Setup: a small language model chooses between a few tools and sees a log of its last calls. Without notice, the best tool changes.
 - Pass marks: the alarm must beat the best fixed temperature on both calls to recover after the break and success for its cost, at equal compute and with the same random seeds.
 - Consequence: if it misses one, all four signals leave Ithaka, dopamine included. Only the test harness stays.
+- The alarm rises when the model starts to fail at work it usually does well. The exact formula is published with the rules.
 - The exact rules go on the claims page before the scored run.
 
 ## Contact

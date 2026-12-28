@@ -9,6 +9,19 @@ Charles Finney and Nathanael J. Bocker ([@TheRevEngineer1](https://x.com/TheRevE
 
 Site: https://charlesfinney.github.io/ithaka/ · Ask agent Amelia Peel (AI, calls recorded): call +1 (332) 249-3276
 
+## Latest results
+
+Updated 28 December 2026. We add every result here, failures too. Practice numbers show where a test is heading. They are not results.
+
+| Test | Status | What we see |
+|---|---|---|
+| **The alarm (noradrenaline)** | In practice | Does it help a model recover when a tool breaks? The first practice round was invalid: our wording made the model leave tools that worked, so no rule could win. We changed the wording and practise again. |
+| **Dopamine** | Scored run under way | Does learning from surprise help a model improve after release? In practice, dopamine with replay of old cases got 88% of made-up patients right, the best rival 81%. On bank messages, dopamine alone only tied with plain reward. [Rules and code](https://github.com/charlesfinney/ithaka/pull/35) |
+| **Serotonin** | Scored run under way | Does patience that sets itself solve more coding jobs with the same number of tokens? [Rules and code](https://github.com/charlesfinney/ithaka/pull/34) |
+| **Late truth** | Passed, with a catch | A model stores its own guesses, and the world later confirms or deletes them. That beat waiting for confirmed cases by 3.4 points [1.6, 5.2] and trusting its own judgement by 4.0 [2.9, 5.2]. The catch: the lead over waiting reversed in the last quarter. One small model, 1,764 made-up patients. [Files and raw data](language-model/late-truth) |
+| **Trust record** | Failed | Does a record of past results in each field tell you when to trust a model? No: it did 1.6 points worse than asking the model twice. Asking twice beat chance by 7.8 points. Even when both answers agreed at full strength, 17% were wrong. [Files and results](language-model/trust-probe) |
+| **Stress, sleep and nine more brain mechanisms** | Paused | Stress and sleep have no result yet. The nine mechanisms have been through a first screen, and those results follow with their files. We paused all of them to put our effort into the alarm. |
+
 ## The idea
 
 Today's AI waits for a prompt. Ithaka is built to want to know. We take four signals from the brain and give each one job inside a language model. Each signal is a number, worked out while the model runs.
@@ -30,16 +43,16 @@ Charles had been working on the dopamine and stress idea in a private notebook f
 
 ## The first test: a tool breaks
 
-A small language model can choose between five tools. One of them works best. Then, without notice, that changes, and another tool becomes the good one. All the model sees is a log of its last calls.
+A small language model can choose between a few tools. One of them works best. Then, without notice, that changes, and another tool becomes the good one. All the model sees is a log of its last calls.
 
-The alarm compares how often the model succeeds lately with how often it usually does. When the first number falls below the second, the alarm raises the model's temperature, the setting that decides how boldly it chooses. It has to beat the best fixed temperature twice:
+The alarm rises when the model starts to fail at work it usually does well. It then raises the model's temperature, the setting that decides how boldly it chooses. We publish the exact formula with the rules. It has to beat the best fixed temperature twice:
 
 1. **Recover faster.** After the break, the model needs fewer calls to get back on its feet.
 2. **Succeed for less.** The model succeeds more often for what it spends.
 
 **If it misses one, all four signals leave Ithaka, dopamine included. Only the test harness stays.** The rival is tuned beforehand and gets the same compute and the same random seeds. The exact rules go on the [claims page](https://charlesfinney.github.io/ithaka/claims/) before the scored run.
 
-Alongside, we try out dopamine, serotonin, stress and sleep (replaying old lessons), each alone, on small, free models. A winner has to win again on fresh data before it counts. If the alarm passes, all signals get a test together.
+Dopamine and serotonin are in their scored runs, on small, free models. Stress and sleep (replaying old lessons) are paused. A winner has to win again on fresh data before it counts. If the alarm passes, all signals get a test together.
 
 ## What we know from the first design
 
@@ -72,6 +85,7 @@ We still build on five ideas: reward learning, not surprise (Schmidhuber); stepp
 | 2026-12-28 | Sixth test, pass marks written first, 2,000 new worlds that never run out of new tasks. Straying by learning progress failed. It lost to random straying among recent skills by 1.0 ± 0.3 points and to planning ahead by 3.4 ± 0.4. The first set of self-tuning signals (dopamine, stress, noradrenaline, serotonin) failed too: no better than fixed settings. Neither test used a language model, so that question stays open. Raw data and code: [claims/evidence/open-ended-test](claims/evidence/open-ended-test). |
 | 2026-12-28 | The certificate has left the design, and with it the three trust tiers. Every tool now carries a plain trial record: how it was built, how often it was tried and how often it worked. The month-3 exam now asks for tested tools instead of certified ones. |
 | 2026-12-28 | New approach. The signals now work inside language models, one job each. Noradrenaline joins them here as "the alarm". Dopamine used to reward learning; now it sets how strongly a lesson changes the model. If the alarm fails its first test, all four signals leave Ithaka. The mazes, the three hypotheses and the plan for the $100 week moved to [the first design](first-design/README.md), unchanged. |
+| 2026-12-28 | Two results from language models. Late truth passed: letting the world confirm or delete a model's own guesses beat waiting by 3.4 points [1.6, 5.2], but the lead reversed in the last quarter. A trust record for each field failed: it did 1.6 points worse than asking the model twice. Rules written first, not published first. [Late truth](language-model/late-truth), [trust record](language-model/trust-probe). |
 
 Every result goes here, failures too.
 

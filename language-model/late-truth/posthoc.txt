@@ -1,0 +1,8 @@
+wait     memories at end  300, right 100% | shown memories right 100% | answer repeats a shown one 70% | copying the nearest memory, no model: 50.2%
+self:0   memories at end 1764, right 55% | shown memories right 51% | answer repeats a shown one 91% | copying the nearest memory, no model: 50.7%
+loop:0   memories at end 1556, right 67% | shown memories right 57% | answer repeats a shown one 92% | copying the nearest memory, no model: 56.4%
+instant  memories at end 1289, right 100% | shown memories right 100% | answer repeats a shown one 84% | copying the nearest memory, no model: 76.0%
+random   memories at end 1764, right 24% | shown memories right 23% | answer repeats a shown one 61% | copying the nearest memory, no model: 22.4%
+loop minus self by quarter ['4.1+-2.1', '4.3+-2.4', '3.6+-2.2', '4.1+-2.1']
+self minus wait by quarter ['5.0+-4.5', '2.6+-3.7', '-2.4+-3.6', '-7.7+-3.4']
+loop minus wait by quarter ['9.1+-4.2', '7.0+-3.6', '1.2+-3.6', '-3.6+-3.2']
