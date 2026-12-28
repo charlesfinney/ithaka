@@ -216,7 +216,7 @@
   "result": "In a world where every step costs energy, the gate cut breakdowns from 30 to 16 in 300 days and raised reward by 48.0 ± 6.0.",
   "limits": "It helps only where running dry is possible. In the calm version of that world it changed nothing, and in the first maze it did no useful work.",
   "rival": "A plain fuel light: do not stray below nine tenths of a full reserve. It earned 5.7 ± 2.3 more than our gate.",
-  "falsified_if": "In a world where straying pays, the gate still earns no more than a fuel light. Then we keep a simple spending limit and drop the gate.",
+  "falsified_if": "In the next test, the gate earns no more than a fuel light. Then we keep a simple spending limit and drop the gate.",
   "checks": [
    {
     "says": "48.0 ± 6.0",
@@ -331,7 +331,7 @@
   "result": "On tasks of six to eight steps, after practice on at most three, checked tools raised the success rate by 0.148 ± 0.026 over unchecked ones. At eight steps they solved 79% of tasks against 61%.",
   "limits": "One small world of rooms, keys and doors. We cut the tasks into tools by hand; the AI did not discover them. In the first maze, checked tools did not help.",
   "rival": "Counting how often each tool has worked. That simple record beat our certificates by 0.096 ± 0.018 and solved 89% at eight steps.",
-  "falsified_if": "Success with checked tools falls as fast with depth as success without them. The certificate itself leaves the design if simple counting keeps winning.",
+  "falsified_if": "Success with checked tools falls as fast with depth as success without them. The certificate itself leaves the design if checked tools don't beat simple counting in the next test.",
   "checks": [
    {
     "says": "0.148 ± 0.026",

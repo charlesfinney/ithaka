@@ -4,5 +4,11 @@
   "date": "2026-12-28",
   "note": "The first edition: eight bets from the white paper and the live runs, losses included.",
   "sha256": "a33531482126e3b8cf8be63a83d18bc63bf2d88cfcab2723687075ef0845c077"
+ },
+ {
+  "edition": 2,
+  "date": "2026-12-28",
+  "note": "Two stricter exits: the stress gate and the certificate leave the design if a simpler rule beats them again in the next test. No result changed.",
+  "sha256": "c18bd8159a4a42e1475f4f8189d64555663433f9ed42673e44f5e3e269924ab8"
  }
 ]
