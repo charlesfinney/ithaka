@@ -1850,7 +1850,7 @@
    },
    {
     "file": "claims/evidence/noradrenaline-test/RULES-DETAILS.md",
-    "sha256": "017d6a3ef49859d92851cb86e868b51d39b2e788cbd76b8c4bf9a031d80b9935"
+    "sha256": "b4bb1d4ad802da7cc0d8f3b9ad491f2db25cc844db471b5631a64c8b58084ccf"
    },
    {
     "file": "claims/evidence/noradrenaline-test/settings.json",
@@ -1858,7 +1858,7 @@
    },
    {
     "file": "claims/evidence/noradrenaline-test/HASHES.txt",
-    "sha256": "05275842d65e30b60fdc0319e423220de274023d8c8390ae7b91e766abf396c0"
+    "sha256": "cc82fcbdf60f8641d1ccd385763fb91936b3c8119e16b6eb38bd7ed99dddec5a"
    }
   ]
  }
