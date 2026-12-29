@@ -1865,5 +1865,659 @@
     "sha256": "dfa74be05f1156bd5dbb3b425d6ce3d3f59d6354ea59eaee4fa0f1681ba027a0"
    }
   ]
+ },
+ {
+  "id": "ithaka-015",
+  "status": "beaten",
+  "since": "2026-12-28",
+  "statement": "A dopamine-like signal teaches a finished language model, one case at a time, from right or wrong alone.",
+  "result": "It does. The signal is reward minus expected reward, and it sets how strongly each answer changes the weights. Beside a fixed model it beat the untouched model by 37.7 ± 2.9 points on made-up patients and by 9.9 ± 1.4 on bank messages. Timing matters: the same signal at the wrong moment was 36.6 ± 1.8 points worse on patients. The model's own weights learn too, by 13.3 ± 4.0 points.",
+  "limits": "One small model, two sorting tasks, no free text. On patients the right answer is always among the candidates, and a symptom checklist without the language model did as well. How fine the expectation must be is open: inside the model's own weights, a plain running average beat the signal by 6.4 ± 1.6 points in one test and tied in the next. The signal is a design analogy, not biology.",
+  "rival": "A linear bandit beside the fixed model, a standard engineering method. On fresh patients it got 83.7% right. Dopamine inside the model got 68.1%, even with sleep: 15.6 ± 2.9 points less.",
+  "falsified_if": "On new tasks, the signal teaches no more than the same signal at the wrong moments. To count as more than a working analogy, it must also beat a well-tuned bandit.",
+  "checks": [
+   {
+    "says": "37.7 ± 2.9",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/language-model/cases.jsonl.gz"
+    ],
+    "a": {
+     "where": {
+      "test": "dopamine patients"
+     },
+     "fields": [
+      "right/dopamine"
+     ]
+    },
+    "b": {
+     "where": {
+      "test": "dopamine patients"
+     },
+     "fields": [
+      "right/frozen"
+     ]
+    },
+    "better": "up",
+    "level": 99,
+    "times": 100,
+    "role": "main"
+   },
+   {
+    "says": "9.9 ± 1.4",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/language-model/cases.jsonl.gz"
+    ],
+    "a": {
+     "where": {
+      "test": "dopamine bank"
+     },
+     "fields": [
+      "right/dopamine"
+     ]
+    },
+    "b": {
+     "where": {
+      "test": "dopamine bank"
+     },
+     "fields": [
+      "right/frozen"
+     ]
+    },
+    "better": "up",
+    "level": 99,
+    "times": 100,
+    "role": "main"
+   },
+   {
+    "says": "36.6 ± 1.8",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/language-model/cases.jsonl.gz"
+    ],
+    "a": {
+     "where": {
+      "test": "dopamine patients"
+     },
+     "fields": [
+      "right/dopamine"
+     ]
+    },
+    "b": {
+     "where": {
+      "test": "dopamine patients"
+     },
+     "fields": [
+      "right/shuffled"
+     ]
+    },
+    "better": "up",
+    "level": 99,
+    "times": 100,
+    "role": "main"
+   },
+   {
+    "says": "13.3 ± 4.0",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/language-model/cases.jsonl.gz"
+    ],
+    "a": {
+     "where": {
+      "test": "own weights sleep"
+     },
+     "fields": [
+      "right/dopamine_awake"
+     ]
+    },
+    "b": {
+     "where": {
+      "test": "own weights sleep"
+     },
+     "fields": [
+      "right/frozen"
+     ]
+    },
+    "better": "up",
+    "level": 99,
+    "times": 100,
+    "role": "main"
+   },
+   {
+    "says": "6.4 ± 1.6",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/language-model/cases.jsonl.gz"
+    ],
+    "a": {
+     "where": {
+      "test": "dopamine own weights"
+     },
+     "fields": [
+      "right/dopamine"
+     ]
+    },
+    "b": {
+     "where": {
+      "test": "dopamine own weights"
+     },
+     "fields": [
+      "right/average"
+     ]
+    },
+    "better": "up",
+    "level": 99,
+    "times": 100
+   },
+   {
+    "says": "15.6 ± 2.9",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/language-model/cases.jsonl.gz"
+    ],
+    "a": {
+     "where": {
+      "test": "own weights sleep"
+     },
+     "fields": [
+      "right/dopamine_sleep"
+     ]
+    },
+    "b": {
+     "where": {
+      "test": "own weights sleep"
+     },
+     "fields": [
+      "right/rival"
+     ]
+    },
+    "better": "up",
+    "level": 99,
+    "times": 100,
+    "role": "main"
+   },
+   {
+    "says": "83.7%",
+    "calc": "mean",
+    "files": [
+     "claims/evidence/language-model/cases.jsonl.gz"
+    ],
+    "a": {
+     "where": {
+      "test": "own weights sleep"
+     },
+     "fields": [
+      "right/rival"
+     ]
+    },
+    "times": 100
+   },
+   {
+    "says": "68.1%",
+    "calc": "mean",
+    "files": [
+     "claims/evidence/language-model/cases.jsonl.gz"
+    ],
+    "a": {
+     "where": {
+      "test": "own weights sleep"
+     },
+     "fields": [
+      "right/dopamine_sleep"
+     ]
+    },
+    "times": 100
+   }
+  ],
+  "evidence": [
+   {
+    "file": "claims/evidence/language-model/cases.jsonl.gz",
+    "sha256": "fabd0cb4187d8a89c1cda31e942fc99daa599d0bd0f1fefa2bb5e6b6984c46c3"
+   }
+  ],
+  "repeated_by": [],
+  "rules": [
+   {
+    "file": "language-model/dopamine-test/RULES.md",
+    "sha256": "76f12fe627d280dba224238f951a5d6ce39ce52d636b673929e6d08722a91ec0"
+   },
+   {
+    "file": "language-model/own-weights-sleep/RULES.md",
+    "sha256": "097c74fed48df16b5cbcc911e6a04128ed2cf1c0b0399a1fc27e48abeb144a3c"
+   }
+  ]
+ },
+ {
+  "id": "ithaka-016",
+  "status": "no-gain",
+  "since": "2026-12-28",
+  "statement": "A serotonin-like signal, patience that sets itself, helps a language model solve more jobs with the same number of tokens.",
+  "result": "Not shown. The signal sets how long the model keeps trying a coding job before it moves on. It scored 2.4 points above the best fixed patience, but the interval runs from 1.7 below to 6.1 above, so it includes zero. Timing did matter: the same patience at the wrong moments did 4.1 points worse.",
+  "limits": "The coding tries were real, the workplaces around them simulated. One small model and 350 jobs: the test could miss a true gain of 2 to 4 points. The signal steers when the model stops. It changes neither its weights nor its words.",
+  "rival": "One line: spend as much on tries as it costs on average to open a job. That rule scored 2.2 points higher than the signal, a gap too small to be clear.",
+  "falsified_if": "In a new test with more jobs, the signal again fails to beat the best fixed patience.",
+  "checks": [
+   {
+    "says": "2.4 points",
+    "calc": "value",
+    "files": [
+     "claims/evidence/language-model/cases.jsonl.gz"
+    ],
+    "where": {
+     "test": "serotonin",
+     "against": "fixed patience"
+    },
+    "fields": [
+     "points"
+    ]
+   },
+   {
+    "says": "1.7 below to 6.1 above",
+    "calc": "value",
+    "files": [
+     "claims/evidence/language-model/cases.jsonl.gz"
+    ],
+    "where": {
+     "test": "serotonin",
+     "against": "fixed patience"
+    },
+    "fields": [
+     "low",
+     "high"
+    ]
+   },
+   {
+    "says": "4.1 points",
+    "calc": "value",
+    "files": [
+     "claims/evidence/language-model/cases.jsonl.gz"
+    ],
+    "where": {
+     "test": "serotonin",
+     "against": "wrong moments"
+    },
+    "fields": [
+     "points"
+    ]
+   },
+   {
+    "says": "2.2 points",
+    "calc": "value",
+    "files": [
+     "claims/evidence/language-model/cases.jsonl.gz"
+    ],
+    "where": {
+     "test": "serotonin",
+     "against": "average opening rule"
+    },
+    "fields": [
+     "points"
+    ]
+   }
+  ],
+  "evidence": [
+   {
+    "file": "claims/evidence/language-model/cases.jsonl.gz",
+    "sha256": "fabd0cb4187d8a89c1cda31e942fc99daa599d0bd0f1fefa2bb5e6b6984c46c3"
+   }
+  ],
+  "repeated_by": [],
+  "rules": [
+   {
+    "file": "serotonin-patience/RULES.md",
+    "sha256": "f06489faa99d0bce401ea088dbeb13e1ac5b244014194439d182a2d700e5e4c7"
+   }
+  ]
+ },
+ {
+  "id": "ithaka-017",
+  "status": "beaten",
+  "since": "2026-12-29",
+  "statement": "Sleep helps a language model learn: it gets better when it relives old cases between new ones.",
+  "result": "It does. A small learning layer that replayed random old cases got 11.8 ± 0.5 points more bank messages right than one that never replayed, and 7.2 ± 0.5 more on a second dataset. Inside the model's own weights, sleep added 11.4 ± 2.2 points to the dopamine signal.",
+  "limits": "Sleep here means extra training on old cases, and replay is known prior work. A learner that sleeps makes more changes than one that doesn't. One small model and sorting tasks only.",
+  "rival": "A linear bandit, which remembers every case exactly. It beat random replay by 15.0 ± 0.8 points at one replay per case, with far more computing.",
+  "falsified_if": "On new tasks, a learner that replays old cases does no better than one that spends the same computing on new cases only.",
+  "checks": [
+   {
+    "says": "11.8 ± 0.5",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/language-model/cases.jsonl.gz"
+    ],
+    "a": {
+     "where": {
+      "test": "sleep bank"
+     },
+     "fields": [
+      "right/random"
+     ]
+    },
+    "b": {
+     "where": {
+      "test": "sleep bank"
+     },
+     "fields": [
+      "right/none"
+     ]
+    },
+    "better": "up",
+    "level": 95,
+    "times": 100,
+    "role": "main"
+   },
+   {
+    "says": "7.2 ± 0.5",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/language-model/cases.jsonl.gz"
+    ],
+    "a": {
+     "where": {
+      "test": "sleep clinc"
+     },
+     "fields": [
+      "right/random"
+     ]
+    },
+    "b": {
+     "where": {
+      "test": "sleep clinc"
+     },
+     "fields": [
+      "right/none"
+     ]
+    },
+    "better": "up",
+    "level": 95,
+    "times": 100,
+    "role": "main"
+   },
+   {
+    "says": "11.4 ± 2.2",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/language-model/cases.jsonl.gz"
+    ],
+    "a": {
+     "where": {
+      "test": "own weights sleep"
+     },
+     "fields": [
+      "right/dopamine_sleep"
+     ]
+    },
+    "b": {
+     "where": {
+      "test": "own weights sleep"
+     },
+     "fields": [
+      "right/dopamine_awake"
+     ]
+    },
+    "better": "up",
+    "level": 99,
+    "times": 100,
+    "role": "main"
+   },
+   {
+    "says": "15.0 ± 0.8",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/language-model/cases.jsonl.gz"
+    ],
+    "a": {
+     "where": {
+      "test": "sleep bank, one replay per case"
+     },
+     "fields": [
+      "right/random"
+     ]
+    },
+    "b": {
+     "where": {
+      "test": "sleep bank, one replay per case"
+     },
+     "fields": [
+      "right/linucb"
+     ]
+    },
+    "better": "up",
+    "level": 95,
+    "times": 100,
+    "role": "main"
+   }
+  ],
+  "evidence": [
+   {
+    "file": "claims/evidence/language-model/cases.jsonl.gz",
+    "sha256": "fabd0cb4187d8a89c1cda31e942fc99daa599d0bd0f1fefa2bb5e6b6984c46c3"
+   }
+  ],
+  "repeated_by": [],
+  "rules": [
+   {
+    "file": "claims/evidence/sleep-test/part-1/RULES.md",
+    "sha256": "c0d114768b8c5f961f01428fae7b3c049405d8029160b79ce9855ab4304b9c54"
+   },
+   {
+    "file": "language-model/own-weights-sleep/RULES.md",
+    "sha256": "097c74fed48df16b5cbcc911e6a04128ed2cf1c0b0399a1fc27e48abeb144a3c"
+   }
+  ]
+ },
+ {
+  "id": "ithaka-018",
+  "status": "broke",
+  "since": "2026-12-28",
+  "statement": "Reliving the most surprising cases teaches more than reliving random ones.",
+  "result": "No. Surprise-first replay did 0.7 ± 0.2 points worse than random replay. We tried ten other ways of choosing as well, and none beat random. The best of them tied, at 0.2 ± 0.3.",
+  "limits": "A small learning layer on a fixed model, with short bank messages. Surprise might pay where most cases teach nothing, or inside a model's own weights. We have not tested that.",
+  "rival": "Random replay. A fifth more of it helped more than any clever choice.",
+  "falsified_if": "It already failed, by a pass mark published first. It comes back if surprise-first replay beats random replay in a new test.",
+  "checks": [
+   {
+    "says": "0.7 ± 0.2",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/language-model/cases.jsonl.gz"
+    ],
+    "a": {
+     "where": {
+      "test": "sleep bank"
+     },
+     "fields": [
+      "right/surprise"
+     ]
+    },
+    "b": {
+     "where": {
+      "test": "sleep bank"
+     },
+     "fields": [
+      "right/random"
+     ]
+    },
+    "better": "up",
+    "level": 95,
+    "times": 100,
+    "role": "main"
+   },
+   {
+    "says": "0.2 ± 0.3",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/language-model/cases.jsonl.gz"
+    ],
+    "a": {
+     "where": {
+      "test": "sleep bank"
+     },
+     "fields": [
+      "right/stale"
+     ]
+    },
+    "b": {
+     "where": {
+      "test": "sleep bank"
+     },
+     "fields": [
+      "right/random"
+     ]
+    },
+    "better": "up",
+    "level": 99,
+    "times": 100
+   }
+  ],
+  "evidence": [
+   {
+    "file": "claims/evidence/language-model/cases.jsonl.gz",
+    "sha256": "fabd0cb4187d8a89c1cda31e942fc99daa599d0bd0f1fefa2bb5e6b6984c46c3"
+   }
+  ],
+  "repeated_by": [],
+  "rules": [
+   {
+    "file": "claims/evidence/sleep-test/part-1/RULES.md",
+    "sha256": "c0d114768b8c5f961f01428fae7b3c049405d8029160b79ce9855ab4304b9c54"
+   }
+  ]
+ },
+ {
+  "id": "ithaka-019",
+  "status": "held",
+  "since": "2026-12-28",
+  "statement": "A model learns more when it stores its own guesses and the world later confirms or deletes them.",
+  "result": "Yes, in one test. A model that did this got 3.4 ± 1.9 points more right than one that stored only confirmed answers, and 4.0 ± 1.1 more than one that trusted all its own guesses.",
+  "limits": "The lead over waiting turned around: 9.1 ± 4.2 points ahead in the first quarter, 3.6 ± 3.2 behind in the last. Guesses pay while confirmed cases are scarce and get in the way later. One small model, 1,764 made-up patients, one order. The rules were written first, but not published first.",
+  "rival": "Waiting for confirmed answers, which wins in the long run. Copying the nearest stored case, without any model, did almost as well as the whole system.",
+  "falsified_if": "On another task, storing guesses gives no lead over waiting while confirmed answers are still scarce.",
+  "checks": [
+   {
+    "says": "3.4 ± 1.9",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/language-model/cases.jsonl.gz"
+    ],
+    "a": {
+     "where": {
+      "test": "late truth"
+     },
+     "fields": [
+      "right/loop"
+     ]
+    },
+    "b": {
+     "where": {
+      "test": "late truth"
+     },
+     "fields": [
+      "right/wait"
+     ]
+    },
+    "better": "up",
+    "level": 95,
+    "times": 100,
+    "role": "main"
+   },
+   {
+    "says": "4.0 ± 1.1",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/language-model/cases.jsonl.gz"
+    ],
+    "a": {
+     "where": {
+      "test": "late truth"
+     },
+     "fields": [
+      "right/loop"
+     ]
+    },
+    "b": {
+     "where": {
+      "test": "late truth"
+     },
+     "fields": [
+      "right/self"
+     ]
+    },
+    "better": "up",
+    "level": 95,
+    "times": 100,
+    "role": "main"
+   },
+   {
+    "says": "9.1 ± 4.2",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/language-model/cases.jsonl.gz"
+    ],
+    "a": {
+     "where": {
+      "test": "late truth",
+      "quarter": 1
+     },
+     "fields": [
+      "right/loop"
+     ]
+    },
+    "b": {
+     "where": {
+      "test": "late truth",
+      "quarter": 1
+     },
+     "fields": [
+      "right/wait"
+     ]
+    },
+    "better": "up",
+    "level": 95,
+    "times": 100
+   },
+   {
+    "says": "3.6 ± 3.2",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/language-model/cases.jsonl.gz"
+    ],
+    "a": {
+     "where": {
+      "test": "late truth",
+      "quarter": 4
+     },
+     "fields": [
+      "right/loop"
+     ]
+    },
+    "b": {
+     "where": {
+      "test": "late truth",
+      "quarter": 4
+     },
+     "fields": [
+      "right/wait"
+     ]
+    },
+    "better": "up",
+    "level": 95,
+    "times": 100
+   }
+  ],
+  "evidence": [
+   {
+    "file": "claims/evidence/language-model/cases.jsonl.gz",
+    "sha256": "fabd0cb4187d8a89c1cda31e942fc99daa599d0bd0f1fefa2bb5e6b6984c46c3"
+   }
+  ],
+  "repeated_by": [],
+  "rules": [
+   {
+    "file": "language-model/late-truth/RULES.md",
+    "sha256": "0552f0fedfb17e58e3a2207a278cc15691d8230d08ed3fff1005337f437085ac"
+   }
+  ]
  }
 ]

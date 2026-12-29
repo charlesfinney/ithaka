@@ -11,7 +11,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
-EVIDENCE_ROOTS = ("claims/evidence/", "dopamine-hacking/code/")
+EVIDENCE_ROOTS = ("claims/evidence/", "dopamine-hacking/code/", "language-model/", "serotonin-patience/")
 STATUSES = ("held", "beaten", "no-gain", "broke", "open")
 INSIDERS = {"charles finney", "nathanael j. bocker", "nathanael bocker", "claude"}
 TEXT = ("statement", "result", "limits", "rival", "falsified_if")

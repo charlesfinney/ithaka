@@ -70,7 +70,7 @@ def page():
     now = editions[-1]
     n = len(claims)
     order = [c for s in LABEL for c in claims if c["status"] == s]
-    word = ("zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen")[n] if n < 16 else str(n)
+    word = ("zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty")[n] if n < 21 else str(n)
     level = lambda x: ", ".join(c["id"] for c in order if any(k.get("level") == x and "±" in k["says"] for k in c["checks"]))
     outside = sum(bool(c["repeated_by"]) for c in claims)
     tally = "".join(f'<li class="{s}"><b>{sum(c["status"] == s for c in claims)}</b>{COUNT[s]}</li>' for s in LABEL)

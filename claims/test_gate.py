@@ -46,8 +46,8 @@ def gate(root, *args):
 
 def fresh(tmp, name):
     root = Path(tmp) / str(abs(hash(name)))
-    for part in ("claims", "dopamine-hacking/code"):
-        shutil.copytree(ROOT / part, root / part, ignore=shutil.ignore_patterns("__pycache__"))
+    for part in ("claims", "dopamine-hacking/code", "language-model", "serotonin-patience"):
+        shutil.copytree(ROOT / part, root / part, ignore=shutil.ignore_patterns("__pycache__", "*.npz"))
     shutil.copy(ROOT / "legal.html", root)
     (root / "README.md").write_text("x")
     return root
