@@ -1839,7 +1839,7 @@
   "result": "Not tested yet. The signal rises when the model starts failing at work it normally does well. It then raises the sampling temperature, so the model tries something else. We publish the rules and the code before the scored run.",
   "limits": "One small language model (Qwen3, 1.7 billion weights) that clings to a broken tool, chosen for that weakness. In practice a larger one (4 billion weights) searched well by itself: no signal had room to win, and this one would have made it worse. A pass would cover only small models that cling. None of our earlier tests of brain-like signals (ithaka-003, 005, 006 and 013) changed how a language model samples its words, and in none did a signal beat its best rival. The signal is a design analogy, not biology.",
   "rival": "The best fixed temperature, with the same model, the same breaks and the same luck. The signal must beat two versions: the one tuned in practice, and the one that turns out best in the scored run itself.",
-  "falsified_if": "The signal has to beat the best fixed temperature twice: on how fast the model recovers after the break, and on how often it succeeds for its cost. A tie counts as a miss. If it misses either win, we strike every brain-like signal from Ithaka, not only this one: dopamine, serotonin, stress and noradrenaline. Only the test harness stays.",
+  "falsified_if": "The signal has to beat the best fixed temperature twice: on how fast the model recovers after the break, and on how often it succeeds for its cost. A tie counts as a miss. If it misses either win, we strike this signal from Ithaka. Dopamine, serotonin and stress stand or fall by their own tests. We changed this on 29 December 2026, before the scored run: until then, one failure here would have struck all four.",
   "checks": [],
   "evidence": [],
   "repeated_by": [],
@@ -1859,6 +1859,10 @@
    {
     "file": "claims/evidence/noradrenaline-test/HASHES.txt",
     "sha256": "cc82fcbdf60f8641d1ccd385763fb91936b3c8119e16b6eb38bd7ed99dddec5a"
+   },
+   {
+    "file": "claims/evidence/noradrenaline-test/AMENDMENT-1.md",
+    "sha256": "dfa74be05f1156bd5dbb3b425d6ce3d3f59d6354ea59eaee4fa0f1681ba027a0"
    }
   ]
  }
