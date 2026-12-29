@@ -1,0 +1,217 @@
+{
+ "right": {
+  "rival": {
+   "after100": 83.7,
+   "orders": [
+    83.4,
+    85.4,
+    84.3,
+    82.2
+   ],
+   "quarters": [
+    54.4,
+    80.2,
+    90.3,
+    92.6
+   ]
+  },
+  "frozen": {
+   "after100": 43.4,
+   "orders": [
+    44.3,
+    43.5,
+    43.3,
+    42.6
+   ],
+   "quarters": [
+    43.8,
+    44.1,
+    42.2,
+    41.6
+   ]
+  },
+  "dopamine_awake": {
+   "after100": 56.7,
+   "orders": [
+    54.6,
+    58.4,
+    59.9,
+    53.9
+   ],
+   "quarters": [
+    46.2,
+    52.4,
+    59.3,
+    61.1
+   ]
+  },
+  "average_awake": {
+   "after100": 57.8,
+   "orders": [
+    59.1,
+    57.8,
+    56.8,
+    57.6
+   ],
+   "quarters": [
+    50.4,
+    55.1,
+    59.0,
+    61.0
+   ]
+  },
+  "dopamine_sleep": {
+   "after100": 68.1,
+   "orders": [
+    69.6,
+    67.8,
+    67.8,
+    67.2
+   ],
+   "quarters": [
+    54.9,
+    64.2,
+    70.9,
+    72.6
+   ]
+  },
+  "average_sleep": {
+   "after100": 39.7,
+   "orders": [
+    44.3,
+    36.1,
+    43.2,
+    35.4
+   ],
+   "quarters": [
+    41.8,
+    40.0,
+    37.6,
+    37.9
+   ]
+  },
+  "reward_sleep": {
+   "after100": 52.4,
+   "orders": [
+    56.0,
+    50.9,
+    51.3,
+    51.5
+   ],
+   "quarters": [
+    46.0,
+    48.8,
+    51.8,
+    57.0
+   ]
+  }
+ },
+ "rules": {
+  "N1": {
+   "passed": true,
+   "dopamine_sleep_minus": {
+    "dopamine_awake": {
+     "points": 11.4,
+     "low": 9.2,
+     "high": 13.5,
+     "orders": [
+      15.0,
+      9.4,
+      7.9,
+      13.3
+     ],
+     "passed": true
+    }
+   }
+  },
+  "N2": {
+   "passed": true,
+   "dopamine_sleep_minus": {
+    "reward_sleep": {
+     "points": 15.7,
+     "low": 12.7,
+     "high": 18.7,
+     "orders": [
+      13.7,
+      17.0,
+      16.5,
+      15.7
+     ],
+     "passed": true
+    },
+    "average_sleep": {
+     "points": 28.4,
+     "low": 25.2,
+     "high": 31.6,
+     "orders": [
+      25.4,
+      31.7,
+      24.6,
+      31.8
+     ],
+     "passed": true
+    }
+   }
+  },
+  "N3": {
+   "passed": true,
+   "dopamine_sleep_minus": {
+    "average_awake": {
+     "points": 10.3,
+     "low": 8.1,
+     "high": 12.5,
+     "orders": [
+      10.5,
+      10.0,
+      11.0,
+      9.6
+     ],
+     "passed": true
+    }
+   }
+  },
+  "N4": {
+   "passed": false,
+   "dopamine_sleep_minus": {
+    "rival": {
+     "points": -15.6,
+     "low": -18.5,
+     "high": -12.8,
+     "orders": [
+      -13.8,
+      -17.6,
+      -16.5,
+      -15.0
+     ],
+     "passed": false
+    }
+   }
+  }
+ },
+ "also": {
+  "dopamine_awake_minus_average_awake": {
+   "points": -1.1,
+   "low": -3.1,
+   "high": 0.9,
+   "orders": [
+    -4.5,
+    0.6,
+    3.0,
+    -3.7
+   ],
+   "passed": false
+  },
+  "dopamine_awake_minus_frozen": {
+   "points": 13.3,
+   "low": 9.3,
+   "high": 17.3,
+   "orders": [
+    10.4,
+    14.9,
+    16.6,
+    11.3
+   ],
+   "passed": true
+  }
+ }
+}
