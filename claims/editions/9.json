@@ -1,0 +1,1869 @@
+[
+ {
+  "id": "ithaka-001",
+  "status": "held",
+  "since": "2026-12-23",
+  "statement": "When the world changes, an AI that strayed beforehand finds a new way sooner.",
+  "result": "In a small maze whose usual route gets blocked halfway, Planetes, our straying agent, recovered 46 ± 18 episodes sooner than an agent that explores at random. That held over 80 new random starts, against a pass mark written first.",
+  "limits": "It holds from a cold start, in one maze. After 30 free practice episodes for every agent, Planetes recovered 7.8 ± 3.7 episodes later than random exploration. In freshly drawn mazes, the cold-start lead was 10.6 ± 11.6 episodes, too close to call. We checked both after seeing the main result.",
+  "rival": "Random exploration. It loses from a cold start and wins once every agent has practised.",
+  "falsified_if": "Straying costs performance before the change and buys no faster recovery after it, in mazes we did not design.",
+  "checks": [
+   {
+    "says": "46 ± 18",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/pilot-rerun-80/per_seed_metrics.csv"
+    ],
+    "a": {
+     "where": {
+      "cond": "clean",
+      "agent_config": "planetes"
+     },
+     "fields": [
+      "rec_eps_opt"
+     ]
+    },
+    "b": {
+     "where": {
+      "cond": "clean",
+      "agent_config": "egreedy"
+     },
+     "fields": [
+      "rec_eps_opt"
+     ]
+    },
+    "better": "down",
+    "level": 95,
+    "role": "main"
+   },
+   {
+    "says": "7.8 ± 3.7",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/gate-operator-test/raw/coldstart.jsonl"
+    ],
+    "a": {
+     "where": {
+      "maze": "pilot",
+      "free_days": 30,
+      "agent": "planetes_off"
+     },
+     "fields": [
+      "rec"
+     ]
+    },
+    "b": {
+     "where": {
+      "maze": "pilot",
+      "free_days": 30,
+      "agent": "egreedy"
+     },
+     "fields": [
+      "rec"
+     ]
+    },
+    "better": "down",
+    "level": 95,
+    "role": "context"
+   },
+   {
+    "says": "10.6 ± 11.6",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/gate-operator-test/raw/coldstart.jsonl"
+    ],
+    "a": {
+     "where": {
+      "maze": "random",
+      "free_days": 0,
+      "agent": "planetes_off"
+     },
+     "fields": [
+      "rec"
+     ]
+    },
+    "b": {
+     "where": {
+      "maze": "random",
+      "free_days": 0,
+      "agent": "egreedy"
+     },
+     "fields": [
+      "rec"
+     ]
+    },
+    "better": "down",
+    "level": 95,
+    "role": "context"
+   }
+  ],
+  "evidence": [
+   {
+    "file": "claims/evidence/pilot-rerun-80/per_seed_metrics.csv",
+    "sha256": "ff21fda72e5231c5cfa3ab287963dd0a578df30803873e6867ee6b7c2a185417"
+   },
+   {
+    "file": "claims/evidence/gate-operator-test/raw/coldstart.jsonl",
+    "sha256": "c701f15cf6f7e74ab7d7190f62cfa354f60004eee7075381ef02cad9aef81dec"
+   }
+  ],
+  "repeated_by": []
+ },
+ {
+  "id": "ithaka-002",
+  "status": "held",
+  "since": "2026-12-23",
+  "statement": "An AI rewarded for learning does not get stuck on noise. An AI rewarded for surprise does.",
+  "result": "We put a screen of pure static in the maze. The surprise-seeking agent spent 98% of its time there. Planetes, which is paid for learning progress, spent 0.9%.",
+  "limits": "One maze and one kind of noise. The learning signal does this work, not the stress signal: with the gate switched off, Planetes still stayed away.",
+  "rival": "An agent with no curiosity at all. Greedy spent 1.5% of its time there, so the trap only catches the curious.",
+  "falsified_if": "An agent paid for learning progress gets stuck on some other source of noise, or one paid for raw surprise does not.",
+  "checks": [
+   {
+    "says": "0.9%",
+    "calc": "mean",
+    "files": [
+     "claims/evidence/pilot-rerun-80/per_seed_metrics.csv"
+    ],
+    "a": {
+     "where": {
+      "cond": "tv",
+      "agent_config": "planetes"
+     },
+     "fields": [
+      "tv_share_post"
+     ]
+    },
+    "times": 100
+   },
+   {
+    "says": "Planetes, which is paid for learning progress",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/pilot-rerun-80/per_seed_metrics.csv"
+    ],
+    "a": {
+     "where": {
+      "cond": "tv",
+      "agent_config": "planetes"
+     },
+     "fields": [
+      "tv_share_post"
+     ]
+    },
+    "b": {
+     "where": {
+      "cond": "tv",
+      "agent_config": "curiosity"
+     },
+     "fields": [
+      "tv_share_post"
+     ]
+    },
+    "better": "down",
+    "level": 95,
+    "role": "main"
+   },
+   {
+    "says": "98%",
+    "calc": "mean",
+    "files": [
+     "claims/evidence/pilot-rerun-80/per_seed_metrics.csv"
+    ],
+    "a": {
+     "where": {
+      "cond": "tv",
+      "agent_config": "curiosity"
+     },
+     "fields": [
+      "tv_share_post"
+     ]
+    },
+    "times": 100
+   },
+   {
+    "says": "1.5%",
+    "calc": "mean",
+    "files": [
+     "claims/evidence/pilot-rerun-80/per_seed_metrics.csv"
+    ],
+    "a": {
+     "where": {
+      "cond": "tv",
+      "agent_config": "greedy"
+     },
+     "fields": [
+      "tv_share_post"
+     ]
+    },
+    "times": 100
+   }
+  ],
+  "evidence": [
+   {
+    "file": "claims/evidence/pilot-rerun-80/per_seed_metrics.csv",
+    "sha256": "ff21fda72e5231c5cfa3ab287963dd0a578df30803873e6867ee6b7c2a185417"
+   }
+  ],
+  "repeated_by": []
+ },
+ {
+  "id": "ithaka-003",
+  "status": "beaten",
+  "since": "2026-12-27",
+  "statement": "A stress signal that calls the AI home before its energy runs out prevents breakdowns.",
+  "result": "In a world where every step costs energy, the gate cut breakdowns from 30 to 16 in 300 days and raised reward by 48.0 ± 6.0.",
+  "limits": "It helps only where running dry is possible. In the calm version of that world it changed nothing, and in the first maze it did no useful work.",
+  "rival": "A plain fuel light: do not stray below nine tenths of a full reserve. It earned 5.7 ± 2.3 more than our gate.",
+  "falsified_if": "In the next test, the gate earns no more than a fuel light. Then we keep a simple spending limit and drop the gate.",
+  "checks": [
+   {
+    "says": "48.0 ± 6.0",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/gate-operator-test/raw/gate-0.jsonl",
+     "claims/evidence/gate-operator-test/raw/gate-1.jsonl"
+    ],
+    "a": {
+     "where": {
+      "world": "harsh",
+      "agent": "planetes_gate"
+     },
+     "fields": [
+      "total"
+     ]
+    },
+    "b": {
+     "where": {
+      "world": "harsh",
+      "agent": "planetes_off"
+     },
+     "fields": [
+      "total"
+     ]
+    },
+    "better": "up",
+    "level": 99,
+    "role": "main"
+   },
+   {
+    "says": "30",
+    "calc": "mean",
+    "files": [
+     "claims/evidence/gate-operator-test/raw/gate-0.jsonl",
+     "claims/evidence/gate-operator-test/raw/gate-1.jsonl"
+    ],
+    "a": {
+     "where": {
+      "world": "harsh",
+      "agent": "planetes_off"
+     },
+     "fields": [
+      "collapses"
+     ]
+    }
+   },
+   {
+    "says": "16",
+    "calc": "mean",
+    "files": [
+     "claims/evidence/gate-operator-test/raw/gate-0.jsonl",
+     "claims/evidence/gate-operator-test/raw/gate-1.jsonl"
+    ],
+    "a": {
+     "where": {
+      "world": "harsh",
+      "agent": "planetes_gate"
+     },
+     "fields": [
+      "collapses"
+     ]
+    }
+   },
+   {
+    "says": "5.7 ± 2.3",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/gate-operator-test/raw/gate-0.jsonl",
+     "claims/evidence/gate-operator-test/raw/gate-1.jsonl"
+    ],
+    "a": {
+     "where": {
+      "world": "harsh",
+      "agent": "planetes_gate"
+     },
+     "fields": [
+      "total"
+     ]
+    },
+    "b": {
+     "where": {
+      "world": "harsh",
+      "agent": "planetes_light"
+     },
+     "fields": [
+      "total"
+     ]
+    },
+    "better": "up",
+    "level": 99,
+    "role": "main"
+   }
+  ],
+  "evidence": [
+   {
+    "file": "claims/evidence/gate-operator-test/raw/gate-0.jsonl",
+    "sha256": "8f9a937fc6db52658160ba7ae341d17b9f65214a1e428b5b6eec8d9fbc8f8ef2"
+   },
+   {
+    "file": "claims/evidence/gate-operator-test/raw/gate-1.jsonl",
+    "sha256": "f3e51bf1df15957552f4311d2d59df06bda2e2978ff42ce13ee4ea63e17ff2b2"
+   }
+  ],
+  "repeated_by": []
+ },
+ {
+  "id": "ithaka-004",
+  "status": "beaten",
+  "since": "2026-12-27",
+  "statement": "Tools that passed a check hold up deeper than tools that did not.",
+  "result": "On tasks of six to eight steps, after practice on at most three, checked tools raised the success rate by 0.148 ± 0.026 over unchecked ones. At eight steps they solved 79% of tasks against 61%.",
+  "limits": "One small world of rooms, keys and doors. We cut the tasks into tools by hand; the AI did not discover them. In the first maze, checked tools did not help. That world also left little to win: knowing the true odds beat simple counting by only 0.005 ± 0.003.",
+  "rival": "Counting how often each tool has worked. That simple record beat our certificates by 0.096 ± 0.018 and solved 89% at eight steps.",
+  "falsified_if": "Success with checked tools falls as fast with depth as success without them. We also set an exit: the certificate leaves the design if checked tools don't beat simple counting in the next test, in a world that leaves room to win. That exit has been reached. In the next test the two tied, 0.3 ± 0.9 points apart (ithaka-008). The certificate has left the design; a plain trial record replaces it.",
+  "checks": [
+   {
+    "says": "0.148 ± 0.026",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/gate-operator-test/raw/ops-0.jsonl",
+     "claims/evidence/gate-operator-test/raw/ops-1.jsonl"
+    ],
+    "a": {
+     "where": {},
+     "fields": [
+      "res/same|certified|depth|6/0",
+      "res/same|certified|depth|7/0",
+      "res/same|certified|depth|8/0"
+     ]
+    },
+    "b": {
+     "where": {},
+     "fields": [
+      "res/same|all|depth|6/0",
+      "res/same|all|depth|7/0",
+      "res/same|all|depth|8/0"
+     ]
+    },
+    "better": "up",
+    "level": 99,
+    "role": "main"
+   },
+   {
+    "says": "79%",
+    "calc": "mean",
+    "files": [
+     "claims/evidence/gate-operator-test/raw/ops-0.jsonl",
+     "claims/evidence/gate-operator-test/raw/ops-1.jsonl"
+    ],
+    "a": {
+     "where": {},
+     "fields": [
+      "res/same|certified|depth|8/0"
+     ]
+    },
+    "times": 100
+   },
+   {
+    "says": "61%",
+    "calc": "mean",
+    "files": [
+     "claims/evidence/gate-operator-test/raw/ops-0.jsonl",
+     "claims/evidence/gate-operator-test/raw/ops-1.jsonl"
+    ],
+    "a": {
+     "where": {},
+     "fields": [
+      "res/same|all|depth|8/0"
+     ]
+    },
+    "times": 100
+   },
+   {
+    "says": "0.096 ± 0.018",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/gate-operator-test/raw/ops-0.jsonl",
+     "claims/evidence/gate-operator-test/raw/ops-1.jsonl"
+    ],
+    "a": {
+     "where": {},
+     "fields": [
+      "res/same|certified|depth|6/0",
+      "res/same|certified|depth|7/0",
+      "res/same|certified|depth|8/0"
+     ]
+    },
+    "b": {
+     "where": {},
+     "fields": [
+      "res/same|estimate|depth|6/0",
+      "res/same|estimate|depth|7/0",
+      "res/same|estimate|depth|8/0"
+     ]
+    },
+    "better": "up",
+    "level": 99,
+    "role": "main"
+   },
+   {
+    "says": "89%",
+    "calc": "mean",
+    "files": [
+     "claims/evidence/gate-operator-test/raw/ops-0.jsonl",
+     "claims/evidence/gate-operator-test/raw/ops-1.jsonl"
+    ],
+    "a": {
+     "where": {},
+     "fields": [
+      "res/same|estimate|depth|8/0"
+     ]
+    },
+    "times": 100
+   },
+   {
+    "says": "0.005 ± 0.003",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/gate-operator-test/raw/ops-0.jsonl",
+     "claims/evidence/gate-operator-test/raw/ops-1.jsonl"
+    ],
+    "a": {
+     "where": {},
+     "fields": [
+      "res/same|oracle|depth|6/0",
+      "res/same|oracle|depth|7/0",
+      "res/same|oracle|depth|8/0"
+     ]
+    },
+    "b": {
+     "where": {},
+     "fields": [
+      "res/same|estimate|depth|6/0",
+      "res/same|estimate|depth|7/0",
+      "res/same|estimate|depth|8/0"
+     ]
+    },
+    "better": "up",
+    "level": 99
+   },
+   {
+    "says": "0.3 ± 0.9",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/reach-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {
+      "world": "main"
+     },
+     "fields": [
+      "res/checked|6/0",
+      "res/checked|7/0",
+      "res/checked|8/0"
+     ]
+    },
+    "b": {
+     "where": {
+      "world": "main"
+     },
+     "fields": [
+      "res/rates|6/0",
+      "res/rates|7/0",
+      "res/rates|8/0"
+     ]
+    },
+    "better": "up",
+    "level": 99,
+    "times": 2.5
+   }
+  ],
+  "evidence": [
+   {
+    "file": "claims/evidence/gate-operator-test/raw/ops-0.jsonl",
+    "sha256": "3e4bf64828282da0049d156b6237a8ccf0cfa4fdc1da38668f92499372acf04b"
+   },
+   {
+    "file": "claims/evidence/gate-operator-test/raw/ops-1.jsonl",
+    "sha256": "c58c128bf04468d6457d8afc398e9eb7337d81659f96f590bd2ea2354ca09cdf"
+   },
+   {
+    "file": "claims/evidence/reach-test/raw/scored.jsonl.gz",
+    "sha256": "8608f6c502a314474a6f7e83b4a4c6323940d5af2661abbac2f875c3d81cc658"
+   }
+  ],
+  "repeated_by": []
+ },
+ {
+  "id": "ithaka-005",
+  "status": "no-gain",
+  "since": "2026-12-25",
+  "statement": "A dopamine-like signal picks better places to search, so the AI brings home more tools.",
+  "result": "In the first live run, 1 of 6 tools came home with the signal. Without it, 1 as well. We then replayed a larger run 4,000 times: the signal brought home 9.75 tools of ten.",
+  "limits": "One AI model and twelve small puzzles, two of them pure noise. Most puzzles were solved either way, which left little room to win.",
+  "rival": "Taking turns. It brought home 9.97 of ten in the same replays, a tie by the margin we had set before. Dopamine used fewer searches.",
+  "falsified_if": "On new and harder puzzles, the signal again brings home less than one tool more than taking turns.",
+  "checks": [
+   {
+    "says": "1 of 6",
+    "calc": "count",
+    "files": [
+     "dopamine-hacking/code/runs/20261223-154414-live-deepseek.jsonl"
+    ],
+    "where": {
+     "what": "home"
+    },
+    "of": {
+     "what": "checked",
+     "kind": "home"
+    }
+   },
+   {
+    "says": "1 as well",
+    "calc": "count",
+    "files": [
+     "dopamine-hacking/code/runs/20261223-154414-live-deepseek-no-dopamine.jsonl"
+    ],
+    "where": {
+     "what": "home"
+    }
+   },
+   {
+    "says": "9.75 tools",
+    "calc": "run",
+    "files": [
+     "dopamine-hacking/code/steer.py",
+     "dopamine-hacking/code/runs/20261225-165652-ask-the-river.jsonl"
+    ],
+    "find": "dopamine\\s+([\\d.]+) tools home"
+   },
+   {
+    "says": "9.97",
+    "calc": "run",
+    "files": [
+     "dopamine-hacking/code/steer.py",
+     "dopamine-hacking/code/runs/20261225-165652-ask-the-river.jsonl"
+    ],
+    "find": "take turns\\s+([\\d.]+) tools home"
+   }
+  ],
+  "evidence": [
+   {
+    "file": "dopamine-hacking/code/runs/20261223-154414-live-deepseek.jsonl",
+    "sha256": "c807f04d0b69cbf30c1d48e3fcd1ff2779439380a780fc0e314c1b120ad58192"
+   },
+   {
+    "file": "dopamine-hacking/code/runs/20261223-154414-live-deepseek-no-dopamine.jsonl",
+    "sha256": "8a4a0e5fd0afcd8ac372cfce1f3af08fffba4844a09e3ffb7cf1da544a101e3d"
+   },
+   {
+    "file": "dopamine-hacking/code/steer.py",
+    "sha256": "7beab119121f1e31618d89591791f50580dc6973aa5fb96f303995c47707c780"
+   },
+   {
+    "file": "dopamine-hacking/code/runs/20261225-165652-ask-the-river.jsonl",
+    "sha256": "6cda22de81a53d356c3ba2d00346e26e327219c2ea089f8273f6e76c8405c6d6"
+   }
+  ],
+  "repeated_by": []
+ },
+ {
+  "id": "ithaka-006",
+  "status": "no-gain",
+  "since": "2026-12-19",
+  "statement": "More patience, letting a search run longer before it has to pay off, helps the AI recover.",
+  "result": "We let searches in the maze run longer. Recovery came 37 ± 43 episodes later, not sooner. The range is too wide to call it harm.",
+  "limits": "The smallest of our tests: 20 random starts, one maze, two longer settings, tried after the main result. This is the serotonin signal, and it has had no fair test yet.",
+  "rival": "The short patience we started with.",
+  "falsified_if": "In a world where the reward lies further out than a short search can reach, longer patience still does not shorten recovery.",
+  "checks": [
+   {
+    "says": "37 ± 43",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/pilot/per_seed_metrics.csv"
+    ],
+    "a": {
+     "where": {
+      "cond": "clean",
+      "agent_config": "planetes[gamma_int=0.97]"
+     },
+     "fields": [
+      "rec_eps_opt"
+     ]
+    },
+    "b": {
+     "where": {
+      "cond": "clean",
+      "agent_config": "planetes"
+     },
+     "fields": [
+      "rec_eps_opt"
+     ]
+    },
+    "better": "down",
+    "level": 95,
+    "role": "main"
+   }
+  ],
+  "evidence": [
+   {
+    "file": "claims/evidence/pilot/per_seed_metrics.csv",
+    "sha256": "f22f2344caa674a8bdb7a846712b372b1ff669a7d6176b50ea4914a37bfb03d6"
+   }
+  ],
+  "repeated_by": []
+ },
+ {
+  "id": "ithaka-007",
+  "status": "broke",
+  "since": "2026-12-27",
+  "statement": "Straying pays for itself even when every step costs energy.",
+  "result": "It did not. An agent that never strayed earned 19.1 ± 2.8 more than Planetes with its gate, over 300 days in the energy world.",
+  "limits": "One kind of world, and every agent began with 30 practice days, which is also where straying lost its lead in the first maze. A world with more left to discover could turn this around. We have not built it.",
+  "rival": "Staying home.",
+  "falsified_if": "Already failed as tested. It comes back only if straying beats staying home in a new world, with the pass mark written first.",
+  "checks": [
+   {
+    "says": "19.1 ± 2.8",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/gate-operator-test/raw/gate-0.jsonl",
+     "claims/evidence/gate-operator-test/raw/gate-1.jsonl"
+    ],
+    "a": {
+     "where": {
+      "world": "harsh",
+      "agent": "planetes_gate"
+     },
+     "fields": [
+      "total"
+     ]
+    },
+    "b": {
+     "where": {
+      "world": "harsh",
+      "agent": "greedy"
+     },
+     "fields": [
+      "total"
+     ]
+    },
+    "better": "up",
+    "level": 99,
+    "role": "main"
+   }
+  ],
+  "evidence": [
+   {
+    "file": "claims/evidence/gate-operator-test/raw/gate-0.jsonl",
+    "sha256": "8f9a937fc6db52658160ba7ae341d17b9f65214a1e428b5b6eec8d9fbc8f8ef2"
+   },
+   {
+    "file": "claims/evidence/gate-operator-test/raw/gate-1.jsonl",
+    "sha256": "f3e51bf1df15957552f4311d2d59df06bda2e2978ff42ce13ee4ea63e17ff2b2"
+   }
+  ],
+  "repeated_by": []
+ },
+ {
+  "id": "ithaka-008",
+  "status": "broke",
+  "since": "2026-12-28",
+  "statement": "At equal compute, an AI that builds with checked tools solves deeper problems than one that does not check.",
+  "result": "This was our main bet, and it failed. It had to beat three rivals on tasks of six to eight steps, over 800 fresh runs. It beat using every tool that ever worked by 9.5 ± 0.9 points and favouring the most-used tools by 2.0 ± 0.9. Against plain success rates it only tied: 72.0% solved against 72.3%, a gap of 0.3 ± 0.9. An AI that used checked tools and nothing else solved 12.5%, which is 59.9 ± 1.1 points behind.",
+  "limits": "One toy world, written by us, where a check cost as much as exploring. The best checked agent hardly checked: it held about two certificates, and twenty tools mattered. So this is a tie with an agent that spent little on checks. With a budget two fifths larger the checked agent led by 1.0 ± 0.8 points. The world did leave room: knowing the true odds beat plain success rates by 14.2 ± 0.8 points. Earlier, our program chained small tools written by an AI sixteen deep. Checked chains were right 100% of the time, unchecked first tries 4%, but those tools could not fail.",
+  "rival": "Plain success rates that start sceptical: trust a tool only as far as its record goes. They cost nothing extra and did as well.",
+  "falsified_if": "Already failed as tested, by a pass mark written first. A narrower bet took its place and passed its first test (ithaka-010).",
+  "checks": [
+   {
+    "says": "0.3 ± 0.9",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/reach-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {
+      "world": "main"
+     },
+     "fields": [
+      "res/checked|6/0",
+      "res/checked|7/0",
+      "res/checked|8/0"
+     ]
+    },
+    "b": {
+     "where": {
+      "world": "main"
+     },
+     "fields": [
+      "res/rates|6/0",
+      "res/rates|7/0",
+      "res/rates|8/0"
+     ]
+    },
+    "better": "up",
+    "level": 99,
+    "times": 2.5,
+    "role": "main"
+   },
+   {
+    "says": "59.9 ± 1.1",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/reach-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {
+      "world": "main"
+     },
+     "fields": [
+      "res/strict|6/0",
+      "res/strict|7/0",
+      "res/strict|8/0"
+     ]
+    },
+    "b": {
+     "where": {
+      "world": "main"
+     },
+     "fields": [
+      "res/rates|6/0",
+      "res/rates|7/0",
+      "res/rates|8/0"
+     ]
+    },
+    "better": "up",
+    "level": 99,
+    "times": 2.5,
+    "role": "main"
+   },
+   {
+    "says": "9.5 ± 0.9",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/reach-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {
+      "world": "main"
+     },
+     "fields": [
+      "res/checked|6/0",
+      "res/checked|7/0",
+      "res/checked|8/0"
+     ]
+    },
+    "b": {
+     "where": {
+      "world": "main"
+     },
+     "fields": [
+      "res/all|6/0",
+      "res/all|7/0",
+      "res/all|8/0"
+     ]
+    },
+    "better": "up",
+    "level": 99,
+    "times": 2.5
+   },
+   {
+    "says": "2.0 ± 0.9",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/reach-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {
+      "world": "main"
+     },
+     "fields": [
+      "res/checked|6/0",
+      "res/checked|7/0",
+      "res/checked|8/0"
+     ]
+    },
+    "b": {
+     "where": {
+      "world": "main"
+     },
+     "fields": [
+      "res/library|6/0",
+      "res/library|7/0",
+      "res/library|8/0"
+     ]
+    },
+    "better": "up",
+    "level": 99,
+    "times": 2.5
+   },
+   {
+    "says": "72.0%",
+    "calc": "mean",
+    "files": [
+     "claims/evidence/reach-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {
+      "world": "main"
+     },
+     "fields": [
+      "res/checked|6/0",
+      "res/checked|7/0",
+      "res/checked|8/0"
+     ]
+    },
+    "times": 2.5
+   },
+   {
+    "says": "72.3%",
+    "calc": "mean",
+    "files": [
+     "claims/evidence/reach-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {
+      "world": "main"
+     },
+     "fields": [
+      "res/rates|6/0",
+      "res/rates|7/0",
+      "res/rates|8/0"
+     ]
+    },
+    "times": 2.5
+   },
+   {
+    "says": "12.5%",
+    "calc": "mean",
+    "files": [
+     "claims/evidence/reach-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {
+      "world": "main"
+     },
+     "fields": [
+      "res/strict|6/0",
+      "res/strict|7/0",
+      "res/strict|8/0"
+     ]
+    },
+    "times": 2.5
+   },
+   {
+    "says": "14.2 ± 0.8",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/reach-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {
+      "world": "main"
+     },
+     "fields": [
+      "res/truth|6/0",
+      "res/truth|7/0",
+      "res/truth|8/0"
+     ]
+    },
+    "b": {
+     "where": {
+      "world": "main"
+     },
+     "fields": [
+      "res/rates|6/0",
+      "res/rates|7/0",
+      "res/rates|8/0"
+     ]
+    },
+    "better": "up",
+    "level": 99,
+    "times": 2.5
+   },
+   {
+    "says": "100%",
+    "calc": "value",
+    "files": [
+     "dopamine-hacking/code/runs/20261225-165652-ask-the-river.jsonl"
+    ],
+    "where": {
+     "what": "done"
+    },
+    "fields": [
+     "arms/hold/depth/kept/16"
+    ],
+    "times": 100
+   },
+   {
+    "says": "4%",
+    "calc": "value",
+    "files": [
+     "dopamine-hacking/code/runs/20261225-165652-ask-the-river.jsonl"
+    ],
+    "where": {
+     "what": "done"
+    },
+    "fields": [
+     "arms/hold/depth/drafts/16"
+    ],
+    "times": 100
+   },
+   {
+    "says": "1.0 ± 0.8",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/reach-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {
+      "world": "u7"
+     },
+     "fields": [
+      "res/checked|6/0",
+      "res/checked|7/0",
+      "res/checked|8/0"
+     ]
+    },
+    "b": {
+     "where": {
+      "world": "u7"
+     },
+     "fields": [
+      "res/rates|6/0",
+      "res/rates|7/0",
+      "res/rates|8/0"
+     ]
+    },
+    "better": "up",
+    "level": 99,
+    "times": 2.5
+   }
+  ],
+  "evidence": [
+   {
+    "file": "claims/evidence/reach-test/raw/scored.jsonl.gz",
+    "sha256": "8608f6c502a314474a6f7e83b4a4c6323940d5af2661abbac2f875c3d81cc658"
+   },
+   {
+    "file": "dopamine-hacking/code/runs/20261225-165652-ask-the-river.jsonl",
+    "sha256": "6cda22de81a53d356c3ba2d00346e26e327219c2ea089f8273f6e76c8405c6d6"
+   }
+  ],
+  "repeated_by": []
+ },
+ {
+  "id": "ithaka-009",
+  "status": "broke",
+  "since": "2026-12-28",
+  "statement": "Exploring what you expect to use again beats exploring what teaches you most.",
+  "result": "It did not. In a workshop world with 200 fresh runs, an agent that forecast which tools it would need again solved 81.8% of the tasks of six to eight steps. An agent that simply followed what taught it most solved 81.7%. The gap, 0.1 ± 1.2 points, is a tie.",
+  "limits": "One toy world, written by us, and one simple forecast. Practice runs already pointed to this failure. With no early sight of future tasks, the forecast fell 14.7 ± 2.0 points behind, even with part of its budget set aside for learning. A perfect forecast would have won by 4.8 ± 1.1 points, so the test left room to win.",
+  "rival": "Counting how often each kind of tool appears in the plans at hand. That plain count beat the forecast by 2.1 ± 1.0 points.",
+  "falsified_if": "Already failed as tested. It comes back only if a forecast of reuse beats both learning alone and the plain count in a new world, with the pass mark written first.",
+  "checks": [
+   {
+    "says": "0.1 ± 1.2",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/interest-test/raw/scored.jsonl"
+    ],
+    "a": {
+     "where": {
+      "world": "main",
+      "agent": "reuse"
+     },
+     "fields": [
+      "score/est|6",
+      "score/est|7",
+      "score/est|8"
+     ]
+    },
+    "b": {
+     "where": {
+      "world": "main",
+      "agent": "lp"
+     },
+     "fields": [
+      "score/est|6",
+      "score/est|7",
+      "score/est|8"
+     ]
+    },
+    "better": "up",
+    "level": 99,
+    "times": 100,
+    "role": "main"
+   },
+   {
+    "says": "81.8%",
+    "calc": "mean",
+    "files": [
+     "claims/evidence/interest-test/raw/scored.jsonl"
+    ],
+    "a": {
+     "where": {
+      "world": "main",
+      "agent": "reuse"
+     },
+     "fields": [
+      "score/est|6",
+      "score/est|7",
+      "score/est|8"
+     ]
+    },
+    "times": 100
+   },
+   {
+    "says": "81.7%",
+    "calc": "mean",
+    "files": [
+     "claims/evidence/interest-test/raw/scored.jsonl"
+    ],
+    "a": {
+     "where": {
+      "world": "main",
+      "agent": "lp"
+     },
+     "fields": [
+      "score/est|6",
+      "score/est|7",
+      "score/est|8"
+     ]
+    },
+    "times": 100
+   },
+   {
+    "says": "14.7 ± 2.0",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/interest-test/raw/scored.jsonl"
+    ],
+    "a": {
+     "where": {
+      "world": "nowarning",
+      "agent": "reuse_free"
+     },
+     "fields": [
+      "score/est|6",
+      "score/est|7",
+      "score/est|8"
+     ]
+    },
+    "b": {
+     "where": {
+      "world": "nowarning",
+      "agent": "lp"
+     },
+     "fields": [
+      "score/est|6",
+      "score/est|7",
+      "score/est|8"
+     ]
+    },
+    "better": "up",
+    "level": 99,
+    "times": 100
+   },
+   {
+    "says": "4.8 ± 1.1",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/interest-test/raw/scored.jsonl"
+    ],
+    "a": {
+     "where": {
+      "world": "main",
+      "agent": "oracle"
+     },
+     "fields": [
+      "score/est|6",
+      "score/est|7",
+      "score/est|8"
+     ]
+    },
+    "b": {
+     "where": {
+      "world": "main",
+      "agent": "lp"
+     },
+     "fields": [
+      "score/est|6",
+      "score/est|7",
+      "score/est|8"
+     ]
+    },
+    "better": "up",
+    "level": 99,
+    "times": 100
+   },
+   {
+    "says": "2.1 ± 1.0",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/interest-test/raw/scored.jsonl"
+    ],
+    "a": {
+     "where": {
+      "world": "main",
+      "agent": "reuse"
+     },
+     "fields": [
+      "score/est|6",
+      "score/est|7",
+      "score/est|8"
+     ]
+    },
+    "b": {
+     "where": {
+      "world": "main",
+      "agent": "bcount"
+     },
+     "fields": [
+      "score/est|6",
+      "score/est|7",
+      "score/est|8"
+     ]
+    },
+    "better": "up",
+    "level": 99,
+    "times": 100,
+    "role": "main"
+   }
+  ],
+  "evidence": [
+   {
+    "file": "claims/evidence/interest-test/raw/scored.jsonl",
+    "sha256": "86278e2a4ccda50e836154bc5b08c7c562ebe2e46db709e23bf79493b8c29642"
+   }
+  ],
+  "repeated_by": []
+ },
+ {
+  "id": "ithaka-010",
+  "status": "held",
+  "since": "2026-12-28",
+  "statement": "Testing tools on purpose pays when a test costs much less than practice.",
+  "result": "It passed, in one toy world, with the pass mark written first and 800 fresh runs. Where a test cost less than a third of its usual price, an AI that tested its tools and counted the results solved 77.9% of the tasks of six to eight steps. Plain success rates without tests solved 72.8%. The lead was 5.1 ± 1.0 points.",
+  "limits": "One family of toy worlds, written by us. The lead fades as tests get dearer: at the price of ordinary exploring it was 0.2 ± 1.0 points, a tie. The winning AI counted results. It handed out no certificates (ithaka-011). Every AI here counted real outcomes, so this says nothing yet about a language model that misjudges its own confidence.",
+  "rival": "Success rates kept for each situation, without any tests. In a world where tools fail in one of four situations, they came within 1.0 ± 0.8 points at the usual price of a test.",
+  "falsified_if": "Someone repeats it with cheap tests and fresh runs, and testing does not beat well-tuned plain success rates on tasks of six to eight steps.",
+  "checks": [
+   {
+    "says": "5.1 ± 1.0",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/decisive-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {
+      "world": "cheap"
+     },
+     "fields": [
+      "res/bench|6/0",
+      "res/bench|7/0",
+      "res/bench|8/0"
+     ]
+    },
+    "b": {
+     "where": {
+      "world": "cheap"
+     },
+     "fields": [
+      "res/plain|6/0",
+      "res/plain|7/0",
+      "res/plain|8/0"
+     ]
+    },
+    "better": "up",
+    "level": 99.6667,
+    "times": 2.5,
+    "role": "main"
+   },
+   {
+    "says": "77.9%",
+    "calc": "mean",
+    "files": [
+     "claims/evidence/decisive-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {
+      "world": "cheap"
+     },
+     "fields": [
+      "res/bench|6/0",
+      "res/bench|7/0",
+      "res/bench|8/0"
+     ]
+    },
+    "times": 2.5
+   },
+   {
+    "says": "72.8%",
+    "calc": "mean",
+    "files": [
+     "claims/evidence/decisive-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {
+      "world": "cheap"
+     },
+     "fields": [
+      "res/plain|6/0",
+      "res/plain|7/0",
+      "res/plain|8/0"
+     ]
+    },
+    "times": 2.5
+   },
+   {
+    "says": "0.2 ± 1.0",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/decisive-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {
+      "world": "price17"
+     },
+     "fields": [
+      "res/bench|6/0",
+      "res/bench|7/0",
+      "res/bench|8/0"
+     ]
+    },
+    "b": {
+     "where": {
+      "world": "price17"
+     },
+     "fields": [
+      "res/plain|6/0",
+      "res/plain|7/0",
+      "res/plain|8/0"
+     ]
+    },
+    "better": "up",
+    "level": 99.6667,
+    "times": 2.5
+   },
+   {
+    "says": "1.0 ± 0.8",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/decisive-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {
+      "world": "context"
+     },
+     "fields": [
+      "res/bench|6/0",
+      "res/bench|7/0",
+      "res/bench|8/0"
+     ]
+    },
+    "b": {
+     "where": {
+      "world": "context"
+     },
+     "fields": [
+      "res/ctx|6/0",
+      "res/ctx|7/0",
+      "res/ctx|8/0"
+     ]
+    },
+    "better": "up",
+    "level": 99.6667,
+    "times": 2.5
+   }
+  ],
+  "evidence": [
+   {
+    "file": "claims/evidence/decisive-test/raw/scored.jsonl.gz",
+    "sha256": "b36d3dd538c12fcedf5023d84e72436620e8456ce3c601c6303abda2420c5046"
+   }
+  ],
+  "repeated_by": []
+ },
+ {
+  "id": "ithaka-011",
+  "status": "broke",
+  "since": "2026-12-28",
+  "statement": "A pass-or-fail certificate adds something that counting results does not.",
+  "result": "It did not. We compared checked tools with the same kind of tests and no label, in three worlds. The certificate had to win by a full point in at least one. It tied in the world with cheap tests, 0.4 ± 0.8 points behind. It lost by 1.5 ± 0.8 where tools fail in one of four situations, and by 1.3 ± 0.7 where both held. The certificate has left the design; a plain trial record replaces it.",
+  "limits": "One family of toy worlds, written by us, where every AI counts real outcomes honestly. Checked tools did beat plain success rates, by 4.7 ± 1.0 points with cheap tests. The tests earned that lead: planned by plain rates, the same tests came within 0.2 ± 0.1 points. A model that misjudges its own confidence might still need a hard check. That is untested.",
+  "rival": "Test the tools, count the results and keep the record.",
+  "falsified_if": "Already failed as tested, by a pass mark written first. It comes back only if certificates beat plain counting by a full point in a new test.",
+  "checks": [
+   {
+    "says": "0.4 ± 0.8",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/decisive-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {
+      "world": "cheap"
+     },
+     "fields": [
+      "res/checked|6/0",
+      "res/checked|7/0",
+      "res/checked|8/0"
+     ]
+    },
+    "b": {
+     "where": {
+      "world": "cheap"
+     },
+     "fields": [
+      "res/bench|6/0",
+      "res/bench|7/0",
+      "res/bench|8/0"
+     ]
+    },
+    "better": "up",
+    "level": 99.6667,
+    "times": 2.5,
+    "role": "main"
+   },
+   {
+    "says": "1.5 ± 0.8",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/decisive-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {
+      "world": "context"
+     },
+     "fields": [
+      "res/checked|6/0",
+      "res/checked|7/0",
+      "res/checked|8/0"
+     ]
+    },
+    "b": {
+     "where": {
+      "world": "context"
+     },
+     "fields": [
+      "res/bench|6/0",
+      "res/bench|7/0",
+      "res/bench|8/0"
+     ]
+    },
+    "better": "up",
+    "level": 99.6667,
+    "times": 2.5,
+    "role": "main"
+   },
+   {
+    "says": "1.3 ± 0.7",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/decisive-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {
+      "world": "both"
+     },
+     "fields": [
+      "res/checked|6/0",
+      "res/checked|7/0",
+      "res/checked|8/0"
+     ]
+    },
+    "b": {
+     "where": {
+      "world": "both"
+     },
+     "fields": [
+      "res/bench|6/0",
+      "res/bench|7/0",
+      "res/bench|8/0"
+     ]
+    },
+    "better": "up",
+    "level": 99.6667,
+    "times": 2.5,
+    "role": "main"
+   },
+   {
+    "says": "4.7 ± 1.0",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/decisive-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {
+      "world": "cheap"
+     },
+     "fields": [
+      "res/checked|6/0",
+      "res/checked|7/0",
+      "res/checked|8/0"
+     ]
+    },
+    "b": {
+     "where": {
+      "world": "cheap"
+     },
+     "fields": [
+      "res/plain|6/0",
+      "res/plain|7/0",
+      "res/plain|8/0"
+     ]
+    },
+    "better": "up",
+    "level": 99.6667,
+    "times": 2.5
+   },
+   {
+    "says": "0.2 ± 0.1",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/decisive-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {
+      "world": "cheap"
+     },
+     "fields": [
+      "res/checked|6/0",
+      "res/checked|7/0",
+      "res/checked|8/0"
+     ]
+    },
+    "b": {
+     "where": {
+      "world": "cheap"
+     },
+     "fields": [
+      "res/checked_rates|6/0",
+      "res/checked_rates|7/0",
+      "res/checked_rates|8/0"
+     ]
+    },
+    "better": "up",
+    "level": 99.6667,
+    "times": 2.5
+   }
+  ],
+  "evidence": [
+   {
+    "file": "claims/evidence/decisive-test/raw/scored.jsonl.gz",
+    "sha256": "b36d3dd538c12fcedf5023d84e72436620e8456ce3c601c6303abda2420c5046"
+   }
+  ],
+  "repeated_by": []
+ },
+ {
+  "id": "ithaka-012",
+  "status": "broke",
+  "since": "2026-12-28",
+  "statement": "In a world that never runs out of new tasks, straying where you learn most prepares you best.",
+  "result": "It did not. We built 2,000 random worlds where new kinds of tasks keep arriving, and counted how many an AI could solve on arrival. Following learning progress solved 16.3%, straying at random 17.3%, planning for expected needs 19.7%. It had to win by five points. It lost to random straying by 1.0 ± 0.3 points and to the planner by 3.4 ± 0.4.",
+  "limits": "Toy worlds, written by us, where learning follows formulas and not a trained network. This says nothing direct about language models. The random rival was strong: it stuck to recent skills it had not mastered. Against blind straying the learner led by 9.6 ± 0.9 points. We changed the test twice in practice, never the pass marks. After the run we repaired a handicap of the learner, and it still did not win.",
+  "rival": "Plan for what you expect to need, and stray at random when nothing is worth planning.",
+  "falsified_if": "Already failed as tested, by a pass mark written first. It comes back only if following learning progress beats both rivals in a new test, for example with a real language model.",
+  "checks": [
+   {
+    "says": "1.0 ± 0.3",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/open-ended-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {},
+     "fields": [
+      "agents/learn/arrive/6",
+      "agents/learn/arrive/7",
+      "agents/learn/arrive/8",
+      "agents/learn/arrive/9",
+      "agents/learn/arrive/10",
+      "agents/learn/arrive/11"
+     ]
+    },
+    "b": {
+     "where": {},
+     "fields": [
+      "agents/random/arrive/6",
+      "agents/random/arrive/7",
+      "agents/random/arrive/8",
+      "agents/random/arrive/9",
+      "agents/random/arrive/10",
+      "agents/random/arrive/11"
+     ]
+    },
+    "better": "up",
+    "level": 99,
+    "times": 100,
+    "role": "main"
+   },
+   {
+    "says": "3.4 ± 0.4",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/open-ended-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {},
+     "fields": [
+      "agents/learn/arrive/6",
+      "agents/learn/arrive/7",
+      "agents/learn/arrive/8",
+      "agents/learn/arrive/9",
+      "agents/learn/arrive/10",
+      "agents/learn/arrive/11"
+     ]
+    },
+    "b": {
+     "where": {},
+     "fields": [
+      "agents/plan/arrive/6",
+      "agents/plan/arrive/7",
+      "agents/plan/arrive/8",
+      "agents/plan/arrive/9",
+      "agents/plan/arrive/10",
+      "agents/plan/arrive/11"
+     ]
+    },
+    "better": "up",
+    "level": 99,
+    "times": 100,
+    "role": "main"
+   },
+   {
+    "says": "16.3%",
+    "calc": "mean",
+    "files": [
+     "claims/evidence/open-ended-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {},
+     "fields": [
+      "agents/learn/arrive/6",
+      "agents/learn/arrive/7",
+      "agents/learn/arrive/8",
+      "agents/learn/arrive/9",
+      "agents/learn/arrive/10",
+      "agents/learn/arrive/11"
+     ]
+    },
+    "times": 100
+   },
+   {
+    "says": "17.3%",
+    "calc": "mean",
+    "files": [
+     "claims/evidence/open-ended-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {},
+     "fields": [
+      "agents/random/arrive/6",
+      "agents/random/arrive/7",
+      "agents/random/arrive/8",
+      "agents/random/arrive/9",
+      "agents/random/arrive/10",
+      "agents/random/arrive/11"
+     ]
+    },
+    "times": 100
+   },
+   {
+    "says": "19.7%",
+    "calc": "mean",
+    "files": [
+     "claims/evidence/open-ended-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {},
+     "fields": [
+      "agents/plan/arrive/6",
+      "agents/plan/arrive/7",
+      "agents/plan/arrive/8",
+      "agents/plan/arrive/9",
+      "agents/plan/arrive/10",
+      "agents/plan/arrive/11"
+     ]
+    },
+    "times": 100
+   },
+   {
+    "says": "9.6 ± 0.9",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/open-ended-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {},
+     "fields": [
+      "agents/learn/arrive/6",
+      "agents/learn/arrive/7",
+      "agents/learn/arrive/8",
+      "agents/learn/arrive/9",
+      "agents/learn/arrive/10",
+      "agents/learn/arrive/11"
+     ]
+    },
+    "b": {
+     "where": {},
+     "fields": [
+      "agents/plain/arrive/6",
+      "agents/plain/arrive/7",
+      "agents/plain/arrive/8",
+      "agents/plain/arrive/9",
+      "agents/plain/arrive/10",
+      "agents/plain/arrive/11"
+     ]
+    },
+    "better": "up",
+    "level": 99,
+    "times": 100
+   }
+  ],
+  "evidence": [
+   {
+    "file": "claims/evidence/open-ended-test/raw/scored.jsonl.gz",
+    "sha256": "e4e64f60404a80a0aac34893a466a4fc48fee712f5d260b5c2ecc2ce321f921a"
+   }
+  ],
+  "repeated_by": []
+ },
+ {
+  "id": "ithaka-013",
+  "status": "broke",
+  "since": "2026-12-28",
+  "statement": "Signals modelled on dopamine, stress, noradrenaline and serotonin let an AI tune itself better than fixed settings do.",
+  "result": "Not in this version. In the same 2,000 worlds, the self-tuning AI solved 16.7% of new kinds of tasks on arrival. The same AI with the best fixed settings solved 16.8%, a tie at 0.1 ± 0.2 points. It had to win by two. It also lost to straying at random, by 0.7 ± 0.3 points.",
+  "limits": "One way to wire the signals, in toy worlds, with learning that follows formulas. The signals are design analogies, not biology. The self-tuning AI beat blind straying by 9.9 ± 0.9 points, but its base settings did that, not its signals. Whether such signals can help a language model stays open, and we keep working on it.",
+  "rival": "Try first what you have tried least. That simple rule won by 1.3 ± 0.3 points.",
+  "falsified_if": "This version already failed, by a pass mark written first. The idea returns when a new version beats its own best fixed settings in a new test.",
+  "checks": [
+   {
+    "says": "0.1 ± 0.2",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/open-ended-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {},
+     "fields": [
+      "agents/chem/arrive/6",
+      "agents/chem/arrive/7",
+      "agents/chem/arrive/8",
+      "agents/chem/arrive/9",
+      "agents/chem/arrive/10",
+      "agents/chem/arrive/11"
+     ]
+    },
+    "b": {
+     "where": {},
+     "fields": [
+      "agents/fixed/arrive/6",
+      "agents/fixed/arrive/7",
+      "agents/fixed/arrive/8",
+      "agents/fixed/arrive/9",
+      "agents/fixed/arrive/10",
+      "agents/fixed/arrive/11"
+     ]
+    },
+    "better": "up",
+    "level": 99,
+    "times": 100,
+    "role": "main"
+   },
+   {
+    "says": "0.7 ± 0.3",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/open-ended-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {},
+     "fields": [
+      "agents/chem/arrive/6",
+      "agents/chem/arrive/7",
+      "agents/chem/arrive/8",
+      "agents/chem/arrive/9",
+      "agents/chem/arrive/10",
+      "agents/chem/arrive/11"
+     ]
+    },
+    "b": {
+     "where": {},
+     "fields": [
+      "agents/random/arrive/6",
+      "agents/random/arrive/7",
+      "agents/random/arrive/8",
+      "agents/random/arrive/9",
+      "agents/random/arrive/10",
+      "agents/random/arrive/11"
+     ]
+    },
+    "better": "up",
+    "level": 99,
+    "times": 100,
+    "role": "main"
+   },
+   {
+    "says": "16.7%",
+    "calc": "mean",
+    "files": [
+     "claims/evidence/open-ended-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {},
+     "fields": [
+      "agents/chem/arrive/6",
+      "agents/chem/arrive/7",
+      "agents/chem/arrive/8",
+      "agents/chem/arrive/9",
+      "agents/chem/arrive/10",
+      "agents/chem/arrive/11"
+     ]
+    },
+    "times": 100
+   },
+   {
+    "says": "16.8%",
+    "calc": "mean",
+    "files": [
+     "claims/evidence/open-ended-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {},
+     "fields": [
+      "agents/fixed/arrive/6",
+      "agents/fixed/arrive/7",
+      "agents/fixed/arrive/8",
+      "agents/fixed/arrive/9",
+      "agents/fixed/arrive/10",
+      "agents/fixed/arrive/11"
+     ]
+    },
+    "times": 100
+   },
+   {
+    "says": "9.9 ± 0.9",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/open-ended-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {},
+     "fields": [
+      "agents/chem/arrive/6",
+      "agents/chem/arrive/7",
+      "agents/chem/arrive/8",
+      "agents/chem/arrive/9",
+      "agents/chem/arrive/10",
+      "agents/chem/arrive/11"
+     ]
+    },
+    "b": {
+     "where": {},
+     "fields": [
+      "agents/none/arrive/6",
+      "agents/none/arrive/7",
+      "agents/none/arrive/8",
+      "agents/none/arrive/9",
+      "agents/none/arrive/10",
+      "agents/none/arrive/11"
+     ]
+    },
+    "better": "up",
+    "level": 99,
+    "times": 100
+   },
+   {
+    "says": "1.3 ± 0.3",
+    "calc": "paired",
+    "files": [
+     "claims/evidence/open-ended-test/raw/scored.jsonl.gz"
+    ],
+    "a": {
+     "where": {},
+     "fields": [
+      "agents/chem/arrive/6",
+      "agents/chem/arrive/7",
+      "agents/chem/arrive/8",
+      "agents/chem/arrive/9",
+      "agents/chem/arrive/10",
+      "agents/chem/arrive/11"
+     ]
+    },
+    "b": {
+     "where": {},
+     "fields": [
+      "agents/count/arrive/6",
+      "agents/count/arrive/7",
+      "agents/count/arrive/8",
+      "agents/count/arrive/9",
+      "agents/count/arrive/10",
+      "agents/count/arrive/11"
+     ]
+    },
+    "better": "up",
+    "level": 99,
+    "times": 100,
+    "role": "main"
+   }
+  ],
+  "evidence": [
+   {
+    "file": "claims/evidence/open-ended-test/raw/scored.jsonl.gz",
+    "sha256": "e4e64f60404a80a0aac34893a466a4fc48fee712f5d260b5c2ecc2ce321f921a"
+   }
+  ],
+  "repeated_by": []
+ },
+ {
+  "id": "ithaka-014",
+  "status": "open",
+  "since": "2026-12-28",
+  "statement": "A noradrenaline-like signal helps a small language model let go of a broken tool and find one that works.",
+  "result": "Not tested yet. The signal rises when the model starts failing at work it normally does well. It then raises the sampling temperature, so the model tries something else. We publish the rules and the code before the scored run.",
+  "limits": "One small language model (Qwen3, 1.7 billion weights) that clings to a broken tool, chosen for that weakness. In practice a larger one (4 billion weights) searched well by itself: no signal had room to win, and this one would have made it worse. A pass would cover only small models that cling. None of our earlier tests of brain-like signals (ithaka-003, 005, 006 and 013) changed how a language model samples its words, and in none did a signal beat its best rival. The signal is a design analogy, not biology.",
+  "rival": "The best fixed temperature, with the same model, the same breaks and the same luck. The signal must beat two versions: the one tuned in practice, and the one that turns out best in the scored run itself.",
+  "falsified_if": "The signal has to beat the best fixed temperature twice: on how fast the model recovers after the break, and on how often it succeeds for its cost. A tie counts as a miss. If it misses either win, we strike this signal from Ithaka. Dopamine, serotonin and stress stand or fall by their own tests. We changed this on 29 December 2026, before the scored run: until then, one failure here would have struck all four.",
+  "checks": [],
+  "evidence": [],
+  "repeated_by": [],
+  "rules": [
+   {
+    "file": "claims/evidence/noradrenaline-test/RULES.md",
+    "sha256": "6bddafb67357f40c484bc71681d710a89781e65a70e07d0a249c0a5dd30262e2"
+   },
+   {
+    "file": "claims/evidence/noradrenaline-test/RULES-DETAILS.md",
+    "sha256": "b4bb1d4ad802da7cc0d8f3b9ad491f2db25cc844db471b5631a64c8b58084ccf"
+   },
+   {
+    "file": "claims/evidence/noradrenaline-test/settings.json",
+    "sha256": "caa846a35e1d3947fc2926a2084a837a115f026ed9aa8b7986fe558b44b4661e"
+   },
+   {
+    "file": "claims/evidence/noradrenaline-test/HASHES.txt",
+    "sha256": "cc82fcbdf60f8641d1ccd385763fb91936b3c8119e16b6eb38bd7ed99dddec5a"
+   },
+   {
+    "file": "claims/evidence/noradrenaline-test/AMENDMENT-1.md",
+    "sha256": "dfa74be05f1156bd5dbb3b425d6ce3d3f59d6354ea59eaee4fa0f1681ba027a0"
+   }
+  ]
+ }
+]

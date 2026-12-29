@@ -28,7 +28,7 @@ These are design analogies, not biological claims. The jobs follow Doya (2002, M
 
 - Setup: a small language model (Qwen3, 1.7 billion weights, chosen because it clings to a broken tool) chooses between four tools and sees a log of its last calls. Without notice, the best tool changes.
 - Pass marks: the alarm must beat the best fixed temperature on both calls to recover after the break and success for its cost, at equal compute and with the same random seeds.
-- Consequence: if it misses one, all four signals leave Ithaka, dopamine included. Only the test harness stays.
+- Consequence: if it misses one, the alarm leaves Ithaka. The other signals stand or fall by their own tests. This rule changed on 29 December 2026, before the scored run; it used to strike all four.
 - The alarm rises when the model starts to fail at work it usually does well.
 - A pass would cover only small models that cling to a broken tool. A tie counts as a miss.
 - Rules, formula and pass marks: https://charlesfinney.github.io/ithaka/claims/#ithaka-014

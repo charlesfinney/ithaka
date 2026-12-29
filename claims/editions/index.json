@@ -46,5 +46,11 @@
   "date": "2026-12-28",
   "note": "Claim fourteen added before its test: a noradrenaline-like signal in a small language model. Its rules and code are published first, and nothing is scored yet. If it fails, every brain-like signal leaves Ithaka.",
   "sha256": "ea5916a86369c6425867ed83d7f4e73c30b246bbe856e2ff4077f05d8d926a2e"
+ },
+ {
+  "edition": 9,
+  "date": "2026-12-29",
+  "note": "The kill rule of claim fourteen changed before its scored run. If the noradrenaline-like signal fails, only that signal leaves Ithaka. The pass marks stay the same.",
+  "sha256": "df1010df327cfbfcc0e70fffa375454b6effe39f6d5dfd5c216811e599960db5"
  }
 ]
