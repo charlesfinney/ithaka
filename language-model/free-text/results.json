@@ -1,0 +1,280 @@
+{
+ "right": {
+  "dopamine_sleep": {
+   "after100": 44.7,
+   "orders": [
+    62.3,
+    0.0,
+    60.3,
+    56.0
+   ],
+   "quarters": [
+    34.0,
+    42.0,
+    42.0,
+    50.0
+   ],
+   "written": 30.7
+  },
+  "dopamine_sleep_advice": {
+   "after100": 64.7,
+   "orders": [
+    66.7,
+    65.7,
+    59.3,
+    67.0
+   ],
+   "quarters": [
+    57.5,
+    63.0,
+    62.2,
+    68.8
+   ],
+   "written": 24.2
+  },
+  "dopamine_awake": {
+   "after100": 51.6,
+   "orders": [
+    46.7,
+    54.0,
+    55.0,
+    50.7
+   ],
+   "quarters": [
+    36.0,
+    47.5,
+    48.8,
+    58.5
+   ],
+   "written": 24.1
+  },
+  "reward_sleep": {
+   "after100": 44.8,
+   "orders": [
+    29.7,
+    66.3,
+    29.7,
+    53.7
+   ],
+   "quarters": [
+    36.8,
+    40.2,
+    43.0,
+    51.2
+   ],
+   "written": 22.4
+  },
+  "examples": {
+   "after100": 41.0,
+   "orders": [
+    33.3,
+    71.0,
+    31.0,
+    28.7
+   ],
+   "quarters": [
+    40.2,
+    39.0,
+    37.0,
+    47.0
+   ],
+   "written": 21.4
+  },
+  "examples_advice": {
+   "after100": 50.2,
+   "orders": [
+    70.0,
+    31.7,
+    68.0,
+    31.0
+   ],
+   "quarters": [
+    50.2,
+    48.5,
+    48.5,
+    53.5
+   ],
+   "written": 22.6
+  },
+  "untouched": {
+   "after100": 33.2,
+   "orders": [
+    33.0,
+    33.0,
+    34.3,
+    32.7
+   ],
+   "quarters": [
+    31.2,
+    31.5,
+    30.3,
+    38.0
+   ],
+   "written": 23.5
+  },
+  "untouched_advice": {
+   "after100": 47.3,
+   "orders": [
+    47.0,
+    48.7,
+    47.3,
+    46.3
+   ],
+   "quarters": [
+    51.0,
+    47.2,
+    42.8,
+    52.0
+   ],
+   "written": 24.5
+  }
+ },
+ "marks": {
+  "W1 it learns to write": {
+   "points": 11.4,
+   "low": 5.9,
+   "high": 16.9,
+   "orders": [
+    29.3,
+    -33.0,
+    26.0,
+    23.3
+   ],
+   "passed": true
+  },
+  "W2 sleep helps": {
+   "points": -6.9,
+   "low": -11.0,
+   "high": -2.9,
+   "orders": [
+    15.7,
+    -54.0,
+    5.3,
+    5.3
+   ],
+   "passed": false
+  },
+  "W3 surprise beats plain reward": {
+   "points": -0.2,
+   "low": -3.9,
+   "high": 3.8,
+   "orders": [
+    32.7,
+    -66.3,
+    30.7,
+    2.3
+   ],
+   "passed": false
+  },
+  "W4 beats the rival, same feedback": {
+   "points": 3.7,
+   "low": -1.7,
+   "high": 9.0,
+   "orders": [
+    29.0,
+    -71.0,
+    29.3,
+    27.3
+   ],
+   "passed": false
+  },
+  "W5 beats the rival, same feedback and advice": {
+   "points": 14.5,
+   "low": 9.6,
+   "high": 19.4,
+   "orders": [
+    -3.3,
+    34.0,
+    -8.7,
+    36.0
+   ],
+   "passed": true
+  }
+ },
+ "also": {
+  "dopamine_awake minus untouched": {
+   "points": 18.3,
+   "low": 13.6,
+   "high": 23.6,
+   "orders": [
+    13.7,
+    21.0,
+    20.7,
+    18.0
+   ],
+   "passed": true
+  },
+  "reward_sleep minus untouched": {
+   "points": 11.6,
+   "low": 7.1,
+   "high": 16.1,
+   "orders": [
+    -3.3,
+    33.3,
+    -4.7,
+    21.0
+   ],
+   "passed": true
+  },
+  "examples minus untouched": {
+   "points": 7.8,
+   "low": 2.0,
+   "high": 13.4,
+   "orders": [
+    0.3,
+    38.0,
+    -3.3,
+    -4.0
+   ],
+   "passed": true
+  },
+  "untouched_advice minus untouched": {
+   "points": 14.1,
+   "low": 7.6,
+   "high": 20.8,
+   "orders": [
+    14.0,
+    15.7,
+    13.0,
+    13.7
+   ],
+   "passed": true
+  },
+  "dopamine_sleep minus untouched_advice": {
+   "points": -2.7,
+   "low": -7.9,
+   "high": 2.6,
+   "orders": [
+    15.3,
+    -48.7,
+    13.0,
+    9.7
+   ],
+   "passed": false
+  },
+  "dopamine_sleep_advice minus untouched_advice": {
+   "points": 17.3,
+   "low": 11.7,
+   "high": 22.8,
+   "orders": [
+    19.7,
+    17.0,
+    12.0,
+    20.7
+   ],
+   "passed": true
+  },
+  "dopamine_sleep minus examples_advice": {
+   "points": -5.5,
+   "low": -10.4,
+   "high": -0.6,
+   "orders": [
+    -7.7,
+    -31.7,
+    -7.7,
+    25.0
+   ],
+   "passed": false
+  }
+ }
+}
