@@ -52,5 +52,11 @@
   "date": "2026-12-29",
   "note": "The kill rule of claim fourteen changed before its scored run. If the noradrenaline-like signal fails, only that signal leaves Ithaka. The pass marks stay the same.",
   "sha256": "df1010df327cfbfcc0e70fffa375454b6effe39f6d5dfd5c216811e599960db5"
+ },
+ {
+  "edition": 10,
+  "date": "2026-12-29",
+  "note": "Five claims from the language model tests added: dopamine, serotonin, sleep, choosing what to relive, and late truth. No earlier claim changed.",
+  "sha256": "f303759cdcda37ca8435e6aeca8c97b5310671578c6f34beda7c15c125483130"
  }
 ]

@@ -16,6 +16,8 @@ Some pass marks demand a win against several rivals. If one of them holds out, t
 
 A claim may carry `rules`: the files that fixed its test before it ran. The gate refuses any later change to them.
 
+The language model tests keep their raw answers as `.npz`, which plain Python can't read. `evidence/language-model/make.py` turns them into `cases.jsonl.gz`, one line per case, and the gate recalculates from that. Run the script again to check the step in between.
+
 Large raw files may be compressed (`.jsonl.gz`). The hash then covers the compressed file.
 
 A result counts as repeated only when someone outside the project gets it: not Charles Finney, not Nathanael J. Bocker, not Claude. Their file goes into `evidence/` and their name into `repeated_by`.
