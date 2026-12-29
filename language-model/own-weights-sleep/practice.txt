@@ -1,0 +1,26 @@
+signal=reward replay=4 rate=3e-4 | after100 0.35 quarters [0.37, 0.37, 0.35, 0.33] s 1.84
+signal=dopamine replay=4 rate=1e-3 expect=own | after100 0.623 quarters [0.48, 0.57, 0.66, 0.64] s 2.82
+signal=dopamine replay=4 rate=3e-4 expect=own | after100 0.583 quarters [0.46, 0.56, 0.59, 0.6] s 2.87
+signal=average replay=4 rate=1e-3 | after100 0.27 quarters [0.23, 0.27, 0.28, 0.26] s 3.0
+signal=reward replay=4 rate=1e-3 | after100 0.35 quarters [0.35, 0.39, 0.35, 0.31] s 1.43
+signal=dopamine replay=4 rate=1e-3 expect=critic | after100 0.563 quarters [0.45, 0.55, 0.58, 0.56] s 2.48
+signal=dopamine replay=4 rate=3e-3 expect=own | after100 0.567 quarters [0.43, 0.54, 0.62, 0.54] s 2.49
+signal=average replay=4 rate=3e-4 | after100 0.297 quarters [0.31, 0.25, 0.32, 0.32] s 2.7
+signal=average replay=4 rate=1e-4 | after100 0.503 quarters [0.44, 0.53, 0.54, 0.44] s 2.56
+signal=average replay=4 rate=3e-3 | after100 0.247 quarters [0.18, 0.26, 0.27, 0.21] s 2.69
+signal=dopamine rate=1e-3 expect=own | after100 0.537 quarters [0.47, 0.55, 0.53, 0.53] s 0.51
+signal=dopamine rate=3e-3 expect=own | after100 0.54 quarters [0.43, 0.52, 0.58, 0.52] s 0.5
+signal=dopamine rate=1e-3 expect=critic | after100 0.467 quarters [0.38, 0.51, 0.46, 0.43] s 0.53
+signal=dopamine rate=6e-3 expect=own | after100 0.467 quarters [0.39, 0.47, 0.48, 0.45] s 0.51
+signal=reward replay=4 rate=1e-3 penalty=.5 | after100 0.28 quarters [0.22, 0.26, 0.33, 0.25] s 2.61
+signal=reward replay=4 rate=3e-4 penalty=.5 | after100 0.343 quarters [0.37, 0.35, 0.37, 0.31] s 2.67
+signal=average rate=3e-4 | after100 0.487 quarters [0.46, 0.53, 0.46, 0.47] s 0.52
+signal=average rate=1e-3 | after100 0.54 quarters [0.48, 0.56, 0.57, 0.49] s 0.52
+signal=average rate=3e-3 | after100 0.523 quarters [0.42, 0.53, 0.52, 0.52] s 0.52
+signal=average rate=6e-3 | after100 0.26 quarters [0.3, 0.26, 0.27, 0.25] s 0.51
+signal=reward replay=4 rate=3e-5 | after100 0.427 quarters [0.42, 0.42, 0.42, 0.44] s 1.54
+signal=reward replay=4 rate=1e-4 | after100 0.493 quarters [0.42, 0.51, 0.46, 0.51] s 1.59
+signal=average replay=4 rate=3e-5 | after100 0.343 quarters [0.43, 0.41, 0.3, 0.32] s 2.55
+signal=average replay=4 rate=1e-5 | after100 0.427 quarters [0.42, 0.41, 0.42, 0.45] s 2.62
+rival, best 8 of 200:
+[{"right": 0.8655, "prior": 0.003895216904844872, "bonus": 3.755927371311642, "ridge": 0.20034695127268745, "count": 1}, {"right": 0.8637, "prior": 0.004814057304255044, "bonus": 3.2553311872987667, "ridge": 0.01900538987007423, "count": 1}, {"right": 0.8622, "prior": 0.023264436191240596, "bonus": 3.695915237403034, "ridge": 0.00423813515277116, "count": 1}, {"right": 0.8527, "prior": 0.0036829992968590267, "bonus": 4.952672131683344, "ridge": 0.04205622658869678, "count": 1}, {"right": 0.8524, "prior": 0.0010792173856381915, "bonus": 3.3669840759715575, "ridge": 0.0330848064400784, "count": 1}, {"right": 0.85, "prior": 0.005136722293897163, "bonus": 4.888587602562025, "ridge": 1.0737426682214684, "count": 1}, {"right": 0.8488, "prior": 0.016130389813481576, "bonus": 1.5646137164928469, "ridge": 0.15817485893424643, "count": 1}, {"right": 0.8485, "prior": 0.03301147026922286, "bonus": 1.4653531842763567, "ridge": 0.013604816368958845, "count": 1}]

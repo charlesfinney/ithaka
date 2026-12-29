@@ -1,0 +1,33 @@
+{
+ "dopamine_sleep": {
+  "signal": "dopamine",
+  "rate": 0.001,
+  "replay": 4,
+  "expect": "own"
+ },
+ "average_sleep": {
+  "signal": "average",
+  "rate": 0.0001,
+  "replay": 4
+ },
+ "reward_sleep": {
+  "signal": "reward",
+  "rate": 0.0001,
+  "replay": 4
+ },
+ "dopamine_awake": {
+  "signal": "dopamine",
+  "rate": 0.003,
+  "expect": "own"
+ },
+ "average_awake": {
+  "signal": "average",
+  "rate": 0.001
+ },
+ "rival": {
+  "prior": 0.003895216904844872,
+  "bonus": 3.755927371311642,
+  "ridge": 0.20034695127268745,
+  "count": 1
+ }
+}
