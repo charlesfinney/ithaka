@@ -1,0 +1,8 @@
+{"dopamine_sleep":{"signal":"dopamine","rate":0.003,"replay":4},
+ "dopamine_sleep_advice":{"signal":"dopamine","rate":0.01,"replay":4,"hint":1},
+ "dopamine_awake":{"signal":"dopamine","rate":0.001},
+ "reward_sleep":{"signal":"reward","rate":0.003,"replay":4},
+ "examples":{"signal":"examples","by":"bge","shots":8},
+ "examples_advice":{"signal":"examples","by":"bge","shots":16,"hint":1},
+ "untouched":{"signal":"frozen"},
+ "untouched_advice":{"signal":"frozen","hint":1}}
