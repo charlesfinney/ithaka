@@ -58,5 +58,11 @@
   "date": "2026-12-29",
   "note": "Five claims from the language model tests added: dopamine, serotonin, sleep, choosing what to relive, and late truth. No earlier claim changed.",
   "sha256": "f303759cdcda37ca8435e6aeca8c97b5310671578c6f34beda7c15c125483130"
+ },
+ {
+  "edition": 11,
+  "date": "2026-12-29",
+  "note": "Second rules file for the noradrenaline test, published with the outside review that led to it. Nothing is scored yet. The pass marks stay the same.",
+  "sha256": "6a362fd5d8866a48fe638da56a09dc33942845cd1f331fbc0f59cc8578c3e8e6"
  }
 ]

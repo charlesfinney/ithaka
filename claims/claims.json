@@ -1836,10 +1836,10 @@
   "status": "open",
   "since": "2026-12-28",
   "statement": "A noradrenaline-like signal helps a small language model let go of a broken tool and find one that works.",
-  "result": "Not tested yet. The signal rises when the model starts failing at work it normally does well. It then raises the sampling temperature, so the model tries something else. We publish the rules and the code before the scored run.",
+  "result": "Not tested yet. The signal rises when the model starts failing at work it normally does well. It then raises the sampling temperature, so the model tries something else. We publish the rules and the code before the scored run. A language model from another company reviewed them first, found no fatal flaw and asked for changes. Its review and our second rules file are below.",
   "limits": "One small language model (Qwen3, 1.7 billion weights) that clings to a broken tool, chosen for that weakness. In practice a larger one (4 billion weights) searched well by itself: no signal had room to win, and this one would have made it worse. A pass would cover only small models that cling. None of our earlier tests of brain-like signals (ithaka-003, 005, 006 and 013) changed how a language model samples its words, and in none did a signal beat its best rival. The signal is a design analogy, not biology.",
   "rival": "The best fixed temperature, with the same model, the same breaks and the same luck. The signal must beat two versions: the one tuned in practice, and the one that turns out best in the scored run itself.",
-  "falsified_if": "The signal has to beat the best fixed temperature twice: on how fast the model recovers after the break, and on how often it succeeds for its cost. A tie counts as a miss. If it misses either win, we strike this signal from Ithaka. Dopamine, serotonin and stress stand or fall by their own tests. We changed this on 29 December 2026, before the scored run: until then, one failure here would have struck all four.",
+  "falsified_if": "The signal has to beat the best fixed temperature twice: on how fast the model recovers after the break, and on how often it succeeds for its cost. Every version uses the same number of tokens, so the second measure is plain success under another name. A tie counts as a miss. If it misses either win, we strike this signal from Ithaka. Dopamine, serotonin and stress stand or fall by their own tests. We changed this on 29 December 2026, before the scored run: until then, one failure here would have struck all four.",
   "checks": [],
   "evidence": [],
   "repeated_by": [],
@@ -1863,6 +1863,18 @@
    {
     "file": "claims/evidence/noradrenaline-test/AMENDMENT-1.md",
     "sha256": "dfa74be05f1156bd5dbb3b425d6ce3d3f59d6354ea59eaee4fa0f1681ba027a0"
+   },
+   {
+    "file": "claims/evidence/noradrenaline-test/RULES-2.md",
+    "sha256": "d4d02905aed1d8eb5d122c518c7b63a84da2b892cadd9daa91aa5ae032b083ce"
+   },
+   {
+    "file": "claims/evidence/noradrenaline-test/HASHES-2.txt",
+    "sha256": "d7bc42d75d2008154bb5028ed61643031773ace652b6fd18f5d329a775cecbc6"
+   },
+   {
+    "file": "claims/evidence/noradrenaline-test/OUTSIDE-REVIEW-1.md",
+    "sha256": "9ecf5e7cf11433203558cbb2667a438c9e81f229b53239ccfa5f11e5b3edaada"
    }
   ]
  },
